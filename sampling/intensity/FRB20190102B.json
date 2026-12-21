@@ -1,0 +1,12 @@
+{
+  "bytes": 5947470,
+  "event_id": 24512726,
+  "metadata": {
+    "m": 62,
+    "n": 16384,
+    "reason": "time or frequency grid"
+  },
+  "sha256": "21c852db40e4fe606a24cfefe48b54b478e4aa1f4346a107ab078a18bfa28744",
+  "source": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/files/vault/AstroDataCitationDOI/CISTI.CANFAR/25.0066/data/dynamic_spectra/data/FRB20190102B_stokesi_dynamic_spectrum.h5",
+  "status": "limited"
+}

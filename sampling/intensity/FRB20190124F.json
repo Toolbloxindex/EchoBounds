@@ -1,0 +1,13 @@
+{
+  "bytes": 10074883,
+  "event_id": 28129879,
+  "metadata": {
+    "actual_step": 0.001966079988051206,
+    "range": 0.0,
+    "reason": "incompatible timing",
+    "step": 0.001966079988051206
+  },
+  "sha256": "2600d63aa60a0cf8678836292cdb73d7db348b672b3b29411d6d3bd787884751",
+  "source": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/files/vault/AstroDataCitationDOI/CISTI.CANFAR/25.0066/data/dynamic_spectra/data/FRB20190124F_stokesi_dynamic_spectrum.h5",
+  "status": "limited"
+}

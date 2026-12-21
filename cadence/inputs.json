@@ -1,0 +1,38 @@
+{
+  "files": {
+    "FRB_data/CHIME_cat2_frb/chimefrbcat2_unique_first_repeaters.npy": {
+      "sha256": "5021479d8035ac8149c08f04ca4547a6e07333a672fdbd98d86dbc517b1aaca1",
+      "size": 397216
+    },
+    "FRB_data/CHIME_cat2_frb/chimefrbcat2_unique_non_repeater.npy": {
+      "sha256": "93c758245821ca0d4d17b051a27be6ba8533477f3581b796e35ec48c2dc76ff4",
+      "size": 16966016
+    },
+    "SearchLensedFRB.py": {
+      "sha256": "311e7f67b7b0869e8ac476a0436b053be911bfa168404cfdd7a36605eef2691c",
+      "size": 21162
+    },
+    "fpbh.py": {
+      "sha256": "af6435488665c9e607ebbc40a2f9ad3a6f407665abea0523ffa8cd20bc1c5338",
+      "size": 7356
+    },
+    "fpbh_bound/FRB_fpbh_vs_ML.txt": {
+      "sha256": "d3335b3064f73fa74080fb2024f2aa08d4c804e6d60684ec0580f90f5e9f0686",
+      "size": 2519
+    },
+    "fpbh_bound/fpbh.pdf": {
+      "sha256": "c3b1a0f0a99944a688b95bd9418a28774640dc84599c1f9bea32473e52b0d054",
+      "size": 29933
+    },
+    "modules/analysis_data.py": {
+      "sha256": "83ff2d4d6681d0f0a19ce03926764918015a6bde83885edd24687fc6d3d64bbb",
+      "size": 42524
+    },
+    "modules/fpbh_data.py": {
+      "sha256": "6a86c11fd2f0eded99fd647d478b76f29166486a0f4379abc8c9304732425502",
+      "size": 4645
+    }
+  },
+  "repo": "Huan-Zhou-spec/Microlensing-FRBs",
+  "revision": "0d16865d3a891c1434dd5db8a6c2300077a894e4"
+}

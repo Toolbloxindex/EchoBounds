@@ -1,0 +1,7244 @@
+{
+  "by_event": {
+    "coarse_0.05": {
+      "FRB20181209A": {
+        "accepted": 4427,
+        "channels": 329,
+        "detection": {
+          "center": 2302,
+          "fraction": 1.0,
+          "snr": 162.1637167356,
+          "width": 12
+        },
+        "dm": 328.5823744022,
+        "max_shift": 502,
+        "n": 6326,
+        "results": {
+          "blind": {
+            "center": 782,
+            "lag": -6,
+            "loss": 0.182281773,
+            "scale": 2.2417593936
+          },
+          "catalog": {
+            "center": 776,
+            "lag": -3,
+            "loss": 0.0477664904,
+            "scale": 2.2970079921
+          },
+          "empty": {
+            "center": 230,
+            "lag": -56,
+            "loss": 0.9425819376,
+            "scale": 843.3751109336
+          },
+          "gaussian": {
+            "center": 778,
+            "lag": -2,
+            "loss": 0.1823994321,
+            "scale": 2.0978642322
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": -4,
+            "loss": 0.2241155403,
+            "scale": 2.5144585014
+          },
+          "noise": {
+            "center": 10,
+            "lag": 1,
+            "loss": 0.1171960642,
+            "scale": 45.2638866105
+          },
+          "pool": {
+            "center": 776,
+            "lag": 0,
+            "loss": 0.318270037,
+            "scale": 2.4414424124
+          },
+          "positive_160": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.2237082347,
+            "scale": 2.5491439118
+          },
+          "positive_18": {
+            "center": 776,
+            "lag": -3,
+            "loss": 0.1053631938,
+            "scale": 2.1384889528
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": -5,
+            "loss": 0.0642392534,
+            "scale": 1.9682333284
+          },
+          "positive_60": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.1707364132,
+            "scale": 2.2873127821
+          },
+          "reverse": {
+            "center": 786,
+            "lag": 0,
+            "loss": 0.2084298574,
+            "scale": 1.5644054885
+          },
+          "ridge": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.196562538,
+            "scale": 2.2391607434
+          },
+          "scramble": {
+            "center": 782,
+            "lag": 0,
+            "loss": 0.0932801327,
+            "scale": 2.2450609368
+          },
+          "smooth": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.2844899571,
+            "scale": 2.361401615
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -6,
+            "loss": 0.3859959386,
+            "scale": 2.534793529
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -9,
+            "loss": 0.288197043,
+            "scale": 2.2078988902
+          },
+          "timed": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.0429039907,
+            "scale": 2.0998857463
+          }
+        },
+        "retained": 329
+      },
+      "FRB20181220A": {
+        "accepted": 5509,
+        "channels": 126,
+        "detection": {
+          "center": 3674,
+          "fraction": 1.0,
+          "snr": 41.3881143326,
+          "width": 24
+        },
+        "dm": 209.5058801718,
+        "max_shift": 327,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 784,
+            "lag": 0,
+            "loss": 0.1952529968,
+            "scale": 0.994756776
+          },
+          "catalog": {
+            "center": 774,
+            "lag": 4,
+            "loss": 0.2151829552,
+            "scale": 0.9064391142
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9266859046,
+            "scale": 206.8027506435
+          },
+          "gaussian": {
+            "center": 780,
+            "lag": 1,
+            "loss": 0.2332647184,
+            "scale": 0.915979948
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": 2,
+            "loss": 0.1898442148,
+            "scale": 1.0626651922
+          },
+          "noise": {
+            "center": 618,
+            "lag": 5,
+            "loss": 0.2783362325,
+            "scale": 11.7856273853
+          },
+          "pool": {
+            "center": 790,
+            "lag": -8,
+            "loss": 0.2544278909,
+            "scale": 1.0749273272
+          },
+          "positive_160": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.2001495926,
+            "scale": 1.1136208465
+          },
+          "positive_18": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.1714979222,
+            "scale": 0.9111600225
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.1821021864,
+            "scale": 0.8568796864
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": -6,
+            "loss": 0.1809610968,
+            "scale": 0.9866547758
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.3647838792,
+            "scale": 0.5878292789
+          },
+          "ridge": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.2248001803,
+            "scale": 0.9384467491
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 4,
+            "loss": 0.2572498054,
+            "scale": 0.7143214462
+          },
+          "smooth": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.2444210254,
+            "scale": 1.0369782582
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -2,
+            "loss": 0.3168793447,
+            "scale": 1.1339489557
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -2,
+            "loss": 0.3049315774,
+            "scale": 0.8963207512
+          },
+          "timed": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.1250864921,
+            "scale": 0.9545583274
+          }
+        },
+        "retained": 126
+      },
+      "FRB20181221A": {
+        "accepted": 9701,
+        "channels": 134,
+        "detection": {
+          "center": 2568,
+          "fraction": 1.0,
+          "snr": 84.2625068693,
+          "width": 96
+        },
+        "dm": 316.3212905379,
+        "max_shift": 472,
+        "n": 15538,
+        "results": {
+          "blind": {
+            "center": 810,
+            "lag": 2,
+            "loss": 0.0472760824,
+            "scale": 0.8981828085
+          },
+          "catalog": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0604292033,
+            "scale": 0.9113215347
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.687393133,
+            "scale": 883.0039635602
+          },
+          "gaussian": {
+            "center": 812,
+            "lag": -1,
+            "loss": 0.0962923466,
+            "scale": 0.9115371873
+          },
+          "inverse_pool": {
+            "center": 814,
+            "lag": -3,
+            "loss": 0.0428601127,
+            "scale": 0.9557235016
+          },
+          "noise": {
+            "center": 330,
+            "lag": 9,
+            "loss": 0.2753174555,
+            "scale": 37.3921553273
+          },
+          "pool": {
+            "center": 816,
+            "lag": -5,
+            "loss": 0.040954171,
+            "scale": 0.9198843268
+          },
+          "positive_160": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0273877852,
+            "scale": 1.0452592229
+          },
+          "positive_18": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.0732594967,
+            "scale": 0.865939761
+          },
+          "positive_5": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.1720200934,
+            "scale": 0.7620475766
+          },
+          "positive_60": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0373930633,
+            "scale": 0.9402618299
+          },
+          "reverse": {
+            "center": 818,
+            "lag": -8,
+            "loss": 0.0916978335,
+            "scale": 0.8632435795
+          },
+          "ridge": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0411288938,
+            "scale": 0.9362835226
+          },
+          "scramble": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0493395602,
+            "scale": 0.9267048868
+          },
+          "smooth": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0280060852,
+            "scale": 0.9191933146
+          },
+          "smooth_pool": {
+            "center": 834,
+            "lag": -23,
+            "loss": 0.036581913,
+            "scale": 0.9408751444
+          },
+          "staggered": {
+            "center": 808,
+            "lag": 3,
+            "loss": 0.0473591913,
+            "scale": 0.8904426717
+          },
+          "timed": {
+            "center": 810,
+            "lag": -1,
+            "loss": 0.0454076435,
+            "scale": 0.915271435
+          }
+        },
+        "retained": 134
+      },
+      "FRB20181221B": {
+        "accepted": 6060,
+        "channels": 256,
+        "detection": {
+          "center": 3172,
+          "fraction": 1.0,
+          "snr": 108.520166184,
+          "width": 48
+        },
+        "dm": 1394.8667734864,
+        "max_shift": 384,
+        "n": 8078,
+        "results": {
+          "blind": {
+            "center": 766,
+            "lag": 1,
+            "loss": 0.0338176807,
+            "scale": 1.2915656365
+          },
+          "catalog": {
+            "center": 768,
+            "lag": -1,
+            "loss": 0.0970288638,
+            "scale": 1.3267026781
+          },
+          "empty": {
+            "center": 1532,
+            "lag": 3,
+            "loss": 0.7077794751,
+            "scale": 2428.0778348304
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.0928995917,
+            "scale": 1.2867349814
+          },
+          "inverse_pool": {
+            "center": 770,
+            "lag": -7,
+            "loss": 0.1732982713,
+            "scale": 1.480406295
+          },
+          "noise": {
+            "center": 1214,
+            "lag": 6,
+            "loss": 0.2213955861,
+            "scale": 300.7422802918
+          },
+          "pool": {
+            "center": 752,
+            "lag": 8,
+            "loss": 0.274018526,
+            "scale": 1.455417496
+          },
+          "positive_160": {
+            "center": 770,
+            "lag": -8,
+            "loss": 0.1711546963,
+            "scale": 1.6148625422
+          },
+          "positive_18": {
+            "center": 764,
+            "lag": -2,
+            "loss": 0.0706812147,
+            "scale": 1.3239766006
+          },
+          "positive_5": {
+            "center": 766,
+            "lag": -4,
+            "loss": 0.0658382034,
+            "scale": 1.2197247704
+          },
+          "positive_60": {
+            "center": 772,
+            "lag": -10,
+            "loss": 0.1197253439,
+            "scale": 1.4335772022
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -4,
+            "loss": 0.1581617012,
+            "scale": 1.3975202003
+          },
+          "ridge": {
+            "center": 770,
+            "lag": -8,
+            "loss": 0.1473220877,
+            "scale": 1.4066621713
+          },
+          "scramble": {
+            "center": 772,
+            "lag": -6,
+            "loss": 0.0904167047,
+            "scale": 1.4065088845
+          },
+          "smooth": {
+            "center": 766,
+            "lag": -3,
+            "loss": 0.2383670722,
+            "scale": 1.4663918517
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -5,
+            "loss": 0.2757835809,
+            "scale": 1.5086903417
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -3,
+            "loss": 0.263653906,
+            "scale": 1.3917986078
+          },
+          "timed": {
+            "center": 766,
+            "lag": 0,
+            "loss": 0.0218807438,
+            "scale": 1.2633155361
+          }
+        },
+        "retained": 257
+      },
+      "FRB20181231C": {
+        "accepted": 4152,
+        "channels": 102,
+        "detection": {
+          "center": 1760,
+          "fraction": 1.0,
+          "snr": 25.4535741489,
+          "width": 48
+        },
+        "dm": 556.1104077216,
+        "max_shift": 2042,
+        "n": 4790,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": 3,
+            "loss": 0.2254949816,
+            "scale": 0.8017386081
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 3,
+            "loss": 0.2700116797,
+            "scale": 0.7990651737
+          },
+          "empty": {
+            "center": 1342,
+            "lag": -24,
+            "loss": 0.8942622663,
+            "scale": 259.0086544051
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 3,
+            "loss": 0.2590434534,
+            "scale": 0.8191560067
+          },
+          "inverse_pool": {
+            "center": 766,
+            "lag": 2,
+            "loss": 0.2555154269,
+            "scale": 0.9020352893
+          },
+          "noise": {
+            "center": 1264,
+            "lag": 3,
+            "loss": 0.3903867565,
+            "scale": 6.9308956906
+          },
+          "pool": {
+            "center": 782,
+            "lag": -19,
+            "loss": 0.3065535619,
+            "scale": 0.8890444299
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -1,
+            "loss": 0.2491137499,
+            "scale": 0.9725156829
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.2792735036,
+            "scale": 0.7560755899
+          },
+          "positive_5": {
+            "center": 770,
+            "lag": -3,
+            "loss": 0.333650156,
+            "scale": 0.6729051705
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.2532470076,
+            "scale": 0.8421760957
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -1,
+            "loss": 0.2738305725,
+            "scale": 0.9402791946
+          },
+          "ridge": {
+            "center": 768,
+            "lag": -1,
+            "loss": 0.2857322934,
+            "scale": 0.8107368407
+          },
+          "scramble": {
+            "center": 770,
+            "lag": 1,
+            "loss": 0.2246660221,
+            "scale": 0.8738010866
+          },
+          "smooth": {
+            "center": 772,
+            "lag": -5,
+            "loss": 0.2861820975,
+            "scale": 0.8882904388
+          },
+          "smooth_pool": {
+            "center": 774,
+            "lag": -8,
+            "loss": 0.3020125757,
+            "scale": 0.9479969969
+          },
+          "staggered": {
+            "center": 772,
+            "lag": -6,
+            "loss": 0.4081318312,
+            "scale": 0.7016911189
+          },
+          "timed": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.2257036035,
+            "scale": 0.8428354688
+          }
+        },
+        "retained": 102
+      },
+      "FRB20190102A": {
+        "accepted": 4516,
+        "channels": 162,
+        "detection": {
+          "center": 2276,
+          "fraction": 1.0,
+          "snr": 82.1722709711,
+          "width": 192
+        },
+        "dm": 699.0726964366,
+        "max_shift": 2424,
+        "n": 5560,
+        "results": {
+          "blind": {
+            "center": 860,
+            "lag": -11,
+            "loss": 0.0837956991,
+            "scale": 3.1890484819
+          },
+          "catalog": {
+            "center": 834,
+            "lag": 9,
+            "loss": 0.1191513808,
+            "scale": 3.6297785954
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 52,
+            "loss": 0.753091398,
+            "scale": 1238.4716348326
+          },
+          "gaussian": {
+            "center": 846,
+            "lag": 1,
+            "loss": 0.0682302834,
+            "scale": 3.4945126245
+          },
+          "inverse_pool": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1331173136,
+            "scale": 3.3308523882
+          },
+          "noise": {
+            "center": 1342,
+            "lag": -26,
+            "loss": 0.7622952564,
+            "scale": 85.5081438313
+          },
+          "pool": {
+            "center": 864,
+            "lag": -16,
+            "loss": 0.0980063979,
+            "scale": 3.3153492013
+          },
+          "positive_160": {
+            "center": 858,
+            "lag": -14,
+            "loss": 0.1271045181,
+            "scale": 3.6176936146
+          },
+          "positive_18": {
+            "center": 858,
+            "lag": -20,
+            "loss": 0.2855624054,
+            "scale": 2.5807499652
+          },
+          "positive_5": {
+            "center": 858,
+            "lag": -21,
+            "loss": 0.5247488382,
+            "scale": 1.6821231738
+          },
+          "positive_60": {
+            "center": 858,
+            "lag": -18,
+            "loss": 0.1785402523,
+            "scale": 3.1003787869
+          },
+          "reverse": {
+            "center": 858,
+            "lag": -9,
+            "loss": 0.0711409437,
+            "scale": 3.2886735951
+          },
+          "ridge": {
+            "center": 858,
+            "lag": -16,
+            "loss": 0.1961128953,
+            "scale": 3.0120314749
+          },
+          "scramble": {
+            "center": 858,
+            "lag": -10,
+            "loss": 0.0892018844,
+            "scale": 3.1909638183
+          },
+          "smooth": {
+            "center": 856,
+            "lag": -10,
+            "loss": 0.1205013811,
+            "scale": 3.1849839817
+          },
+          "smooth_pool": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.0763447714,
+            "scale": 3.4246766639
+          },
+          "staggered": {
+            "center": 880,
+            "lag": -39,
+            "loss": 0.3418338905,
+            "scale": 2.3254323415
+          },
+          "timed": {
+            "center": 860,
+            "lag": -11,
+            "loss": 0.0691755758,
+            "scale": 3.2042287063
+          }
+        },
+        "retained": 162
+      },
+      "FRB20190106B": {
+        "accepted": 5580,
+        "channels": 137,
+        "detection": {
+          "center": 3526,
+          "fraction": 1.0,
+          "snr": 77.8674779635,
+          "width": 24
+        },
+        "dm": 316.5274108368,
+        "max_shift": 332,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.2919469867,
+            "scale": 0.7585449746
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.2832057225,
+            "scale": 0.7661274902
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9794993064,
+            "scale": 229.1559906666
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.2853682302,
+            "scale": 0.774071179
+          },
+          "inverse_pool": {
+            "center": 768,
+            "lag": -11,
+            "loss": 0.4599715906,
+            "scale": 0.8020363002
+          },
+          "noise": {
+            "center": 1284,
+            "lag": -4,
+            "loss": 0.3203905461,
+            "scale": 46.1204001304
+          },
+          "pool": {
+            "center": 760,
+            "lag": -8,
+            "loss": 0.478193404,
+            "scale": 0.8002318214
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.3017561256,
+            "scale": 0.9290661087
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.2846685045,
+            "scale": 0.78026432
+          },
+          "positive_5": {
+            "center": 768,
+            "lag": -5,
+            "loss": 0.2906932501,
+            "scale": 0.7449986353
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.290001566,
+            "scale": 0.8301303949
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -31,
+            "loss": 0.6393515014,
+            "scale": 0.3958937402
+          },
+          "ridge": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.3068170331,
+            "scale": 0.816394749
+          },
+          "scramble": {
+            "center": 768,
+            "lag": -10,
+            "loss": 0.3427235292,
+            "scale": 0.7439399785
+          },
+          "smooth": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.3445893619,
+            "scale": 0.8519605262
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -6,
+            "loss": 0.4589692513,
+            "scale": 0.8800873342
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -1,
+            "loss": 0.3624056382,
+            "scale": 0.8006684323
+          },
+          "timed": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.2577425535,
+            "scale": 0.7699710357
+          }
+        },
+        "retained": 137
+      },
+      "FRB20190110A": {
+        "accepted": 5510,
+        "channels": 126,
+        "detection": {
+          "center": 2944,
+          "fraction": 1.0,
+          "snr": 81.2223204772,
+          "width": 48
+        },
+        "dm": 472.7942267985,
+        "max_shift": 221,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1271975803,
+            "scale": 2.7643703538
+          },
+          "catalog": {
+            "center": 790,
+            "lag": -1,
+            "loss": 0.0545215449,
+            "scale": 3.0657664528
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 49,
+            "loss": 0.9186708096,
+            "scale": 570.9710735961
+          },
+          "gaussian": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1538965158,
+            "scale": 2.6508645577
+          },
+          "inverse_pool": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.1664366711,
+            "scale": 3.0002180841
+          },
+          "noise": {
+            "center": 246,
+            "lag": 7,
+            "loss": 0.5097519773,
+            "scale": 65.0064680277
+          },
+          "pool": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1843297649,
+            "scale": 3.0349689259
+          },
+          "positive_160": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1665768341,
+            "scale": 3.1552117225
+          },
+          "positive_18": {
+            "center": 784,
+            "lag": 8,
+            "loss": 0.1761756382,
+            "scale": 2.4946327739
+          },
+          "positive_5": {
+            "center": 782,
+            "lag": 12,
+            "loss": 0.1977645533,
+            "scale": 2.265287314
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1608786866,
+            "scale": 2.7667486826
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 14,
+            "loss": 0.1435782264,
+            "scale": 2.5504292845
+          },
+          "ridge": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.2165365406,
+            "scale": 2.6016791128
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1389833805,
+            "scale": 3.0012408045
+          },
+          "smooth": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.2161139716,
+            "scale": 2.8783547855
+          },
+          "smooth_pool": {
+            "center": 788,
+            "lag": 2,
+            "loss": 0.2437382502,
+            "scale": 3.14787856
+          },
+          "staggered": {
+            "center": 784,
+            "lag": 2,
+            "loss": 0.3936363742,
+            "scale": 2.1486079649
+          },
+          "timed": {
+            "center": 788,
+            "lag": 4,
+            "loss": 0.1007198518,
+            "scale": 2.7486730085
+          }
+        },
+        "retained": 126
+      }
+    },
+    "coarse_0.10": {
+      "FRB20181209A": {
+        "accepted": 4427,
+        "channels": 329,
+        "detection": {
+          "center": 2302,
+          "fraction": 1.0,
+          "snr": 162.1637167356,
+          "width": 12
+        },
+        "dm": 328.5823744022,
+        "max_shift": 502,
+        "n": 6326,
+        "results": {
+          "blind": {
+            "center": 782,
+            "lag": -6,
+            "loss": 0.1332602196,
+            "scale": 2.2155342868
+          },
+          "catalog": {
+            "center": 776,
+            "lag": -3,
+            "loss": 0.0223740747,
+            "scale": 2.3217243296
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9360884752,
+            "scale": 853.0077593927
+          },
+          "gaussian": {
+            "center": 778,
+            "lag": -2,
+            "loss": 0.1319759798,
+            "scale": 2.0810410101
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": -3,
+            "loss": 0.1751726244,
+            "scale": 2.4955329884
+          },
+          "noise": {
+            "center": 10,
+            "lag": 0,
+            "loss": 0.0857580345,
+            "scale": 47.1926308958
+          },
+          "pool": {
+            "center": 776,
+            "lag": 2,
+            "loss": 0.2646961431,
+            "scale": 2.4410935162
+          },
+          "positive_160": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.1689082901,
+            "scale": 2.5304167685
+          },
+          "positive_18": {
+            "center": 776,
+            "lag": -3,
+            "loss": 0.070370706,
+            "scale": 2.1192669247
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": -5,
+            "loss": 0.0439520243,
+            "scale": 1.9823662936
+          },
+          "positive_60": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.1218172308,
+            "scale": 2.2669251453
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -1,
+            "loss": 0.1488496238,
+            "scale": 1.7612896494
+          },
+          "ridge": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.1462744729,
+            "scale": 2.2202476262
+          },
+          "scramble": {
+            "center": 782,
+            "lag": -1,
+            "loss": 0.0705111199,
+            "scale": 2.2388560246
+          },
+          "smooth": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.2289726004,
+            "scale": 2.3440097977
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -6,
+            "loss": 0.3329983064,
+            "scale": 2.5188501164
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -9,
+            "loss": 0.2241678909,
+            "scale": 2.2236156858
+          },
+          "timed": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.0233824708,
+            "scale": 2.0690784917
+          }
+        },
+        "retained": 329
+      },
+      "FRB20181220A": {
+        "accepted": 5509,
+        "channels": 126,
+        "detection": {
+          "center": 3674,
+          "fraction": 1.0,
+          "snr": 41.3881143326,
+          "width": 24
+        },
+        "dm": 209.5058801718,
+        "max_shift": 327,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 784,
+            "lag": -1,
+            "loss": 0.1419903076,
+            "scale": 0.9878625524
+          },
+          "catalog": {
+            "center": 774,
+            "lag": 5,
+            "loss": 0.115469626,
+            "scale": 0.9496652368
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9188280915,
+            "scale": 207.5026086803
+          },
+          "gaussian": {
+            "center": 780,
+            "lag": 1,
+            "loss": 0.1792466031,
+            "scale": 0.912436388
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": 2,
+            "loss": 0.1408557439,
+            "scale": 1.0626368045
+          },
+          "noise": {
+            "center": 618,
+            "lag": 4,
+            "loss": 0.2130589445,
+            "scale": 12.5930011136
+          },
+          "pool": {
+            "center": 790,
+            "lag": -7,
+            "loss": 0.1948638504,
+            "scale": 1.0784886223
+          },
+          "positive_160": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.1395599649,
+            "scale": 1.1117339389
+          },
+          "positive_18": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.1085893969,
+            "scale": 0.924133179
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.1078066492,
+            "scale": 0.8896600563
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": -6,
+            "loss": 0.1210737665,
+            "scale": 0.9889098238
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.247729748,
+            "scale": 0.6915859964
+          },
+          "ridge": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.1612205725,
+            "scale": 0.9449819444
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 3,
+            "loss": 0.1692934805,
+            "scale": 0.7846913644
+          },
+          "smooth": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.1833194779,
+            "scale": 1.0328672708
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -2,
+            "loss": 0.2586509847,
+            "scale": 1.127930724
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -3,
+            "loss": 0.2276995832,
+            "scale": 0.9196873979
+          },
+          "timed": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.0836862421,
+            "scale": 0.9451688692
+          }
+        },
+        "retained": 126
+      },
+      "FRB20181221A": {
+        "accepted": 9701,
+        "channels": 134,
+        "detection": {
+          "center": 2568,
+          "fraction": 1.0,
+          "snr": 84.2625068693,
+          "width": 96
+        },
+        "dm": 316.3212905379,
+        "max_shift": 472,
+        "n": 15538,
+        "results": {
+          "blind": {
+            "center": 810,
+            "lag": 2,
+            "loss": 0.0380108757,
+            "scale": 0.8980787903
+          },
+          "catalog": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0469596271,
+            "scale": 0.9151889011
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.6833344025,
+            "scale": 885.4264815231
+          },
+          "gaussian": {
+            "center": 812,
+            "lag": -1,
+            "loss": 0.0865446109,
+            "scale": 0.9114922623
+          },
+          "inverse_pool": {
+            "center": 814,
+            "lag": -3,
+            "loss": 0.0299569133,
+            "scale": 0.9599218519
+          },
+          "noise": {
+            "center": 330,
+            "lag": 8,
+            "loss": 0.2611871482,
+            "scale": 37.7515692338
+          },
+          "pool": {
+            "center": 816,
+            "lag": -5,
+            "loss": 0.027340994,
+            "scale": 0.9235796582
+          },
+          "positive_160": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0171027406,
+            "scale": 1.0465425433
+          },
+          "positive_18": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.0471380421,
+            "scale": 0.8829511048
+          },
+          "positive_5": {
+            "center": 810,
+            "lag": 2,
+            "loss": 0.103458664,
+            "scale": 0.8189253039
+          },
+          "positive_60": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0241515476,
+            "scale": 0.9446912051
+          },
+          "reverse": {
+            "center": 818,
+            "lag": -8,
+            "loss": 0.0709534441,
+            "scale": 0.8747243773
+          },
+          "ridge": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0269918164,
+            "scale": 0.9413794315
+          },
+          "scramble": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0384507819,
+            "scale": 0.9281363024
+          },
+          "smooth": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0181643644,
+            "scale": 0.9193373586
+          },
+          "smooth_pool": {
+            "center": 834,
+            "lag": -23,
+            "loss": 0.0269866681,
+            "scale": 0.9404459206
+          },
+          "staggered": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0284389141,
+            "scale": 0.8995189705
+          },
+          "timed": {
+            "center": 810,
+            "lag": -1,
+            "loss": 0.0352271189,
+            "scale": 0.9163371324
+          }
+        },
+        "retained": 134
+      },
+      "FRB20181221B": {
+        "accepted": 6060,
+        "channels": 256,
+        "detection": {
+          "center": 3172,
+          "fraction": 1.0,
+          "snr": 108.520166184,
+          "width": 48
+        },
+        "dm": 1394.8667734864,
+        "max_shift": 384,
+        "n": 8078,
+        "results": {
+          "blind": {
+            "center": 766,
+            "lag": 1,
+            "loss": 0.0254570418,
+            "scale": 1.2887879961
+          },
+          "catalog": {
+            "center": 768,
+            "lag": -1,
+            "loss": 0.0837659154,
+            "scale": 1.3248438436
+          },
+          "empty": {
+            "center": 1532,
+            "lag": 2,
+            "loss": 0.7021346018,
+            "scale": 2525.5293090214
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.0799275418,
+            "scale": 1.2843400917
+          },
+          "inverse_pool": {
+            "center": 770,
+            "lag": -7,
+            "loss": 0.1573133797,
+            "scale": 1.4786922078
+          },
+          "noise": {
+            "center": 1214,
+            "lag": 5,
+            "loss": 0.2074814728,
+            "scale": 302.3862300696
+          },
+          "pool": {
+            "center": 752,
+            "lag": 9,
+            "loss": 0.2537206412,
+            "scale": 1.4638729341
+          },
+          "positive_160": {
+            "center": 770,
+            "lag": -8,
+            "loss": 0.1554029655,
+            "scale": 1.6124523766
+          },
+          "positive_18": {
+            "center": 764,
+            "lag": -2,
+            "loss": 0.056584032,
+            "scale": 1.324518574
+          },
+          "positive_5": {
+            "center": 766,
+            "lag": -4,
+            "loss": 0.046152294,
+            "scale": 1.2331629717
+          },
+          "positive_60": {
+            "center": 772,
+            "lag": -10,
+            "loss": 0.1046047269,
+            "scale": 1.431776154
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -5,
+            "loss": 0.1416643529,
+            "scale": 1.3979581728
+          },
+          "ridge": {
+            "center": 770,
+            "lag": -8,
+            "loss": 0.1315438094,
+            "scale": 1.4054758934
+          },
+          "scramble": {
+            "center": 772,
+            "lag": -6,
+            "loss": 0.079414976,
+            "scale": 1.4022904488
+          },
+          "smooth": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.2221721407,
+            "scale": 1.4653317993
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -5,
+            "loss": 0.2602615241,
+            "scale": 1.5065553155
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -3,
+            "loss": 0.2392535778,
+            "scale": 1.4077620843
+          },
+          "timed": {
+            "center": 766,
+            "lag": 0,
+            "loss": 0.0149738096,
+            "scale": 1.2609841914
+          }
+        },
+        "retained": 257
+      },
+      "FRB20181231C": {
+        "accepted": 4152,
+        "channels": 102,
+        "detection": {
+          "center": 1760,
+          "fraction": 1.0,
+          "snr": 25.4535741489,
+          "width": 48
+        },
+        "dm": 556.1104077216,
+        "max_shift": 2042,
+        "n": 4790,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": 3,
+            "loss": 0.1242805825,
+            "scale": 0.8030748406
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 3,
+            "loss": 0.1746980433,
+            "scale": 0.8014227572
+          },
+          "empty": {
+            "center": 1342,
+            "lag": -24,
+            "loss": 0.8808286237,
+            "scale": 262.3675051704
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.160310775,
+            "scale": 0.8186818635
+          },
+          "inverse_pool": {
+            "center": 766,
+            "lag": 2,
+            "loss": 0.1529629657,
+            "scale": 0.9034327279
+          },
+          "noise": {
+            "center": 1264,
+            "lag": 3,
+            "loss": 0.3085612113,
+            "scale": 6.9486301114
+          },
+          "pool": {
+            "center": 782,
+            "lag": -18,
+            "loss": 0.2036724648,
+            "scale": 0.8977567184
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -1,
+            "loss": 0.1465979542,
+            "scale": 0.9731449307
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.1723420175,
+            "scale": 0.7662829481
+          },
+          "positive_5": {
+            "center": 770,
+            "lag": -3,
+            "loss": 0.2123941577,
+            "scale": 0.7062090797
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.1496389818,
+            "scale": 0.8453582598
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -1,
+            "loss": 0.1753169644,
+            "scale": 0.9387415323
+          },
+          "ridge": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.1850967593,
+            "scale": 0.8143241525
+          },
+          "scramble": {
+            "center": 770,
+            "lag": 1,
+            "loss": 0.1232160164,
+            "scale": 0.8726961765
+          },
+          "smooth": {
+            "center": 772,
+            "lag": -5,
+            "loss": 0.1859087739,
+            "scale": 0.8900995336
+          },
+          "smooth_pool": {
+            "center": 774,
+            "lag": -8,
+            "loss": 0.2060078411,
+            "scale": 0.9463845988
+          },
+          "staggered": {
+            "center": 772,
+            "lag": -5,
+            "loss": 0.291132457,
+            "scale": 0.7383418308
+          },
+          "timed": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.1241909241,
+            "scale": 0.8427075998
+          }
+        },
+        "retained": 102
+      },
+      "FRB20190102A": {
+        "accepted": 4516,
+        "channels": 162,
+        "detection": {
+          "center": 2276,
+          "fraction": 1.0,
+          "snr": 82.1722709711,
+          "width": 192
+        },
+        "dm": 699.0726964366,
+        "max_shift": 2424,
+        "n": 5560,
+        "results": {
+          "blind": {
+            "center": 860,
+            "lag": -11,
+            "loss": 0.075618224,
+            "scale": 3.195679139
+          },
+          "catalog": {
+            "center": 834,
+            "lag": 9,
+            "loss": 0.0828876521,
+            "scale": 3.7632371837
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 52,
+            "loss": 0.7419659067,
+            "scale": 1292.6258548494
+          },
+          "gaussian": {
+            "center": 846,
+            "lag": 1,
+            "loss": 0.0614768023,
+            "scale": 3.4943214576
+          },
+          "inverse_pool": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1233933842,
+            "scale": 3.3453171505
+          },
+          "noise": {
+            "center": 1342,
+            "lag": -26,
+            "loss": 0.7548955516,
+            "scale": 87.6845394
+          },
+          "pool": {
+            "center": 864,
+            "lag": -16,
+            "loss": 0.0882492481,
+            "scale": 3.3301651411
+          },
+          "positive_160": {
+            "center": 858,
+            "lag": -13,
+            "loss": 0.1170710442,
+            "scale": 3.6330962416
+          },
+          "positive_18": {
+            "center": 858,
+            "lag": -17,
+            "loss": 0.2561574777,
+            "scale": 2.6708379984
+          },
+          "positive_5": {
+            "center": 858,
+            "lag": -20,
+            "loss": 0.4641195386,
+            "scale": 1.8903091552
+          },
+          "positive_60": {
+            "center": 858,
+            "lag": -14,
+            "loss": 0.1639274543,
+            "scale": 3.1327832426
+          },
+          "reverse": {
+            "center": 858,
+            "lag": -9,
+            "loss": 0.0634386834,
+            "scale": 3.2935611333
+          },
+          "ridge": {
+            "center": 858,
+            "lag": -14,
+            "loss": 0.1819324216,
+            "scale": 3.0442705896
+          },
+          "scramble": {
+            "center": 858,
+            "lag": -10,
+            "loss": 0.0804254784,
+            "scale": 3.1997242795
+          },
+          "smooth": {
+            "center": 856,
+            "lag": -10,
+            "loss": 0.1089782782,
+            "scale": 3.2052369754
+          },
+          "smooth_pool": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.0693394448,
+            "scale": 3.4267635498
+          },
+          "staggered": {
+            "center": 880,
+            "lag": -38,
+            "loss": 0.2839832381,
+            "scale": 2.5190757619
+          },
+          "timed": {
+            "center": 860,
+            "lag": -11,
+            "loss": 0.0612424772,
+            "scale": 3.2098485337
+          }
+        },
+        "retained": 162
+      },
+      "FRB20190106B": {
+        "accepted": 5580,
+        "channels": 137,
+        "detection": {
+          "center": 3526,
+          "fraction": 1.0,
+          "snr": 77.8674779635,
+          "width": 24
+        },
+        "dm": 316.5274108368,
+        "max_shift": 332,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.1503645691,
+            "scale": 0.7613975542
+          },
+          "catalog": {
+            "center": 768,
+            "lag": -2,
+            "loss": 0.1537256777,
+            "scale": 0.7646097054
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9747824684,
+            "scale": 231.1372444358
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.148704625,
+            "scale": 0.7732724182
+          },
+          "inverse_pool": {
+            "center": 768,
+            "lag": -10,
+            "loss": 0.3446858806,
+            "scale": 0.8109781281
+          },
+          "noise": {
+            "center": 1284,
+            "lag": -4,
+            "loss": 0.2028032096,
+            "scale": 45.6274775553
+          },
+          "pool": {
+            "center": 760,
+            "lag": -4,
+            "loss": 0.3615636416,
+            "scale": 0.8119740325
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1689106647,
+            "scale": 0.9261685039
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1507972339,
+            "scale": 0.7805249431
+          },
+          "positive_5": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1559011897,
+            "scale": 0.7535209576
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1563684896,
+            "scale": 0.8282340477
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -32,
+            "loss": 0.6172388992,
+            "scale": 0.4145641855
+          },
+          "ridge": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1753404814,
+            "scale": 0.815085916
+          },
+          "scramble": {
+            "center": 768,
+            "lag": -10,
+            "loss": 0.2675879156,
+            "scale": 0.7316794807
+          },
+          "smooth": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.2171315792,
+            "scale": 0.8490101346
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -6,
+            "loss": 0.3479607063,
+            "scale": 0.8787401175
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.2410550937,
+            "scale": 0.8002353336
+          },
+          "timed": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1257413085,
+            "scale": 0.7664661247
+          }
+        },
+        "retained": 137
+      },
+      "FRB20190110A": {
+        "accepted": 5510,
+        "channels": 126,
+        "detection": {
+          "center": 2944,
+          "fraction": 1.0,
+          "snr": 81.2223204772,
+          "width": 48
+        },
+        "dm": 472.7942267985,
+        "max_shift": 221,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.0786614996,
+            "scale": 2.7608656336
+          },
+          "catalog": {
+            "center": 790,
+            "lag": -1,
+            "loss": 0.0269799199,
+            "scale": 3.0773357123
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 50,
+            "loss": 0.910839602,
+            "scale": 585.9819433313
+          },
+          "gaussian": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1050255251,
+            "scale": 2.6490155514
+          },
+          "inverse_pool": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.1233348979,
+            "scale": 2.9958018293
+          },
+          "noise": {
+            "center": 246,
+            "lag": 8,
+            "loss": 0.477611794,
+            "scale": 66.1655118878
+          },
+          "pool": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1482520078,
+            "scale": 3.0240323398
+          },
+          "positive_160": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1146619113,
+            "scale": 3.1596505807
+          },
+          "positive_18": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1133192801,
+            "scale": 2.5544852273
+          },
+          "positive_5": {
+            "center": 782,
+            "lag": 10,
+            "loss": 0.1287988824,
+            "scale": 2.3955296589
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1069812236,
+            "scale": 2.7835547908
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 13,
+            "loss": 0.1190945481,
+            "scale": 2.5940760573
+          },
+          "ridge": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1601563339,
+            "scale": 2.6302275274
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.091523053,
+            "scale": 2.9915859682
+          },
+          "smooth": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.1632674255,
+            "scale": 2.8855241491
+          },
+          "smooth_pool": {
+            "center": 788,
+            "lag": 2,
+            "loss": 0.1963200527,
+            "scale": 3.1386031578
+          },
+          "staggered": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.31401936,
+            "scale": 2.2882665957
+          },
+          "timed": {
+            "center": 788,
+            "lag": 4,
+            "loss": 0.0582065972,
+            "scale": 2.741542436
+          }
+        },
+        "retained": 126
+      }
+    },
+    "coarse_0.20": {
+      "FRB20181209A": {
+        "accepted": 4427,
+        "channels": 329,
+        "detection": {
+          "center": 2302,
+          "fraction": 1.0,
+          "snr": 162.1637167356,
+          "width": 12
+        },
+        "dm": 328.5823744022,
+        "max_shift": 502,
+        "n": 6326,
+        "results": {
+          "blind": {
+            "center": 782,
+            "lag": -6,
+            "loss": 0.0593418112,
+            "scale": 2.1497020959
+          },
+          "catalog": {
+            "center": 776,
+            "lag": -3,
+            "loss": 0.0070999571,
+            "scale": 2.2978793254
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9202702902,
+            "scale": 859.4056756013
+          },
+          "gaussian": {
+            "center": 778,
+            "lag": -3,
+            "loss": 0.0577972337,
+            "scale": 2.0405806695
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": -4,
+            "loss": 0.1031422053,
+            "scale": 2.4359432769
+          },
+          "noise": {
+            "center": 10,
+            "lag": -2,
+            "loss": 0.0886359776,
+            "scale": 46.6488664168
+          },
+          "pool": {
+            "center": 776,
+            "lag": 2,
+            "loss": 0.1661041978,
+            "scale": 2.4018911839
+          },
+          "positive_160": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.0795801306,
+            "scale": 2.4749229393
+          },
+          "positive_18": {
+            "center": 776,
+            "lag": -3,
+            "loss": 0.0294204832,
+            "scale": 2.0753545477
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": -5,
+            "loss": 0.0217578659,
+            "scale": 1.9932534273
+          },
+          "positive_60": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.0521466667,
+            "scale": 2.2118656268
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -2,
+            "loss": 0.0773151161,
+            "scale": 2.0889790734
+          },
+          "ridge": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.0690912951,
+            "scale": 2.1694757916
+          },
+          "scramble": {
+            "center": 782,
+            "lag": -2,
+            "loss": 0.0440094753,
+            "scale": 2.2110241254
+          },
+          "smooth": {
+            "center": 780,
+            "lag": -7,
+            "loss": 0.1295160428,
+            "scale": 2.2894612464
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -7,
+            "loss": 0.2275224951,
+            "scale": 2.4666682438
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -9,
+            "loss": 0.134795116,
+            "scale": 2.1712515554
+          },
+          "timed": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.0084171664,
+            "scale": 2.0173009073
+          }
+        },
+        "retained": 329
+      },
+      "FRB20181220A": {
+        "accepted": 5509,
+        "channels": 126,
+        "detection": {
+          "center": 3674,
+          "fraction": 1.0,
+          "snr": 41.3881143326,
+          "width": 24
+        },
+        "dm": 209.5058801718,
+        "max_shift": 327,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 784,
+            "lag": -1,
+            "loss": 0.0834124883,
+            "scale": 0.9720663791
+          },
+          "catalog": {
+            "center": 774,
+            "lag": 5,
+            "loss": 0.0516855116,
+            "scale": 0.9541345538
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9035616355,
+            "scale": 207.9489218952
+          },
+          "gaussian": {
+            "center": 780,
+            "lag": 0,
+            "loss": 0.1147987805,
+            "scale": 0.9064636372
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": 0,
+            "loss": 0.0892925683,
+            "scale": 1.06025001
+          },
+          "noise": {
+            "center": 618,
+            "lag": 2,
+            "loss": 0.161532092,
+            "scale": 13.9741068725
+          },
+          "pool": {
+            "center": 790,
+            "lag": -7,
+            "loss": 0.1178349669,
+            "scale": 1.0680560242
+          },
+          "positive_160": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.0702762324,
+            "scale": 1.0995709946
+          },
+          "positive_18": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.0535246683,
+            "scale": 0.9273034237
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.0510044315,
+            "scale": 0.906047018
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": -6,
+            "loss": 0.060477454,
+            "scale": 0.9823091812
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 3,
+            "loss": 0.1310436427,
+            "scale": 0.851594541
+          },
+          "ridge": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.0875727739,
+            "scale": 0.9452859687
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 1,
+            "loss": 0.0931777567,
+            "scale": 0.8823275333
+          },
+          "smooth": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.1007095482,
+            "scale": 1.0177585644
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -3,
+            "loss": 0.1710696028,
+            "scale": 1.1080726808
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.152898933,
+            "scale": 0.9107112543
+          },
+          "timed": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.0532137034,
+            "scale": 0.9275444949
+          }
+        },
+        "retained": 126
+      },
+      "FRB20181221A": {
+        "accepted": 9701,
+        "channels": 134,
+        "detection": {
+          "center": 2568,
+          "fraction": 1.0,
+          "snr": 84.2625068693,
+          "width": 96
+        },
+        "dm": 316.3212905379,
+        "max_shift": 472,
+        "n": 15538,
+        "results": {
+          "blind": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.0317704292,
+            "scale": 0.8978486508
+          },
+          "catalog": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0338056224,
+            "scale": 0.9209457612
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.6771481664,
+            "scale": 889.5873459289
+          },
+          "gaussian": {
+            "center": 812,
+            "lag": -2,
+            "loss": 0.0774205095,
+            "scale": 0.9113469638
+          },
+          "inverse_pool": {
+            "center": 814,
+            "lag": -3,
+            "loss": 0.01643408,
+            "scale": 0.9686847672
+          },
+          "noise": {
+            "center": 330,
+            "lag": 7,
+            "loss": 0.2336625892,
+            "scale": 38.9562096206
+          },
+          "pool": {
+            "center": 816,
+            "lag": -5,
+            "loss": 0.0163481177,
+            "scale": 0.9271784734
+          },
+          "positive_160": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0101466801,
+            "scale": 1.048670188
+          },
+          "positive_18": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0197358813,
+            "scale": 0.9054565297
+          },
+          "positive_5": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0335654734,
+            "scale": 0.8803843344
+          },
+          "positive_60": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0128511346,
+            "scale": 0.9518085627
+          },
+          "reverse": {
+            "center": 818,
+            "lag": -8,
+            "loss": 0.042911885,
+            "scale": 0.8971870836
+          },
+          "ridge": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.014686963,
+            "scale": 0.9492528053
+          },
+          "scramble": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0300865927,
+            "scale": 0.9302764037
+          },
+          "smooth": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0114296263,
+            "scale": 0.9191244985
+          },
+          "smooth_pool": {
+            "center": 834,
+            "lag": -23,
+            "loss": 0.0200803159,
+            "scale": 0.9388737951
+          },
+          "staggered": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0176823575,
+            "scale": 0.9035175036
+          },
+          "timed": {
+            "center": 810,
+            "lag": -1,
+            "loss": 0.0284863816,
+            "scale": 0.9180048368
+          }
+        },
+        "retained": 134
+      },
+      "FRB20181221B": {
+        "accepted": 6060,
+        "channels": 256,
+        "detection": {
+          "center": 3172,
+          "fraction": 1.0,
+          "snr": 108.520166184,
+          "width": 48
+        },
+        "dm": 1394.8667734864,
+        "max_shift": 384,
+        "n": 8078,
+        "results": {
+          "blind": {
+            "center": 766,
+            "lag": 0,
+            "loss": 0.0160691718,
+            "scale": 1.2805254056
+          },
+          "catalog": {
+            "center": 768,
+            "lag": -1,
+            "loss": 0.060285297,
+            "scale": 1.3158237181
+          },
+          "empty": {
+            "center": 1532,
+            "lag": -2,
+            "loss": 0.6991736083,
+            "scale": 2640.5180289344
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": -1,
+            "loss": 0.0561773754,
+            "scale": 1.2765238908
+          },
+          "inverse_pool": {
+            "center": 770,
+            "lag": -7,
+            "loss": 0.121287706,
+            "scale": 1.4714236187
+          },
+          "noise": {
+            "center": 1214,
+            "lag": 4,
+            "loss": 0.1873454044,
+            "scale": 304.3033846689
+          },
+          "pool": {
+            "center": 752,
+            "lag": 10,
+            "loss": 0.2107749817,
+            "scale": 1.4686199527
+          },
+          "positive_160": {
+            "center": 770,
+            "lag": -7,
+            "loss": 0.1202965174,
+            "scale": 1.6029453864
+          },
+          "positive_18": {
+            "center": 764,
+            "lag": -1,
+            "loss": 0.0351414759,
+            "scale": 1.3197225342
+          },
+          "positive_5": {
+            "center": 766,
+            "lag": -3,
+            "loss": 0.02343474,
+            "scale": 1.247968859
+          },
+          "positive_60": {
+            "center": 772,
+            "lag": -9,
+            "loss": 0.0749218311,
+            "scale": 1.4230087972
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -6,
+            "loss": 0.1054404229,
+            "scale": 1.3953563938
+          },
+          "ridge": {
+            "center": 770,
+            "lag": -8,
+            "loss": 0.0988299477,
+            "scale": 1.3985576278
+          },
+          "scramble": {
+            "center": 772,
+            "lag": -7,
+            "loss": 0.0604361396,
+            "scale": 1.387986153
+          },
+          "smooth": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.1830430078,
+            "scale": 1.4599658671
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -5,
+            "loss": 0.2221196389,
+            "scale": 1.4985216187
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.1958001146,
+            "scale": 1.4124588756
+          },
+          "timed": {
+            "center": 766,
+            "lag": -1,
+            "loss": 0.0095182638,
+            "scale": 1.2546208196
+          }
+        },
+        "retained": 257
+      },
+      "FRB20181231C": {
+        "accepted": 4152,
+        "channels": 102,
+        "detection": {
+          "center": 1760,
+          "fraction": 1.0,
+          "snr": 25.4535741489,
+          "width": 48
+        },
+        "dm": 556.1104077216,
+        "max_shift": 2042,
+        "n": 4790,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.064932158,
+            "scale": 0.8069939289
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.1149126868,
+            "scale": 0.8116782834
+          },
+          "empty": {
+            "center": 1342,
+            "lag": -27,
+            "loss": 0.8650531246,
+            "scale": 272.3776430454
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.0972839144,
+            "scale": 0.8172198509
+          },
+          "inverse_pool": {
+            "center": 766,
+            "lag": 2,
+            "loss": 0.0786075865,
+            "scale": 0.905859379
+          },
+          "noise": {
+            "center": 1264,
+            "lag": 2,
+            "loss": 0.2522131328,
+            "scale": 6.9982292816
+          },
+          "pool": {
+            "center": 782,
+            "lag": -16,
+            "loss": 0.1211402814,
+            "scale": 0.9069202055
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.0747101368,
+            "scale": 0.9734752612
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.0878319202,
+            "scale": 0.7848294066
+          },
+          "positive_5": {
+            "center": 770,
+            "lag": -2,
+            "loss": 0.1023693435,
+            "scale": 0.7520419868
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.0750008523,
+            "scale": 0.8520593029
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -1,
+            "loss": 0.108467481,
+            "scale": 0.9320437119
+          },
+          "ridge": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.1086688744,
+            "scale": 0.8216177163
+          },
+          "scramble": {
+            "center": 770,
+            "lag": 1,
+            "loss": 0.0640048629,
+            "scale": 0.8685427584
+          },
+          "smooth": {
+            "center": 772,
+            "lag": -5,
+            "loss": 0.110572348,
+            "scale": 0.8909571431
+          },
+          "smooth_pool": {
+            "center": 774,
+            "lag": -7,
+            "loss": 0.1350018329,
+            "scale": 0.9400670829
+          },
+          "staggered": {
+            "center": 772,
+            "lag": -5,
+            "loss": 0.2036077507,
+            "scale": 0.7573979196
+          },
+          "timed": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.0636074841,
+            "scale": 0.8422224829
+          }
+        },
+        "retained": 102
+      },
+      "FRB20190102A": {
+        "accepted": 4516,
+        "channels": 162,
+        "detection": {
+          "center": 2276,
+          "fraction": 1.0,
+          "snr": 82.1722709711,
+          "width": 192
+        },
+        "dm": 699.0726964366,
+        "max_shift": 2424,
+        "n": 5560,
+        "results": {
+          "blind": {
+            "center": 860,
+            "lag": -11,
+            "loss": 0.0663572562,
+            "scale": 3.2182237312
+          },
+          "catalog": {
+            "center": 834,
+            "lag": 10,
+            "loss": 0.0403588602,
+            "scale": 3.934806582
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 50,
+            "loss": 0.7235089491,
+            "scale": 1387.103127972
+          },
+          "gaussian": {
+            "center": 846,
+            "lag": 0,
+            "loss": 0.0570727742,
+            "scale": 3.4935915184
+          },
+          "inverse_pool": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1082374218,
+            "scale": 3.39177342
+          },
+          "noise": {
+            "center": 1342,
+            "lag": -20,
+            "loss": 0.734729245,
+            "scale": 94.6148553149
+          },
+          "pool": {
+            "center": 864,
+            "lag": -17,
+            "loss": 0.0776537175,
+            "scale": 3.3581893696
+          },
+          "positive_160": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1032221722,
+            "scale": 3.6765617174
+          },
+          "positive_18": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1973683549,
+            "scale": 2.8686759093
+          },
+          "positive_5": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.330165194,
+            "scale": 2.3578712262
+          },
+          "positive_60": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1380277279,
+            "scale": 3.2163806737
+          },
+          "reverse": {
+            "center": 858,
+            "lag": -9,
+            "loss": 0.0554518143,
+            "scale": 3.3108802339
+          },
+          "ridge": {
+            "center": 858,
+            "lag": -13,
+            "loss": 0.1583791144,
+            "scale": 3.1237183705
+          },
+          "scramble": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.0693864385,
+            "scale": 3.2284591001
+          },
+          "smooth": {
+            "center": 856,
+            "lag": -10,
+            "loss": 0.0923429234,
+            "scale": 3.254985681
+          },
+          "smooth_pool": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.0639208244,
+            "scale": 3.4336226645
+          },
+          "staggered": {
+            "center": 880,
+            "lag": -36,
+            "loss": 0.2473582267,
+            "scale": 2.6389523784
+          },
+          "timed": {
+            "center": 860,
+            "lag": -12,
+            "loss": 0.053195537,
+            "scale": 3.2283414595
+          }
+        },
+        "retained": 162
+      },
+      "FRB20190106B": {
+        "accepted": 5580,
+        "channels": 137,
+        "detection": {
+          "center": 3526,
+          "fraction": 1.0,
+          "snr": 77.8674779635,
+          "width": 24
+        },
+        "dm": 316.5274108368,
+        "max_shift": 332,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0439099258,
+            "scale": 0.7620442801
+          },
+          "catalog": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.0472923632,
+            "scale": 0.7640788277
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9691681826,
+            "scale": 233.2457042858
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.0470009123,
+            "scale": 0.7698078196
+          },
+          "inverse_pool": {
+            "center": 768,
+            "lag": -8,
+            "loss": 0.2292085934,
+            "scale": 0.8292688823
+          },
+          "noise": {
+            "center": 1284,
+            "lag": -4,
+            "loss": 0.1227348308,
+            "scale": 44.5078834333
+          },
+          "pool": {
+            "center": 760,
+            "lag": 1,
+            "loss": 0.2345926052,
+            "scale": 0.828529277
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0711846478,
+            "scale": 0.9155286525
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0591337022,
+            "scale": 0.7763834252
+          },
+          "positive_5": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0623460435,
+            "scale": 0.7585442152
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0619159726,
+            "scale": 0.8205531054
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -34,
+            "loss": 0.5145842454,
+            "scale": 0.5264117133
+          },
+          "ridge": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0806252976,
+            "scale": 0.8084379676
+          },
+          "scramble": {
+            "center": 768,
+            "lag": -9,
+            "loss": 0.1925966148,
+            "scale": 0.742526445
+          },
+          "smooth": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1151295426,
+            "scale": 0.8375244009
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -5,
+            "loss": 0.2406030548,
+            "scale": 0.8722777271
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.146029479,
+            "scale": 0.790506184
+          },
+          "timed": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.0378890833,
+            "scale": 0.7607184353
+          }
+        },
+        "retained": 137
+      },
+      "FRB20190110A": {
+        "accepted": 5510,
+        "channels": 126,
+        "detection": {
+          "center": 2944,
+          "fraction": 1.0,
+          "snr": 81.2223204772,
+          "width": 48
+        },
+        "dm": 472.7942267985,
+        "max_shift": 221,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0313005052,
+            "scale": 2.7498722871
+          },
+          "catalog": {
+            "center": 790,
+            "lag": 0,
+            "loss": 0.0122425496,
+            "scale": 3.0914155179
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 50,
+            "loss": 0.8964856188,
+            "scale": 611.3349771914
+          },
+          "gaussian": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0534727232,
+            "scale": 2.6457196581
+          },
+          "inverse_pool": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0752575762,
+            "scale": 2.9957987885
+          },
+          "noise": {
+            "center": 246,
+            "lag": 7,
+            "loss": 0.4316709159,
+            "scale": 69.3669067704
+          },
+          "pool": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1066003434,
+            "scale": 2.9945018935
+          },
+          "positive_160": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.0593752143,
+            "scale": 3.1538888757
+          },
+          "positive_18": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.053989793,
+            "scale": 2.6135753201
+          },
+          "positive_5": {
+            "center": 782,
+            "lag": 8,
+            "loss": 0.05593181,
+            "scale": 2.5371982731
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.0533846437,
+            "scale": 2.796504622
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 10,
+            "loss": 0.0619558734,
+            "scale": 2.7362118506
+          },
+          "ridge": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.0982635744,
+            "scale": 2.6607547367
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0427433033,
+            "scale": 2.9648081127
+          },
+          "smooth": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.0973309786,
+            "scale": 2.8862344158
+          },
+          "smooth_pool": {
+            "center": 788,
+            "lag": 2,
+            "loss": 0.1364620889,
+            "scale": 3.1064907799
+          },
+          "staggered": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.2344209185,
+            "scale": 2.3631924051
+          },
+          "timed": {
+            "center": 788,
+            "lag": 3,
+            "loss": 0.0211673981,
+            "scale": 2.7353159101
+          }
+        },
+        "retained": 126
+      }
+    },
+    "coherent_0.05": {
+      "FRB20181209A": {
+        "accepted": 4427,
+        "channels": 329,
+        "detection": {
+          "center": 2302,
+          "fraction": 1.0,
+          "snr": 163.344066281,
+          "width": 12
+        },
+        "dm": 328.6067179471,
+        "max_shift": 496,
+        "n": 6326,
+        "results": {
+          "blind": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.1941447875,
+            "scale": 2.2324778264
+          },
+          "catalog": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.0510582268,
+            "scale": 2.3002870994
+          },
+          "empty": {
+            "center": 230,
+            "lag": -58,
+            "loss": 0.9442939253,
+            "scale": 834.4890269415
+          },
+          "gaussian": {
+            "center": 778,
+            "lag": -1,
+            "loss": 0.1903453618,
+            "scale": 2.0942483191
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": -2,
+            "loss": 0.2339800622,
+            "scale": 2.5063254709
+          },
+          "noise": {
+            "center": 10,
+            "lag": 2,
+            "loss": 0.095660166,
+            "scale": 45.9575668408
+          },
+          "pool": {
+            "center": 776,
+            "lag": 1,
+            "loss": 0.3365341803,
+            "scale": 2.4161342172
+          },
+          "positive_160": {
+            "center": 780,
+            "lag": -6,
+            "loss": 0.2380294793,
+            "scale": 2.5335089021
+          },
+          "positive_18": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.1160425301,
+            "scale": 2.1324104429
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": -4,
+            "loss": 0.070284669,
+            "scale": 1.9680704986
+          },
+          "positive_60": {
+            "center": 780,
+            "lag": -6,
+            "loss": 0.183796414,
+            "scale": 2.2764074252
+          },
+          "reverse": {
+            "center": 786,
+            "lag": 1,
+            "loss": 0.1816830783,
+            "scale": 1.5956472196
+          },
+          "ridge": {
+            "center": 780,
+            "lag": -6,
+            "loss": 0.2089116704,
+            "scale": 2.2289151743
+          },
+          "scramble": {
+            "center": 782,
+            "lag": 1,
+            "loss": 0.0837432962,
+            "scale": 2.2639750442
+          },
+          "smooth": {
+            "center": 780,
+            "lag": -6,
+            "loss": 0.2999386576,
+            "scale": 2.3431599312
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -4,
+            "loss": 0.4002119945,
+            "scale": 2.5132016883
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -7,
+            "loss": 0.301311087,
+            "scale": 2.1943193242
+          },
+          "timed": {
+            "center": 776,
+            "lag": -1,
+            "loss": 0.0457605186,
+            "scale": 2.1033816891
+          }
+        },
+        "retained": 329
+      },
+      "FRB20181220A": {
+        "accepted": 5509,
+        "channels": 126,
+        "detection": {
+          "center": 3674,
+          "fraction": 1.0,
+          "snr": 43.1932036293,
+          "width": 24
+        },
+        "dm": 209.5305885754,
+        "max_shift": 325,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 784,
+            "lag": 0,
+            "loss": 0.1985944262,
+            "scale": 1.0460721514
+          },
+          "catalog": {
+            "center": 774,
+            "lag": 6,
+            "loss": 0.2146914407,
+            "scale": 0.9554827019
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.927408777,
+            "scale": 216.8467243835
+          },
+          "gaussian": {
+            "center": 780,
+            "lag": 1,
+            "loss": 0.236847802,
+            "scale": 0.9629795429
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": 3,
+            "loss": 0.1882846429,
+            "scale": 1.1208882251
+          },
+          "noise": {
+            "center": 618,
+            "lag": 5,
+            "loss": 0.2651260555,
+            "scale": 12.5325636631
+          },
+          "pool": {
+            "center": 790,
+            "lag": -8,
+            "loss": 0.2615749413,
+            "scale": 1.1272901943
+          },
+          "positive_160": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.2082754028,
+            "scale": 1.1675306081
+          },
+          "positive_18": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.1810698482,
+            "scale": 0.9545958137
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": 0,
+            "loss": 0.1925355399,
+            "scale": 0.8971814198
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": -6,
+            "loss": 0.1892241733,
+            "scale": 1.0344549735
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.3551993656,
+            "scale": 0.6240960376
+          },
+          "ridge": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.233317706,
+            "scale": 0.98346466
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 4,
+            "loss": 0.2483104032,
+            "scale": 0.7572509224
+          },
+          "smooth": {
+            "center": 782,
+            "lag": -3,
+            "loss": 0.2499483734,
+            "scale": 1.0887383889
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -1,
+            "loss": 0.3235418272,
+            "scale": 1.1890866682
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -2,
+            "loss": 0.3028147847,
+            "scale": 0.9459583068
+          },
+          "timed": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.1276423886,
+            "scale": 1.004420172
+          }
+        },
+        "retained": 126
+      },
+      "FRB20181221A": {
+        "accepted": 9701,
+        "channels": 134,
+        "detection": {
+          "center": 2568,
+          "fraction": 1.0,
+          "snr": 83.8691752412,
+          "width": 96
+        },
+        "dm": 316.5871906313,
+        "max_shift": 455,
+        "n": 15538,
+        "results": {
+          "blind": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.042970598,
+            "scale": 0.9007713781
+          },
+          "catalog": {
+            "center": 808,
+            "lag": 3,
+            "loss": 0.058312155,
+            "scale": 0.9129163879
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.684309264,
+            "scale": 887.9020291091
+          },
+          "gaussian": {
+            "center": 812,
+            "lag": -2,
+            "loss": 0.0789485635,
+            "scale": 0.9208164867
+          },
+          "inverse_pool": {
+            "center": 814,
+            "lag": -7,
+            "loss": 0.058596709,
+            "scale": 0.9484166637
+          },
+          "noise": {
+            "center": 330,
+            "lag": 6,
+            "loss": 0.2673802834,
+            "scale": 37.6198131043
+          },
+          "pool": {
+            "center": 816,
+            "lag": -6,
+            "loss": 0.040632948,
+            "scale": 0.9206100172
+          },
+          "positive_160": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0338758492,
+            "scale": 1.0424166785
+          },
+          "positive_18": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.0852592623,
+            "scale": 0.8608517233
+          },
+          "positive_5": {
+            "center": 810,
+            "lag": 2,
+            "loss": 0.1815069701,
+            "scale": 0.7581425884
+          },
+          "positive_60": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.0473819049,
+            "scale": 0.9359671876
+          },
+          "reverse": {
+            "center": 818,
+            "lag": -14,
+            "loss": 0.1083914418,
+            "scale": 0.8558073847
+          },
+          "ridge": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.0492659386,
+            "scale": 0.9329162251
+          },
+          "scramble": {
+            "center": 810,
+            "lag": -2,
+            "loss": 0.0520804702,
+            "scale": 0.9259450438
+          },
+          "smooth": {
+            "center": 808,
+            "lag": 1,
+            "loss": 0.0265793152,
+            "scale": 0.9204376929
+          },
+          "smooth_pool": {
+            "center": 834,
+            "lag": -24,
+            "loss": 0.0302845743,
+            "scale": 0.9445316637
+          },
+          "staggered": {
+            "center": 808,
+            "lag": 0,
+            "loss": 0.0485412597,
+            "scale": 0.8904394171
+          },
+          "timed": {
+            "center": 810,
+            "lag": -2,
+            "loss": 0.0495949389,
+            "scale": 0.9138313144
+          }
+        },
+        "retained": 134
+      },
+      "FRB20181221B": {
+        "accepted": 6060,
+        "channels": 256,
+        "detection": {
+          "center": 3174,
+          "fraction": 1.0,
+          "snr": 106.367803446,
+          "width": 48
+        },
+        "dm": 1394.8746960013,
+        "max_shift": 383,
+        "n": 8078,
+        "results": {
+          "blind": {
+            "center": 766,
+            "lag": 3,
+            "loss": 0.0330632029,
+            "scale": 1.2650588893
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 1,
+            "loss": 0.0957446722,
+            "scale": 1.299891099
+          },
+          "empty": {
+            "center": 1532,
+            "lag": 5,
+            "loss": 0.7046519541,
+            "scale": 2391.9001133527
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.0916407994,
+            "scale": 1.2607094159
+          },
+          "inverse_pool": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1726193704,
+            "scale": 1.450053196
+          },
+          "noise": {
+            "center": 1214,
+            "lag": 8,
+            "loss": 0.2192072884,
+            "scale": 294.8687125879
+          },
+          "pool": {
+            "center": 752,
+            "lag": 10,
+            "loss": 0.2735196335,
+            "scale": 1.4254740793
+          },
+          "positive_160": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1705658929,
+            "scale": 1.5816650766
+          },
+          "positive_18": {
+            "center": 764,
+            "lag": 0,
+            "loss": 0.0701729794,
+            "scale": 1.2966530709
+          },
+          "positive_5": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.0659917902,
+            "scale": 1.194128048
+          },
+          "positive_60": {
+            "center": 772,
+            "lag": -8,
+            "loss": 0.1191698311,
+            "scale": 1.4040508518
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -2,
+            "loss": 0.1569337994,
+            "scale": 1.3693023497
+          },
+          "ridge": {
+            "center": 770,
+            "lag": -6,
+            "loss": 0.1468135968,
+            "scale": 1.3776662673
+          },
+          "scramble": {
+            "center": 772,
+            "lag": -4,
+            "loss": 0.089722009,
+            "scale": 1.3776313688
+          },
+          "smooth": {
+            "center": 766,
+            "lag": 0,
+            "loss": 0.2376934243,
+            "scale": 1.4363714885
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.2753008569,
+            "scale": 1.4776431359
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -1,
+            "loss": 0.2630366966,
+            "scale": 1.3632223824
+          },
+          "timed": {
+            "center": 766,
+            "lag": 2,
+            "loss": 0.0214105194,
+            "scale": 1.2372029993
+          }
+        },
+        "retained": 257
+      },
+      "FRB20181231C": {
+        "accepted": 4152,
+        "channels": 102,
+        "detection": {
+          "center": 1762,
+          "fraction": 1.0,
+          "snr": 23.7736722099,
+          "width": 48
+        },
+        "dm": 556.1811152207,
+        "max_shift": 2047,
+        "n": 4790,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": 5,
+            "loss": 0.2062612945,
+            "scale": 0.7535877625
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 6,
+            "loss": 0.251746655,
+            "scale": 0.7511435788
+          },
+          "empty": {
+            "center": 1342,
+            "lag": -24,
+            "loss": 0.9118234725,
+            "scale": 219.6090083793
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 5,
+            "loss": 0.238242219,
+            "scale": 0.7711752418
+          },
+          "inverse_pool": {
+            "center": 766,
+            "lag": 5,
+            "loss": 0.2420172457,
+            "scale": 0.8448637825
+          },
+          "noise": {
+            "center": 1264,
+            "lag": 6,
+            "loss": 0.3907033252,
+            "scale": 6.4336101441
+          },
+          "pool": {
+            "center": 782,
+            "lag": -17,
+            "loss": 0.297412626,
+            "scale": 0.8308524803
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.2390179489,
+            "scale": 0.9089274098
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.2676799586,
+            "scale": 0.7075912688
+          },
+          "positive_5": {
+            "center": 770,
+            "lag": -2,
+            "loss": 0.3253906278,
+            "scale": 0.6286418317
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.2421954868,
+            "scale": 0.7876607632
+          },
+          "reverse": {
+            "center": 772,
+            "lag": 1,
+            "loss": 0.2538533538,
+            "scale": 0.8849613839
+          },
+          "ridge": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.2813648782,
+            "scale": 0.7550861002
+          },
+          "scramble": {
+            "center": 770,
+            "lag": 3,
+            "loss": 0.2046373124,
+            "scale": 0.8217224588
+          },
+          "smooth": {
+            "center": 772,
+            "lag": -3,
+            "loss": 0.2794037028,
+            "scale": 0.828611014
+          },
+          "smooth_pool": {
+            "center": 774,
+            "lag": -6,
+            "loss": 0.2931105421,
+            "scale": 0.8857437995
+          },
+          "staggered": {
+            "center": 772,
+            "lag": -2,
+            "loss": 0.4164519144,
+            "scale": 0.646880783
+          },
+          "timed": {
+            "center": 768,
+            "lag": 4,
+            "loss": 0.2066897567,
+            "scale": 0.7921092663
+          }
+        },
+        "retained": 102
+      },
+      "FRB20190102A": {
+        "accepted": 4516,
+        "channels": 162,
+        "detection": {
+          "center": 2278,
+          "fraction": 1.0,
+          "snr": 79.3003145181,
+          "width": 192
+        },
+        "dm": 699.2028491031,
+        "max_shift": 2439,
+        "n": 5560,
+        "results": {
+          "blind": {
+            "center": 860,
+            "lag": -12,
+            "loss": 0.0844115208,
+            "scale": 3.0718125449
+          },
+          "catalog": {
+            "center": 834,
+            "lag": 1,
+            "loss": 0.1348910856,
+            "scale": 3.4661287238
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 63,
+            "loss": 0.7595032662,
+            "scale": 1184.4556233674
+          },
+          "gaussian": {
+            "center": 846,
+            "lag": 1,
+            "loss": 0.0663386173,
+            "scale": 3.3705952747
+          },
+          "inverse_pool": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.1354980446,
+            "scale": 3.2050720983
+          },
+          "noise": {
+            "center": 1342,
+            "lag": -21,
+            "loss": 0.7656177722,
+            "scale": 81.8145385844
+          },
+          "pool": {
+            "center": 864,
+            "lag": -15,
+            "loss": 0.1074290778,
+            "scale": 3.1778744362
+          },
+          "positive_160": {
+            "center": 858,
+            "lag": -13,
+            "loss": 0.1292287543,
+            "scale": 3.4816325166
+          },
+          "positive_18": {
+            "center": 858,
+            "lag": -15,
+            "loss": 0.2909603689,
+            "scale": 2.4773001383
+          },
+          "positive_5": {
+            "center": 858,
+            "lag": -16,
+            "loss": 0.5352134816,
+            "scale": 1.6028856945
+          },
+          "positive_60": {
+            "center": 858,
+            "lag": -14,
+            "loss": 0.1801828609,
+            "scale": 2.9844183465
+          },
+          "reverse": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.0698559817,
+            "scale": 3.1710314604
+          },
+          "ridge": {
+            "center": 858,
+            "lag": -14,
+            "loss": 0.2031798653,
+            "scale": 2.8894934602
+          },
+          "scramble": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.0912883492,
+            "scale": 3.0711671628
+          },
+          "smooth": {
+            "center": 856,
+            "lag": -5,
+            "loss": 0.1284372066,
+            "scale": 3.0567734719
+          },
+          "smooth_pool": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.079683806,
+            "scale": 3.2939177561
+          },
+          "staggered": {
+            "center": 880,
+            "lag": -47,
+            "loss": 0.3539441673,
+            "scale": 2.2190941938
+          },
+          "timed": {
+            "center": 860,
+            "lag": -12,
+            "loss": 0.0719425363,
+            "scale": 3.0828801863
+          }
+        },
+        "retained": 162
+      },
+      "FRB20190106B": {
+        "accepted": 5580,
+        "channels": 137,
+        "detection": {
+          "center": 3526,
+          "fraction": 1.0,
+          "snr": 73.1212642585,
+          "width": 24
+        },
+        "dm": 316.5507963945,
+        "max_shift": 330,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.2770165235,
+            "scale": 0.7213801881
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 0,
+            "loss": 0.2701177043,
+            "scale": 0.7275817095
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.982785763,
+            "scale": 197.6252368
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": -2,
+            "loss": 0.2700634583,
+            "scale": 0.7362645118
+          },
+          "inverse_pool": {
+            "center": 768,
+            "lag": -10,
+            "loss": 0.454201442,
+            "scale": 0.7588457221
+          },
+          "noise": {
+            "center": 1284,
+            "lag": -4,
+            "loss": 0.3110618101,
+            "scale": 43.7023778408
+          },
+          "pool": {
+            "center": 760,
+            "lag": -7,
+            "loss": 0.4715336519,
+            "scale": 0.7579163583
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.2890919685,
+            "scale": 0.8822696463
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.2713202786,
+            "scale": 0.7411532088
+          },
+          "positive_5": {
+            "center": 768,
+            "lag": -5,
+            "loss": 0.2791209598,
+            "scale": 0.7068401447
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.2769440516,
+            "scale": 0.7884154912
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -31,
+            "loss": 0.6450681969,
+            "scale": 0.3696243767
+          },
+          "ridge": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.2953127264,
+            "scale": 0.7746866156
+          },
+          "scramble": {
+            "center": 768,
+            "lag": -10,
+            "loss": 0.3388536105,
+            "scale": 0.7022055332
+          },
+          "smooth": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.3336674523,
+            "scale": 0.8084623891
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -6,
+            "loss": 0.4514305917,
+            "scale": 0.8340309482
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -1,
+            "loss": 0.3535059654,
+            "scale": 0.7587772654
+          },
+          "timed": {
+            "center": 770,
+            "lag": -4,
+            "loss": 0.2433699115,
+            "scale": 0.7316282859
+          }
+        },
+        "retained": 137
+      },
+      "FRB20190110A": {
+        "accepted": 5510,
+        "channels": 126,
+        "detection": {
+          "center": 2944,
+          "fraction": 1.0,
+          "snr": 81.7934210645,
+          "width": 48
+        },
+        "dm": 472.8307678421,
+        "max_shift": 218,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1108572165,
+            "scale": 2.7877655213
+          },
+          "catalog": {
+            "center": 790,
+            "lag": -1,
+            "loss": 0.0494768058,
+            "scale": 3.0713325406
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 49,
+            "loss": 0.9168632153,
+            "scale": 576.7926620148
+          },
+          "gaussian": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1366707661,
+            "scale": 2.6754463893
+          },
+          "inverse_pool": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.1513900528,
+            "scale": 3.02461301
+          },
+          "noise": {
+            "center": 246,
+            "lag": 8,
+            "loss": 0.5007257855,
+            "scale": 65.54664083
+          },
+          "pool": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1714641662,
+            "scale": 3.0562214687
+          },
+          "positive_160": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1496357792,
+            "scale": 3.1844207473
+          },
+          "positive_18": {
+            "center": 784,
+            "lag": 8,
+            "loss": 0.1616231807,
+            "scale": 2.5144393919
+          },
+          "positive_5": {
+            "center": 782,
+            "lag": 12,
+            "loss": 0.1920258917,
+            "scale": 2.2714507442
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1442279578,
+            "scale": 2.7916991564
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 14,
+            "loss": 0.1439365488,
+            "scale": 2.5477373072
+          },
+          "ridge": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.2005351151,
+            "scale": 2.625889218
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1226084765,
+            "scale": 3.0270808801
+          },
+          "smooth": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.1990183444,
+            "scale": 2.9071094272
+          },
+          "smooth_pool": {
+            "center": 788,
+            "lag": 3,
+            "loss": 0.2265795572,
+            "scale": 3.1807352531
+          },
+          "staggered": {
+            "center": 784,
+            "lag": 2,
+            "loss": 0.3815388078,
+            "scale": 2.1680988042
+          },
+          "timed": {
+            "center": 788,
+            "lag": 4,
+            "loss": 0.0861544919,
+            "scale": 2.7684978962
+          }
+        },
+        "retained": 126
+      }
+    },
+    "coherent_0.10": {
+      "FRB20181209A": {
+        "accepted": 4427,
+        "channels": 329,
+        "detection": {
+          "center": 2302,
+          "fraction": 1.0,
+          "snr": 163.344066281,
+          "width": 12
+        },
+        "dm": 328.6067179471,
+        "max_shift": 496,
+        "n": 6326,
+        "results": {
+          "blind": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.14375286,
+            "scale": 2.2052789132
+          },
+          "catalog": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.0256887724,
+            "scale": 2.3211488854
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9379970012,
+            "scale": 841.3943412479
+          },
+          "gaussian": {
+            "center": 778,
+            "lag": -1,
+            "loss": 0.1381767075,
+            "scale": 2.0766042003
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": -2,
+            "loss": 0.1826269017,
+            "scale": 2.4878362932
+          },
+          "noise": {
+            "center": 10,
+            "lag": 1,
+            "loss": 0.0720975421,
+            "scale": 47.6128987346
+          },
+          "pool": {
+            "center": 776,
+            "lag": 3,
+            "loss": 0.2790576296,
+            "scale": 2.4206450831
+          },
+          "positive_160": {
+            "center": 780,
+            "lag": -5,
+            "loss": 0.1820701416,
+            "scale": 2.513943195
+          },
+          "positive_18": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.0794490419,
+            "scale": 2.1119543386
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": -4,
+            "loss": 0.048737829,
+            "scale": 1.9802682393
+          },
+          "positive_60": {
+            "center": 780,
+            "lag": -6,
+            "loss": 0.1335730369,
+            "scale": 2.2549688699
+          },
+          "reverse": {
+            "center": 786,
+            "lag": 0,
+            "loss": 0.1307856477,
+            "scale": 1.7824646545
+          },
+          "ridge": {
+            "center": 780,
+            "lag": -6,
+            "loss": 0.157311409,
+            "scale": 2.2090517481
+          },
+          "scramble": {
+            "center": 782,
+            "lag": 1,
+            "loss": 0.0659738839,
+            "scale": 2.2475710208
+          },
+          "smooth": {
+            "center": 780,
+            "lag": -5,
+            "loss": 0.2432626876,
+            "scale": 2.3255620073
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -5,
+            "loss": 0.346438165,
+            "scale": 2.4969626901
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -8,
+            "loss": 0.2376487356,
+            "scale": 2.2074088079
+          },
+          "timed": {
+            "center": 776,
+            "lag": -1,
+            "loss": 0.0260347617,
+            "scale": 2.0692658205
+          }
+        },
+        "retained": 329
+      },
+      "FRB20181220A": {
+        "accepted": 5509,
+        "channels": 126,
+        "detection": {
+          "center": 3674,
+          "fraction": 1.0,
+          "snr": 43.1932036293,
+          "width": 24
+        },
+        "dm": 209.5305885754,
+        "max_shift": 325,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 784,
+            "lag": 0,
+            "loss": 0.1442077873,
+            "scale": 1.0382975149
+          },
+          "catalog": {
+            "center": 774,
+            "lag": 5,
+            "loss": 0.117015226,
+            "scale": 0.9985688087
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9192089918,
+            "scale": 217.865979903
+          },
+          "gaussian": {
+            "center": 780,
+            "lag": 1,
+            "loss": 0.181032118,
+            "scale": 0.9592170969
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": 2,
+            "loss": 0.1387313692,
+            "scale": 1.1197171929
+          },
+          "noise": {
+            "center": 618,
+            "lag": 4,
+            "loss": 0.2008452367,
+            "scale": 13.3555202418
+          },
+          "pool": {
+            "center": 790,
+            "lag": -7,
+            "loss": 0.1998139249,
+            "scale": 1.1315236173
+          },
+          "positive_160": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.1459506647,
+            "scale": 1.1656529376
+          },
+          "positive_18": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.1150504264,
+            "scale": 0.9690432991
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.1139040728,
+            "scale": 0.9330894855
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": -6,
+            "loss": 0.1274262945,
+            "scale": 1.0369761362
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.234802064,
+            "scale": 0.7340630526
+          },
+          "ridge": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.1678372407,
+            "scale": 0.9905832668
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 3,
+            "loss": 0.1585316021,
+            "scale": 0.831153413
+          },
+          "smooth": {
+            "center": 782,
+            "lag": -3,
+            "loss": 0.1882624783,
+            "scale": 1.0837109542
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -1,
+            "loss": 0.2643891862,
+            "scale": 1.1824487996
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -3,
+            "loss": 0.2292064093,
+            "scale": 0.9669485624
+          },
+          "timed": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.084748595,
+            "scale": 0.9941335511
+          }
+        },
+        "retained": 126
+      },
+      "FRB20181221A": {
+        "accepted": 9701,
+        "channels": 134,
+        "detection": {
+          "center": 2568,
+          "fraction": 1.0,
+          "snr": 83.8691752412,
+          "width": 96
+        },
+        "dm": 316.5871906313,
+        "max_shift": 455,
+        "n": 15538,
+        "results": {
+          "blind": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0331664998,
+            "scale": 0.9008479864
+          },
+          "catalog": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0436107313,
+            "scale": 0.9173155399
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.6793065262,
+            "scale": 891.545339369
+          },
+          "gaussian": {
+            "center": 812,
+            "lag": -2,
+            "loss": 0.0688555498,
+            "scale": 0.9207975456
+          },
+          "inverse_pool": {
+            "center": 814,
+            "lag": -6,
+            "loss": 0.0422280209,
+            "scale": 0.9543652425
+          },
+          "noise": {
+            "center": 330,
+            "lag": 6,
+            "loss": 0.2530179733,
+            "scale": 37.9812429058
+          },
+          "pool": {
+            "center": 816,
+            "lag": -6,
+            "loss": 0.0264332125,
+            "scale": 0.9245326522
+          },
+          "positive_160": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0223698173,
+            "scale": 1.0443268272
+          },
+          "positive_18": {
+            "center": 810,
+            "lag": 1,
+            "loss": 0.058723698,
+            "scale": 0.8780647259
+          },
+          "positive_5": {
+            "center": 810,
+            "lag": 2,
+            "loss": 0.1141162359,
+            "scale": 0.8145051058
+          },
+          "positive_60": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0330252334,
+            "scale": 0.9409197018
+          },
+          "reverse": {
+            "center": 818,
+            "lag": -11,
+            "loss": 0.0841499385,
+            "scale": 0.8689824165
+          },
+          "ridge": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0345937011,
+            "scale": 0.9382267929
+          },
+          "scramble": {
+            "center": 810,
+            "lag": -1,
+            "loss": 0.0390642568,
+            "scale": 0.9283665465
+          },
+          "smooth": {
+            "center": 808,
+            "lag": 1,
+            "loss": 0.0159647077,
+            "scale": 0.920885108
+          },
+          "smooth_pool": {
+            "center": 834,
+            "lag": -24,
+            "loss": 0.0199019612,
+            "scale": 0.9443968769
+          },
+          "staggered": {
+            "center": 808,
+            "lag": 1,
+            "loss": 0.0282605847,
+            "scale": 0.9001072297
+          },
+          "timed": {
+            "center": 810,
+            "lag": -2,
+            "loss": 0.0381804336,
+            "scale": 0.9154525826
+          }
+        },
+        "retained": 134
+      },
+      "FRB20181221B": {
+        "accepted": 6060,
+        "channels": 256,
+        "detection": {
+          "center": 3174,
+          "fraction": 1.0,
+          "snr": 106.367803446,
+          "width": 48
+        },
+        "dm": 1394.8746960013,
+        "max_shift": 383,
+        "n": 8078,
+        "results": {
+          "blind": {
+            "center": 766,
+            "lag": 3,
+            "loss": 0.0246533903,
+            "scale": 1.2624032646
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 1,
+            "loss": 0.0826615479,
+            "scale": 1.2979677452
+          },
+          "empty": {
+            "center": 1532,
+            "lag": 4,
+            "loss": 0.700934418,
+            "scale": 2479.9240103128
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.0786877737,
+            "scale": 1.2583749742
+          },
+          "inverse_pool": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1566622714,
+            "scale": 1.4483820408
+          },
+          "noise": {
+            "center": 1214,
+            "lag": 7,
+            "loss": 0.2064121577,
+            "scale": 296.2732447497
+          },
+          "pool": {
+            "center": 752,
+            "lag": 11,
+            "loss": 0.2531938165,
+            "scale": 1.4338119223
+          },
+          "positive_160": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1547561901,
+            "scale": 1.5793949723
+          },
+          "positive_18": {
+            "center": 764,
+            "lag": 0,
+            "loss": 0.0562503755,
+            "scale": 1.2970970409
+          },
+          "positive_5": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.0462390914,
+            "scale": 1.2073643441
+          },
+          "positive_60": {
+            "center": 772,
+            "lag": -8,
+            "loss": 0.1041126993,
+            "scale": 1.402271307
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -3,
+            "loss": 0.1405588982,
+            "scale": 1.3696553354
+          },
+          "ridge": {
+            "center": 770,
+            "lag": -6,
+            "loss": 0.1310956926,
+            "scale": 1.3764899649
+          },
+          "scramble": {
+            "center": 772,
+            "lag": -4,
+            "loss": 0.0786545814,
+            "scale": 1.3735829603
+          },
+          "smooth": {
+            "center": 766,
+            "lag": 0,
+            "loss": 0.2214471884,
+            "scale": 1.4354097674
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.2598160883,
+            "scale": 1.4755482977
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -1,
+            "loss": 0.2388542521,
+            "scale": 1.3787146929
+          },
+          "timed": {
+            "center": 766,
+            "lag": 2,
+            "loss": 0.0144334596,
+            "scale": 1.2349982996
+          }
+        },
+        "retained": 257
+      },
+      "FRB20181231C": {
+        "accepted": 4152,
+        "channels": 102,
+        "detection": {
+          "center": 1762,
+          "fraction": 1.0,
+          "snr": 23.7736722099,
+          "width": 48
+        },
+        "dm": 556.1811152207,
+        "max_shift": 2047,
+        "n": 4790,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": 5,
+            "loss": 0.1160361716,
+            "scale": 0.7548776499
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 5,
+            "loss": 0.1668007685,
+            "scale": 0.7533823702
+          },
+          "empty": {
+            "center": 1342,
+            "lag": -23,
+            "loss": 0.9014544776,
+            "scale": 223.3316972965
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 4,
+            "loss": 0.1496828131,
+            "scale": 0.7707830356
+          },
+          "inverse_pool": {
+            "center": 766,
+            "lag": 4,
+            "loss": 0.1508665407,
+            "scale": 0.8461462689
+          },
+          "noise": {
+            "center": 1264,
+            "lag": 5,
+            "loss": 0.3181239988,
+            "scale": 6.4559979633
+          },
+          "pool": {
+            "center": 782,
+            "lag": -16,
+            "loss": 0.2054352842,
+            "scale": 0.8389647704
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.1476339299,
+            "scale": 0.9098218204
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.1716928434,
+            "scale": 0.7171581242
+          },
+          "positive_5": {
+            "center": 770,
+            "lag": -1,
+            "loss": 0.2132942592,
+            "scale": 0.6603394768
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.1496742053,
+            "scale": 0.790836224
+          },
+          "reverse": {
+            "center": 772,
+            "lag": 1,
+            "loss": 0.1655125833,
+            "scale": 0.883482981
+          },
+          "ridge": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.1928635595,
+            "scale": 0.7582430556
+          },
+          "scramble": {
+            "center": 770,
+            "lag": 3,
+            "loss": 0.1141302939,
+            "scale": 0.820705765
+          },
+          "smooth": {
+            "center": 772,
+            "lag": -3,
+            "loss": 0.191315841,
+            "scale": 0.8299377326
+          },
+          "smooth_pool": {
+            "center": 774,
+            "lag": -6,
+            "loss": 0.2085266613,
+            "scale": 0.8839715848
+          },
+          "staggered": {
+            "center": 772,
+            "lag": -2,
+            "loss": 0.3119589504,
+            "scale": 0.6805147007
+          },
+          "timed": {
+            "center": 768,
+            "lag": 4,
+            "loss": 0.115905513,
+            "scale": 0.7921498068
+          }
+        },
+        "retained": 102
+      },
+      "FRB20190102A": {
+        "accepted": 4516,
+        "channels": 162,
+        "detection": {
+          "center": 2278,
+          "fraction": 1.0,
+          "snr": 79.3003145181,
+          "width": 192
+        },
+        "dm": 699.2028491031,
+        "max_shift": 2439,
+        "n": 5560,
+        "results": {
+          "blind": {
+            "center": 860,
+            "lag": -12,
+            "loss": 0.0748980787,
+            "scale": 3.0783753913
+          },
+          "catalog": {
+            "center": 834,
+            "lag": 14,
+            "loss": 0.0952808412,
+            "scale": 3.5991161016
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 63,
+            "loss": 0.7473508565,
+            "scale": 1239.0100976722
+          },
+          "gaussian": {
+            "center": 846,
+            "lag": 1,
+            "loss": 0.0583160804,
+            "scale": 3.3704061098
+          },
+          "inverse_pool": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.1246436003,
+            "scale": 3.2189683213
+          },
+          "noise": {
+            "center": 1342,
+            "lag": -22,
+            "loss": 0.7579205026,
+            "scale": 83.9103900756
+          },
+          "pool": {
+            "center": 864,
+            "lag": -17,
+            "loss": 0.0945609077,
+            "scale": 3.1954965932
+          },
+          "positive_160": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1183441768,
+            "scale": 3.4958661384
+          },
+          "positive_18": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.2603728735,
+            "scale": 2.564500381
+          },
+          "positive_5": {
+            "center": 858,
+            "lag": 4,
+            "loss": 0.4737752561,
+            "scale": 1.8036491477
+          },
+          "positive_60": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1650867451,
+            "scale": 3.0145212492
+          },
+          "reverse": {
+            "center": 858,
+            "lag": -10,
+            "loss": 0.0607763162,
+            "scale": 3.1759338286
+          },
+          "ridge": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.1879949721,
+            "scale": 2.9204942146
+          },
+          "scramble": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.0811554939,
+            "scale": 3.0798488862
+          },
+          "smooth": {
+            "center": 856,
+            "lag": -6,
+            "loss": 0.1155585265,
+            "scale": 3.0761716466
+          },
+          "smooth_pool": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.0712453131,
+            "scale": 3.2962071597
+          },
+          "staggered": {
+            "center": 880,
+            "lag": -29,
+            "loss": 0.2958590683,
+            "scale": 2.4056344776
+          },
+          "timed": {
+            "center": 860,
+            "lag": -12,
+            "loss": 0.0624373535,
+            "scale": 3.088853273
+          }
+        },
+        "retained": 162
+      },
+      "FRB20190106B": {
+        "accepted": 5580,
+        "channels": 137,
+        "detection": {
+          "center": 3526,
+          "fraction": 1.0,
+          "snr": 73.1212642585,
+          "width": 24
+        },
+        "dm": 316.5507963945,
+        "max_shift": 330,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.1479815365,
+            "scale": 0.7241223889
+          },
+          "catalog": {
+            "center": 768,
+            "lag": -2,
+            "loss": 0.1514152754,
+            "scale": 0.7271502066
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9793907185,
+            "scale": 198.446010337
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.146266678,
+            "scale": 0.7354375518
+          },
+          "inverse_pool": {
+            "center": 768,
+            "lag": -10,
+            "loss": 0.3490327606,
+            "scale": 0.7676376155
+          },
+          "noise": {
+            "center": 1284,
+            "lag": -4,
+            "loss": 0.2051878058,
+            "scale": 43.2681426225
+          },
+          "pool": {
+            "center": 760,
+            "lag": -4,
+            "loss": 0.364737297,
+            "scale": 0.769223097
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1692981501,
+            "scale": 0.8793890316
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1510149661,
+            "scale": 0.741179512
+          },
+          "positive_5": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1557415655,
+            "scale": 0.7156961784
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1566324382,
+            "scale": 0.7864614368
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -31,
+            "loss": 0.623427216,
+            "scale": 0.3905212313
+          },
+          "ridge": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1769952142,
+            "scale": 0.7733205188
+          },
+          "scramble": {
+            "center": 768,
+            "lag": -9,
+            "loss": 0.2730364998,
+            "scale": 0.6922958538
+          },
+          "smooth": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.2185385718,
+            "scale": 0.8055909204
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -6,
+            "loss": 0.3509071358,
+            "scale": 0.8326630435
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -1,
+            "loss": 0.2452693672,
+            "scale": 0.7578766809
+          },
+          "timed": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1245077903,
+            "scale": 0.728436051
+          }
+        },
+        "retained": 137
+      },
+      "FRB20190110A": {
+        "accepted": 5510,
+        "channels": 126,
+        "detection": {
+          "center": 2944,
+          "fraction": 1.0,
+          "snr": 81.7934210645,
+          "width": 48
+        },
+        "dm": 472.8307678421,
+        "max_shift": 218,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.0710765056,
+            "scale": 2.7853584232
+          },
+          "catalog": {
+            "center": 790,
+            "lag": 0,
+            "loss": 0.0254620884,
+            "scale": 3.0943454676
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 51,
+            "loss": 0.9094888132,
+            "scale": 593.5831466839
+          },
+          "gaussian": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.0965938954,
+            "scale": 2.6740907869
+          },
+          "inverse_pool": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.1162378382,
+            "scale": 3.0222232823
+          },
+          "noise": {
+            "center": 246,
+            "lag": 8,
+            "loss": 0.4730344957,
+            "scale": 66.7700255592
+          },
+          "pool": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1412649369,
+            "scale": 3.0508153584
+          },
+          "positive_160": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1063573861,
+            "scale": 3.189494608
+          },
+          "positive_18": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1065329393,
+            "scale": 2.5764071154
+          },
+          "positive_5": {
+            "center": 782,
+            "lag": 10,
+            "loss": 0.1242074156,
+            "scale": 2.4132283911
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.099602294,
+            "scale": 2.8083062536
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 13,
+            "loss": 0.1193622002,
+            "scale": 2.6059865613
+          },
+          "ridge": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.1526063206,
+            "scale": 2.6545576238
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 6,
+            "loss": 0.0835072737,
+            "scale": 3.0190096215
+          },
+          "smooth": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.1543929663,
+            "scale": 2.914547397
+          },
+          "smooth_pool": {
+            "center": 788,
+            "lag": 3,
+            "loss": 0.1873195776,
+            "scale": 3.1711423276
+          },
+          "staggered": {
+            "center": 784,
+            "lag": 5,
+            "loss": 0.3071931379,
+            "scale": 2.3105333185
+          },
+          "timed": {
+            "center": 788,
+            "lag": 4,
+            "loss": 0.0519306975,
+            "scale": 2.7637111273
+          }
+        },
+        "retained": 126
+      }
+    },
+    "coherent_0.20": {
+      "FRB20181209A": {
+        "accepted": 4427,
+        "channels": 329,
+        "detection": {
+          "center": 2302,
+          "fraction": 1.0,
+          "snr": 163.344066281,
+          "width": 12
+        },
+        "dm": 328.6067179471,
+        "max_shift": 496,
+        "n": 6326,
+        "results": {
+          "blind": {
+            "center": 782,
+            "lag": -5,
+            "loss": 0.0641180755,
+            "scale": 2.1366124036
+          },
+          "catalog": {
+            "center": 776,
+            "lag": -2,
+            "loss": 0.0089502988,
+            "scale": 2.2875733391
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9219036444,
+            "scale": 847.5325092409
+          },
+          "gaussian": {
+            "center": 778,
+            "lag": -2,
+            "loss": 0.0600850557,
+            "scale": 2.0308540532
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": -3,
+            "loss": 0.1063785755,
+            "scale": 2.4228973772
+          },
+          "noise": {
+            "center": 10,
+            "lag": 0,
+            "loss": 0.0810965249,
+            "scale": 46.6748528616
+          },
+          "pool": {
+            "center": 776,
+            "lag": 4,
+            "loss": 0.1727196001,
+            "scale": 2.383837659
+          },
+          "positive_160": {
+            "center": 780,
+            "lag": -5,
+            "loss": 0.0857330643,
+            "scale": 2.4578651467
+          },
+          "positive_18": {
+            "center": 776,
+            "lag": -1,
+            "loss": 0.0325127224,
+            "scale": 2.0646775114
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": -3,
+            "loss": 0.0239991851,
+            "scale": 1.9838886065
+          },
+          "positive_60": {
+            "center": 780,
+            "lag": -5,
+            "loss": 0.0568431111,
+            "scale": 2.1985330324
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -1,
+            "loss": 0.0680876866,
+            "scale": 2.0919329835
+          },
+          "ridge": {
+            "center": 780,
+            "lag": -6,
+            "loss": 0.0747438891,
+            "scale": 2.15518802
+          },
+          "scramble": {
+            "center": 782,
+            "lag": -1,
+            "loss": 0.0429301483,
+            "scale": 2.2044048676
+          },
+          "smooth": {
+            "center": 780,
+            "lag": -5,
+            "loss": 0.1379381419,
+            "scale": 2.2702638448
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -5,
+            "loss": 0.2365466113,
+            "scale": 2.4434982624
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -7,
+            "loss": 0.1426514093,
+            "scale": 2.1537076736
+          },
+          "timed": {
+            "center": 776,
+            "lag": -1,
+            "loss": 0.0087973165,
+            "scale": 2.0097418425
+          }
+        },
+        "retained": 329
+      },
+      "FRB20181220A": {
+        "accepted": 5509,
+        "channels": 126,
+        "detection": {
+          "center": 3674,
+          "fraction": 1.0,
+          "snr": 43.1932036293,
+          "width": 24
+        },
+        "dm": 209.5305885754,
+        "max_shift": 325,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 784,
+            "lag": -1,
+            "loss": 0.0838555878,
+            "scale": 1.0205383982
+          },
+          "catalog": {
+            "center": 774,
+            "lag": 5,
+            "loss": 0.052431637,
+            "scale": 1.0015603749
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9036133477,
+            "scale": 218.3125135979
+          },
+          "gaussian": {
+            "center": 780,
+            "lag": 0,
+            "loss": 0.1149436827,
+            "scale": 0.951816579
+          },
+          "inverse_pool": {
+            "center": 784,
+            "lag": 1,
+            "loss": 0.0890811363,
+            "scale": 1.1135176866
+          },
+          "noise": {
+            "center": 618,
+            "lag": 3,
+            "loss": 0.1558164343,
+            "scale": 14.7243925673
+          },
+          "pool": {
+            "center": 790,
+            "lag": -7,
+            "loss": 0.1196090081,
+            "scale": 1.1204573663
+          },
+          "positive_160": {
+            "center": 782,
+            "lag": -3,
+            "loss": 0.0729359863,
+            "scale": 1.1530364478
+          },
+          "positive_18": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.0541776555,
+            "scale": 0.9734535453
+          },
+          "positive_5": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.0511666422,
+            "scale": 0.9513884267
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": -5,
+            "loss": 0.0620789961,
+            "scale": 1.0306719451
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 4,
+            "loss": 0.1244459676,
+            "scale": 0.8976639605
+          },
+          "ridge": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.0892357424,
+            "scale": 0.9917987441
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 2,
+            "loss": 0.0879320209,
+            "scale": 0.9292247757
+          },
+          "smooth": {
+            "center": 782,
+            "lag": -4,
+            "loss": 0.104026511,
+            "scale": 1.066794532
+          },
+          "smooth_pool": {
+            "center": 784,
+            "lag": -2,
+            "loss": 0.1740241162,
+            "scale": 1.161532367
+          },
+          "staggered": {
+            "center": 782,
+            "lag": -3,
+            "loss": 0.1543886459,
+            "scale": 0.9555190547
+          },
+          "timed": {
+            "center": 778,
+            "lag": 1,
+            "loss": 0.0528843231,
+            "scale": 0.9742013114
+          }
+        },
+        "retained": 126
+      },
+      "FRB20181221A": {
+        "accepted": 9701,
+        "channels": 134,
+        "detection": {
+          "center": 2568,
+          "fraction": 1.0,
+          "snr": 83.8691752412,
+          "width": 96
+        },
+        "dm": 316.5871906313,
+        "max_shift": 455,
+        "n": 15538,
+        "results": {
+          "blind": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0282453466,
+            "scale": 0.9012697355
+          },
+          "catalog": {
+            "center": 808,
+            "lag": 2,
+            "loss": 0.0317501593,
+            "scale": 0.9237576064
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.6728741499,
+            "scale": 897.2364535546
+          },
+          "gaussian": {
+            "center": 812,
+            "lag": -2,
+            "loss": 0.0620317203,
+            "scale": 0.920743028
+          },
+          "inverse_pool": {
+            "center": 814,
+            "lag": -5,
+            "loss": 0.0214300294,
+            "scale": 0.9681376428
+          },
+          "noise": {
+            "center": 330,
+            "lag": 5,
+            "loss": 0.2273883726,
+            "scale": 39.1931175713
+          },
+          "pool": {
+            "center": 816,
+            "lag": -6,
+            "loss": 0.0146326564,
+            "scale": 0.9298293015
+          },
+          "positive_160": {
+            "center": 808,
+            "lag": 1,
+            "loss": 0.0134049294,
+            "scale": 1.0490167534
+          },
+          "positive_18": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0273267264,
+            "scale": 0.9037369796
+          },
+          "positive_5": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0421288728,
+            "scale": 0.8782176051
+          },
+          "positive_60": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0184296661,
+            "scale": 0.951002162
+          },
+          "reverse": {
+            "center": 818,
+            "lag": -10,
+            "loss": 0.0480667872,
+            "scale": 0.8965464614
+          },
+          "ridge": {
+            "center": 810,
+            "lag": 0,
+            "loss": 0.0197787652,
+            "scale": 0.948679111
+          },
+          "scramble": {
+            "center": 810,
+            "lag": -1,
+            "loss": 0.0285102361,
+            "scale": 0.9328829345
+          },
+          "smooth": {
+            "center": 808,
+            "lag": 1,
+            "loss": 0.0096520293,
+            "scale": 0.9217758772
+          },
+          "smooth_pool": {
+            "center": 834,
+            "lag": -24,
+            "loss": 0.0137653067,
+            "scale": 0.9437646063
+          },
+          "staggered": {
+            "center": 808,
+            "lag": 1,
+            "loss": 0.0172523992,
+            "scale": 0.9055058533
+          },
+          "timed": {
+            "center": 810,
+            "lag": -2,
+            "loss": 0.0298615449,
+            "scale": 0.9191785751
+          }
+        },
+        "retained": 134
+      },
+      "FRB20181221B": {
+        "accepted": 6060,
+        "channels": 256,
+        "detection": {
+          "center": 3174,
+          "fraction": 1.0,
+          "snr": 106.367803446,
+          "width": 48
+        },
+        "dm": 1394.8746960013,
+        "max_shift": 383,
+        "n": 8078,
+        "results": {
+          "blind": {
+            "center": 766,
+            "lag": 2,
+            "loss": 0.0156885205,
+            "scale": 1.2542947362
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 1,
+            "loss": 0.0595634381,
+            "scale": 1.2891155921
+          },
+          "empty": {
+            "center": 1532,
+            "lag": 0,
+            "loss": 0.6983905382,
+            "scale": 2591.8972111709
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 1,
+            "loss": 0.0554733573,
+            "scale": 1.2505995589
+          },
+          "inverse_pool": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1209976654,
+            "scale": 1.4412416202
+          },
+          "noise": {
+            "center": 1214,
+            "lag": 6,
+            "loss": 0.1868308877,
+            "scale": 298.1066306625
+          },
+          "pool": {
+            "center": 752,
+            "lag": 12,
+            "loss": 0.2107348187,
+            "scale": 1.4382901586
+          },
+          "positive_160": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.1200144373,
+            "scale": 1.570058206
+          },
+          "positive_18": {
+            "center": 764,
+            "lag": 1,
+            "loss": 0.0348890889,
+            "scale": 1.2926079881
+          },
+          "positive_5": {
+            "center": 766,
+            "lag": -1,
+            "loss": 0.0232806677,
+            "scale": 1.2222651084
+          },
+          "positive_60": {
+            "center": 772,
+            "lag": -7,
+            "loss": 0.0746092907,
+            "scale": 1.3938253078
+          },
+          "reverse": {
+            "center": 772,
+            "lag": -4,
+            "loss": 0.10479256,
+            "scale": 1.3670039288
+          },
+          "ridge": {
+            "center": 770,
+            "lag": -6,
+            "loss": 0.0987167916,
+            "scale": 1.3697302281
+          },
+          "scramble": {
+            "center": 772,
+            "lag": -5,
+            "loss": 0.060073797,
+            "scale": 1.3595533975
+          },
+          "smooth": {
+            "center": 766,
+            "lag": 0,
+            "loss": 0.1826890483,
+            "scale": 1.430092565
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -2,
+            "loss": 0.2219413325,
+            "scale": 1.467709745
+          },
+          "staggered": {
+            "center": 766,
+            "lag": 0,
+            "loss": 0.1956083507,
+            "scale": 1.3834106466
+          },
+          "timed": {
+            "center": 766,
+            "lag": 1,
+            "loss": 0.0093196811,
+            "scale": 1.2288063053
+          }
+        },
+        "retained": 257
+      },
+      "FRB20181231C": {
+        "accepted": 4152,
+        "channels": 102,
+        "detection": {
+          "center": 1762,
+          "fraction": 1.0,
+          "snr": 23.7736722099,
+          "width": 48
+        },
+        "dm": 556.1811152207,
+        "max_shift": 2047,
+        "n": 4790,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": 4,
+            "loss": 0.0590392224,
+            "scale": 0.7587599243
+          },
+          "catalog": {
+            "center": 768,
+            "lag": 4,
+            "loss": 0.1085684779,
+            "scale": 0.7634925076
+          },
+          "empty": {
+            "center": 1342,
+            "lag": -26,
+            "loss": 0.888230959,
+            "scale": 232.4653507912
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": 4,
+            "loss": 0.0884269096,
+            "scale": 0.7697132847
+          },
+          "inverse_pool": {
+            "center": 766,
+            "lag": 4,
+            "loss": 0.0812261449,
+            "scale": 0.8477191789
+          },
+          "noise": {
+            "center": 1264,
+            "lag": 4,
+            "loss": 0.2628529747,
+            "scale": 6.5125155773
+          },
+          "pool": {
+            "center": 782,
+            "lag": -14,
+            "loss": 0.1288805335,
+            "scale": 0.8462449778
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.079523622,
+            "scale": 0.9099788742
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.0918693008,
+            "scale": 0.7339061433
+          },
+          "positive_5": {
+            "center": 770,
+            "lag": 0,
+            "loss": 0.1059348915,
+            "scale": 0.7034189126
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.0794410933,
+            "scale": 0.7966362516
+          },
+          "reverse": {
+            "center": 772,
+            "lag": 1,
+            "loss": 0.1010741732,
+            "scale": 0.8772018375
+          },
+          "ridge": {
+            "center": 768,
+            "lag": 2,
+            "loss": 0.1213219978,
+            "scale": 0.7646032439
+          },
+          "scramble": {
+            "center": 770,
+            "lag": 3,
+            "loss": 0.057135867,
+            "scale": 0.8170504666
+          },
+          "smooth": {
+            "center": 772,
+            "lag": -3,
+            "loss": 0.1208055678,
+            "scale": 0.8301985603
+          },
+          "smooth_pool": {
+            "center": 774,
+            "lag": -5,
+            "loss": 0.1413731596,
+            "scale": 0.8778053762
+          },
+          "staggered": {
+            "center": 772,
+            "lag": -2,
+            "loss": 0.2330163361,
+            "scale": 0.6965851776
+          },
+          "timed": {
+            "center": 768,
+            "lag": 4,
+            "loss": 0.057237152,
+            "scale": 0.7920799328
+          }
+        },
+        "retained": 102
+      },
+      "FRB20190102A": {
+        "accepted": 4516,
+        "channels": 162,
+        "detection": {
+          "center": 2278,
+          "fraction": 1.0,
+          "snr": 79.3003145181,
+          "width": 192
+        },
+        "dm": 699.2028491031,
+        "max_shift": 2439,
+        "n": 5560,
+        "results": {
+          "blind": {
+            "center": 860,
+            "lag": -12,
+            "loss": 0.0652218357,
+            "scale": 3.100875142
+          },
+          "catalog": {
+            "center": 834,
+            "lag": 10,
+            "loss": 0.0444761798,
+            "scale": 3.7808883208
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 56,
+            "loss": 0.7276068813,
+            "scale": 1330.4463091713
+          },
+          "gaussian": {
+            "center": 846,
+            "lag": 1,
+            "loss": 0.0539890909,
+            "scale": 3.3696534565
+          },
+          "inverse_pool": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.109493119,
+            "scale": 3.2638108407
+          },
+          "noise": {
+            "center": 1342,
+            "lag": -20,
+            "loss": 0.7385399974,
+            "scale": 90.4526726242
+          },
+          "pool": {
+            "center": 864,
+            "lag": -17,
+            "loss": 0.0807302363,
+            "scale": 3.2283736929
+          },
+          "positive_160": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.1048965274,
+            "scale": 3.5370739939
+          },
+          "positive_18": {
+            "center": 858,
+            "lag": -10,
+            "loss": 0.2027892074,
+            "scale": 2.7530475233
+          },
+          "positive_5": {
+            "center": 858,
+            "lag": -6,
+            "loss": 0.3387711902,
+            "scale": 2.2558765376
+          },
+          "positive_60": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.1405876219,
+            "scale": 3.0926124593
+          },
+          "reverse": {
+            "center": 858,
+            "lag": -10,
+            "loss": 0.0526969979,
+            "scale": 3.1928609004
+          },
+          "ridge": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.1635969039,
+            "scale": 2.998584771
+          },
+          "scramble": {
+            "center": 858,
+            "lag": -12,
+            "loss": 0.0694281209,
+            "scale": 3.1087778707
+          },
+          "smooth": {
+            "center": 856,
+            "lag": -8,
+            "loss": 0.0973103786,
+            "scale": 3.1262211781
+          },
+          "smooth_pool": {
+            "center": 858,
+            "lag": -11,
+            "loss": 0.0652729933,
+            "scale": 3.3040210124
+          },
+          "staggered": {
+            "center": 880,
+            "lag": -35,
+            "loss": 0.2557763161,
+            "scale": 2.5270276558
+          },
+          "timed": {
+            "center": 860,
+            "lag": -12,
+            "loss": 0.0535802465,
+            "scale": 3.1081025782
+          }
+        },
+        "retained": 162
+      },
+      "FRB20190106B": {
+        "accepted": 5580,
+        "channels": 137,
+        "detection": {
+          "center": 3526,
+          "fraction": 1.0,
+          "snr": 73.1212642585,
+          "width": 24
+        },
+        "dm": 316.5507963945,
+        "max_shift": 330,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0495906291,
+            "scale": 0.7243548202
+          },
+          "catalog": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.0520702207,
+            "scale": 0.7266271528
+          },
+          "empty": {
+            "center": 230,
+            "lag": -64,
+            "loss": 0.9750832267,
+            "scale": 199.9057050483
+          },
+          "gaussian": {
+            "center": 768,
+            "lag": -3,
+            "loss": 0.0518068472,
+            "scale": 0.7320650611
+          },
+          "inverse_pool": {
+            "center": 768,
+            "lag": -8,
+            "loss": 0.238718416,
+            "scale": 0.7857145504
+          },
+          "noise": {
+            "center": 1284,
+            "lag": -4,
+            "loss": 0.1313622881,
+            "scale": 42.2236755353
+          },
+          "pool": {
+            "center": 760,
+            "lag": 1,
+            "loss": 0.2440177377,
+            "scale": 0.7850232728
+          },
+          "positive_160": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0794866931,
+            "scale": 0.8689353795
+          },
+          "positive_18": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0674132845,
+            "scale": 0.7369229944
+          },
+          "positive_5": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0704572575,
+            "scale": 0.7200447437
+          },
+          "positive_60": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0701904561,
+            "scale": 0.7788395896
+          },
+          "reverse": {
+            "center": 786,
+            "lag": -33,
+            "loss": 0.5219646503,
+            "scale": 0.4980395289
+          },
+          "ridge": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.0903586574,
+            "scale": 0.7666563176
+          },
+          "scramble": {
+            "center": 768,
+            "lag": -8,
+            "loss": 0.2005211381,
+            "scale": 0.704425927
+          },
+          "smooth": {
+            "center": 768,
+            "lag": -4,
+            "loss": 0.1242382708,
+            "scale": 0.7943571317
+          },
+          "smooth_pool": {
+            "center": 768,
+            "lag": -5,
+            "loss": 0.2499734676,
+            "scale": 0.8264638662
+          },
+          "staggered": {
+            "center": 766,
+            "lag": -2,
+            "loss": 0.1585452212,
+            "scale": 0.7481082076
+          },
+          "timed": {
+            "center": 770,
+            "lag": -5,
+            "loss": 0.0431434665,
+            "scale": 0.7232692143
+          }
+        },
+        "retained": 137
+      },
+      "FRB20190110A": {
+        "accepted": 5510,
+        "channels": 126,
+        "detection": {
+          "center": 2944,
+          "fraction": 1.0,
+          "snr": 81.7934210645,
+          "width": 48
+        },
+        "dm": 472.8307678421,
+        "max_shift": 218,
+        "n": 9396,
+        "results": {
+          "blind": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0297657549,
+            "scale": 2.7757431777
+          },
+          "catalog": {
+            "center": 790,
+            "lag": 0,
+            "loss": 0.0122727563,
+            "scale": 3.1179829478
+          },
+          "empty": {
+            "center": 1342,
+            "lag": 50,
+            "loss": 0.895570012,
+            "scale": 619.3191472484
+          },
+          "gaussian": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0515064485,
+            "scale": 2.6712678814
+          },
+          "inverse_pool": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0731904048,
+            "scale": 3.0249660466
+          },
+          "noise": {
+            "center": 246,
+            "lag": 7,
+            "loss": 0.4300654569,
+            "scale": 70.0628616543
+          },
+          "pool": {
+            "center": 784,
+            "lag": 7,
+            "loss": 0.1039282995,
+            "scale": 3.024795903
+          },
+          "positive_160": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.0569265658,
+            "scale": 3.1851796145
+          },
+          "positive_18": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.0530558316,
+            "scale": 2.6373774589
+          },
+          "positive_5": {
+            "center": 782,
+            "lag": 8,
+            "loss": 0.0556265741,
+            "scale": 2.5594555852
+          },
+          "positive_60": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.0516936973,
+            "scale": 2.8230988234
+          },
+          "reverse": {
+            "center": 784,
+            "lag": 10,
+            "loss": 0.0620862189,
+            "scale": 2.7595771334
+          },
+          "ridge": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.0963512606,
+            "scale": 2.6866047682
+          },
+          "scramble": {
+            "center": 786,
+            "lag": 5,
+            "loss": 0.0407256586,
+            "scale": 2.9934829687
+          },
+          "smooth": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.0942814175,
+            "scale": 2.9160340699
+          },
+          "smooth_pool": {
+            "center": 788,
+            "lag": 2,
+            "loss": 0.1330467021,
+            "scale": 3.1394257052
+          },
+          "staggered": {
+            "center": 784,
+            "lag": 6,
+            "loss": 0.2320151652,
+            "scale": 2.3872477455
+          },
+          "timed": {
+            "center": 788,
+            "lag": 3,
+            "loss": 0.0201979099,
+            "scale": 2.760231153
+          }
+        },
+        "retained": 126
+      }
+    }
+  },
+  "components": {
+    "auc": {
+      "blind": 0.725,
+      "catalog": 0.4428571429,
+      "coarse": 0.6785714286,
+      "empty": 0.4464285714,
+      "gaussian": 0.5,
+      "inverse_pool": 0.7464285714,
+      "noise": 0.5357142857,
+      "pool": 0.4714285714,
+      "positive_160": 0.4678571429,
+      "positive_18": 0.4392857143,
+      "positive_5": 0.4464285714,
+      "positive_60": 0.4321428571,
+      "reverse": 0.6857142857,
+      "ridge": 0.425,
+      "scramble": 0.7285714286,
+      "smooth": 0.4642857143,
+      "smooth_pool": 0.45,
+      "staggered": 0.4357142857,
+      "timed": 0.575
+    },
+    "auc_boot": [
+      0.3607142857,
+      0.575,
+      0.7821428571
+    ],
+    "delta_boot": [
+      -0.275,
+      -0.1071428571,
+      0.0821428571
+    ],
+    "gain": -0.1035714286,
+    "gain_omit_one": [
+      -0.1461538462,
+      -0.0730769231
+    ],
+    "multi": 14,
+    "n": 34,
+    "per_burst": {
+      "FRB20181209A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 5.61587e-05,
+          "catalog": 0.2047418412,
+          "empty": 0.2851505745,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1209497629,
+          "noise": 0.2900119963,
+          "pool": 0.1065606803,
+          "positive_160": 0.1061699967,
+          "positive_18": 0.1306832807,
+          "positive_5": 0.1257318059,
+          "positive_60": 0.1154251985,
+          "reverse": 0.0854709988,
+          "ridge": 0.1469135637,
+          "scramble": 0.0001300334,
+          "smooth": 0.1062332807,
+          "smooth_pool": 0.0933708504,
+          "staggered": 0.1852761424,
+          "timed": 7.31934e-05
+        }
+      },
+      "FRB20181213A": {
+        "coarse": 1,
+        "fine": 3,
+        "scores": {
+          "blind": 0.0488786236,
+          "catalog": 0.0275461731,
+          "empty": 0.295142767,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1981767814,
+          "noise": 0.2654849417,
+          "pool": 0.1548446442,
+          "positive_160": 0.2753296396,
+          "positive_18": 0.3916777127,
+          "positive_5": 0.4660644979,
+          "positive_60": 0.3082912515,
+          "reverse": 0.0767687928,
+          "ridge": 0.323677057,
+          "scramble": 0.0357462803,
+          "smooth": 0.2434901617,
+          "smooth_pool": 0.141620664,
+          "staggered": 0.3161171272,
+          "timed": 0.0339467545
+        }
+      },
+      "FRB20181214C": {
+        "coarse": 1,
+        "fine": 2,
+        "scores": {
+          "blind": 0.001632502,
+          "catalog": 0.1176392109,
+          "empty": 0.3022764542,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1490794515,
+          "noise": 0.9126243046,
+          "pool": 0.1114047257,
+          "positive_160": 0.1333003309,
+          "positive_18": 0.3582341224,
+          "positive_5": 0.7217745646,
+          "positive_60": 0.1812722098,
+          "reverse": 0.0278728696,
+          "ridge": 0.1898113375,
+          "scramble": 0.0201586775,
+          "smooth": 0.1175044231,
+          "smooth_pool": 0.0937972027,
+          "staggered": 0.214710227,
+          "timed": 0.0132029573
+        }
+      },
+      "FRB20181215B": {
+        "coarse": 1,
+        "fine": 4,
+        "scores": {
+          "blind": 0.0020692119,
+          "catalog": 0.0002339194,
+          "empty": 0.2503368149,
+          "gaussian": 0.0,
+          "inverse_pool": 0.5104188487,
+          "noise": 0.6814334633,
+          "pool": 0.0965924781,
+          "positive_160": 0.0801835099,
+          "positive_18": 0.116905283,
+          "positive_5": 0.1167076369,
+          "positive_60": 0.0987417274,
+          "reverse": 0.739044938,
+          "ridge": 0.1202434107,
+          "scramble": 0.1688307846,
+          "smooth": 0.056988799,
+          "smooth_pool": 0.0839070498,
+          "staggered": 0.139555241,
+          "timed": 6.3128e-05
+        }
+      },
+      "FRB20181219C": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0276027932,
+          "catalog": 0.1102248354,
+          "empty": 0.3534152135,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2765703622,
+          "noise": 0.8624379554,
+          "pool": 0.1696038607,
+          "positive_160": 0.2395906465,
+          "positive_18": 0.4020880201,
+          "positive_5": 0.7709565685,
+          "positive_60": 0.3006704294,
+          "reverse": 0.0294212874,
+          "ridge": 0.3448522464,
+          "scramble": 0.0916112203,
+          "smooth": 0.2883407853,
+          "smooth_pool": 0.131437228,
+          "staggered": 0.385410713,
+          "timed": 0.0414539152
+        }
+      },
+      "FRB20181220A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.000107436,
+          "catalog": 0.1493458683,
+          "empty": 0.2480114556,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1145142416,
+          "noise": 0.6100284036,
+          "pool": 0.0965880455,
+          "positive_160": 0.1496978905,
+          "positive_18": 0.2187527642,
+          "positive_5": 0.2491951201,
+          "positive_60": 0.1764483361,
+          "reverse": 0.0535557656,
+          "ridge": 0.1803461941,
+          "scramble": 0.0002455213,
+          "smooth": 0.1300259601,
+          "smooth_pool": 0.0998120137,
+          "staggered": 0.1711682834,
+          "timed": 0.0001727114
+        }
+      },
+      "FRB20181221A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0013999088,
+          "catalog": 0.3542301717,
+          "empty": 0.2473219903,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2842005959,
+          "noise": 0.053169503,
+          "pool": 0.1464656528,
+          "positive_160": 0.1863321362,
+          "positive_18": 0.4916279757,
+          "positive_5": 0.611617924,
+          "positive_60": 0.3068226888,
+          "reverse": 0.2341808545,
+          "ridge": 0.3070858832,
+          "scramble": 0.1129027902,
+          "smooth": 0.1746968093,
+          "smooth_pool": 0.1217281125,
+          "staggered": 0.235749842,
+          "timed": 0.0330003958
+        }
+      },
+      "FRB20181221B": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 6.65056e-05,
+          "catalog": 0.0691378162,
+          "empty": 0.6802144033,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1137646644,
+          "noise": 0.2943023512,
+          "pool": 0.0799848105,
+          "positive_160": 0.1148086687,
+          "positive_18": 0.1821446753,
+          "positive_5": 0.2320688193,
+          "positive_60": 0.1441408836,
+          "reverse": 6.56315e-05,
+          "ridge": 0.1407630717,
+          "scramble": 0.0001214307,
+          "smooth": 0.107402406,
+          "smooth_pool": 0.0750689436,
+          "staggered": 0.189621235,
+          "timed": 5.81315e-05
+        }
+      },
+      "FRB20181222E": {
+        "coarse": 2,
+        "fine": 3,
+        "scores": {
+          "blind": 0.2205995246,
+          "catalog": 0.2744385316,
+          "empty": 0.2490918137,
+          "gaussian": 0.0,
+          "inverse_pool": 0.3845316933,
+          "noise": 0.0665506315,
+          "pool": 0.2787829358,
+          "positive_160": 0.3126624655,
+          "positive_18": 0.5104394895,
+          "positive_5": 0.6822914738,
+          "positive_60": 0.3880023154,
+          "reverse": 0.3911115595,
+          "ridge": 0.3791663707,
+          "scramble": 0.265986146,
+          "smooth": 0.2925653449,
+          "smooth_pool": 0.2697743024,
+          "staggered": 0.3346754383,
+          "timed": 0.149902525
+        }
+      },
+      "FRB20181223C": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 2.19283e-05,
+          "catalog": 0.0038238217,
+          "empty": 0.1989992649,
+          "gaussian": 0.0,
+          "inverse_pool": 0.4481398827,
+          "noise": 0.2657443438,
+          "pool": 0.114669132,
+          "positive_160": 0.1761667263,
+          "positive_18": 0.2757470182,
+          "positive_5": 0.2829841922,
+          "positive_60": 0.2282816516,
+          "reverse": 0.6789333374,
+          "ridge": 0.3245416067,
+          "scramble": 0.0464664413,
+          "smooth": 0.1013297191,
+          "smooth_pool": 0.0940728264,
+          "staggered": 0.1644515698,
+          "timed": 0.0002133573
+        }
+      },
+      "FRB20181224E": {
+        "coarse": 2,
+        "fine": 5,
+        "scores": {
+          "blind": 0.16577645,
+          "catalog": 0.4317519681,
+          "empty": 0.2962946001,
+          "gaussian": 0.0,
+          "inverse_pool": 0.3666866372,
+          "noise": 0.5612347369,
+          "pool": 0.334022312,
+          "positive_160": 0.3636380877,
+          "positive_18": 0.4177043165,
+          "positive_5": 0.5236851299,
+          "positive_60": 0.3722387925,
+          "reverse": 0.153195087,
+          "ridge": 0.3762162355,
+          "scramble": 0.1075523517,
+          "smooth": 0.3385243818,
+          "smooth_pool": 0.3266258128,
+          "staggered": 0.3982397175,
+          "timed": 0.1398005269
+        }
+      },
+      "FRB20181225A": {
+        "coarse": 1,
+        "fine": 2,
+        "scores": {
+          "blind": 0.3107287685,
+          "catalog": 0.569115501,
+          "empty": 0.2976460016,
+          "gaussian": 0.0,
+          "inverse_pool": 0.4616995318,
+          "noise": 0.3596977239,
+          "pool": 0.3099252397,
+          "positive_160": 0.5223474039,
+          "positive_18": 0.7511647144,
+          "positive_5": 0.9263892785,
+          "positive_60": 0.7552854267,
+          "reverse": 0.270398601,
+          "ridge": 0.7466936904,
+          "scramble": 0.3320078926,
+          "smooth": 0.39827324,
+          "smooth_pool": 0.2819360811,
+          "staggered": 0.7452700282,
+          "timed": 0.2933003936
+        }
+      },
+      "FRB20181226A": {
+        "coarse": 2,
+        "fine": 2,
+        "scores": {
+          "blind": 0.2446298437,
+          "catalog": 0.1356699149,
+          "empty": 0.2452244899,
+          "gaussian": 0.0,
+          "inverse_pool": 0.4586891561,
+          "noise": 0.6504407144,
+          "pool": 0.2675708088,
+          "positive_160": 0.3093382088,
+          "positive_18": 0.402867352,
+          "positive_5": 0.4030889618,
+          "positive_60": 0.351937216,
+          "reverse": 0.6556946554,
+          "ridge": 0.3523371634,
+          "scramble": 0.2095621129,
+          "smooth": 0.2503636093,
+          "smooth_pool": 0.2439249189,
+          "staggered": 0.3098014611,
+          "timed": 0.2101095619
+        }
+      },
+      "FRB20181226D": {
+        "coarse": 1,
+        "fine": 4,
+        "scores": {
+          "blind": 0.0004404504,
+          "catalog": 0.0035303469,
+          "empty": 0.2454831943,
+          "gaussian": 0.0,
+          "inverse_pool": 0.5174048699,
+          "noise": 0.8532252147,
+          "pool": 0.0699269399,
+          "positive_160": 0.0853158951,
+          "positive_18": 0.1294579875,
+          "positive_5": 0.1472291964,
+          "positive_60": 0.1046421718,
+          "reverse": 0.7730594913,
+          "ridge": 0.1210477609,
+          "scramble": 0.0980065238,
+          "smooth": 0.071025556,
+          "smooth_pool": 0.0645127618,
+          "staggered": 0.190792632,
+          "timed": 0.0001711444
+        }
+      },
+      "FRB20181226E": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.00065795,
+          "catalog": 0.0332401628,
+          "empty": 0.2789235491,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2324383728,
+          "noise": 0.9645808361,
+          "pool": 0.1807366946,
+          "positive_160": 0.3492292388,
+          "positive_18": 0.4946177269,
+          "positive_5": 0.4440925694,
+          "positive_60": 0.4326288152,
+          "reverse": 0.0036201029,
+          "ridge": 0.4916308925,
+          "scramble": 0.0057938935,
+          "smooth": 0.3092394355,
+          "smooth_pool": 0.1703167259,
+          "staggered": 0.4545942497,
+          "timed": 0.0018060524
+        }
+      },
+      "FRB20181228B": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.199400296,
+          "catalog": 0.3886927598,
+          "empty": 0.4360943587,
+          "gaussian": 0.0,
+          "inverse_pool": 0.4419492589,
+          "noise": 0.3029638172,
+          "pool": 0.3265285254,
+          "positive_160": 0.516231229,
+          "positive_18": 0.743557332,
+          "positive_5": 0.9133170812,
+          "positive_60": 0.6272516491,
+          "reverse": 0.2395932971,
+          "ridge": 0.7598860367,
+          "scramble": 0.1118028624,
+          "smooth": 0.632184331,
+          "smooth_pool": 0.2859163839,
+          "staggered": 0.9262477054,
+          "timed": 0.1299489301
+        }
+      },
+      "FRB20181229A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0035791899,
+          "catalog": 0.3094018503,
+          "empty": 0.3386738953,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2268035485,
+          "noise": 0.7339738868,
+          "pool": 0.2028592687,
+          "positive_160": 0.2135620065,
+          "positive_18": 0.4458812324,
+          "positive_5": 0.6002791808,
+          "positive_60": 0.3042779459,
+          "reverse": 0.0274820323,
+          "ridge": 0.3071182968,
+          "scramble": 0.0592189212,
+          "smooth": 0.216681303,
+          "smooth_pool": 0.1867390982,
+          "staggered": 0.2949917447,
+          "timed": 0.0142754473
+        }
+      },
+      "FRB20181231A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 2.34087e-05,
+          "catalog": 0.0297010111,
+          "empty": 0.3385168544,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1202649089,
+          "noise": 0.4007344427,
+          "pool": 0.1001883257,
+          "positive_160": 0.1326078753,
+          "positive_18": 0.1666972702,
+          "positive_5": 0.2713710235,
+          "positive_60": 0.1520219591,
+          "reverse": 0.4334606639,
+          "ridge": 0.1560680486,
+          "scramble": 0.0001159612,
+          "smooth": 0.1182806785,
+          "smooth_pool": 0.089290804,
+          "staggered": 0.1497408027,
+          "timed": 0.0001524063
+        }
+      },
+      "FRB20181231B": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0014384982,
+          "catalog": 0.0247364606,
+          "empty": 0.1991653812,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2570445344,
+          "noise": 0.639126096,
+          "pool": 0.0965309952,
+          "positive_160": 0.1364128852,
+          "positive_18": 0.2661250981,
+          "positive_5": 0.3567798418,
+          "positive_60": 0.1565434733,
+          "reverse": 0.5321571297,
+          "ridge": 0.1785915335,
+          "scramble": 0.4213584566,
+          "smooth": 0.0953072034,
+          "smooth_pool": 0.0911174534,
+          "staggered": 0.1485169918,
+          "timed": 0.0004687248
+        }
+      },
+      "FRB20181231C": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0001415706,
+          "catalog": 0.004171082,
+          "empty": 0.3117210317,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2234290551,
+          "noise": 0.3055524803,
+          "pool": 0.1648319308,
+          "positive_160": 0.1903694446,
+          "positive_18": 0.2926669504,
+          "positive_5": 0.3113338473,
+          "positive_60": 0.2336567944,
+          "reverse": 0.6334121498,
+          "ridge": 0.2292163305,
+          "scramble": 0.0042382243,
+          "smooth": 0.1730147646,
+          "smooth_pool": 0.1388120145,
+          "staggered": 0.2479255073,
+          "timed": 0.0004366586
+        }
+      },
+      "FRB20190102A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.000166207,
+          "catalog": 0.1869509671,
+          "empty": 0.3706054082,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1360940626,
+          "noise": 0.2436833966,
+          "pool": 0.1059014237,
+          "positive_160": 0.1615844474,
+          "positive_18": 0.4345755318,
+          "positive_5": 0.5802637678,
+          "positive_60": 0.2233207719,
+          "reverse": 0.0168580861,
+          "ridge": 0.2247491693,
+          "scramble": 0.0009270725,
+          "smooth": 0.1423333374,
+          "smooth_pool": 0.0980424599,
+          "staggered": 0.2478267494,
+          "timed": 0.0006358809
+        }
+      },
+      "FRB20190102B": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0023230884,
+          "catalog": 0.0967334257,
+          "empty": 0.2514940443,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1314031506,
+          "noise": 0.9287599106,
+          "pool": 0.1037132944,
+          "positive_160": 0.2092380892,
+          "positive_18": 0.3485834243,
+          "positive_5": 0.424120379,
+          "positive_60": 0.2517845118,
+          "reverse": 0.0836967232,
+          "ridge": 0.2511495255,
+          "scramble": 0.0089951903,
+          "smooth": 0.1523128364,
+          "smooth_pool": 0.0890726465,
+          "staggered": 0.2929630146,
+          "timed": 0.0234902592
+        }
+      },
+      "FRB20190103C": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0005453028,
+          "catalog": 0.2425069474,
+          "empty": 0.4452896296,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1755447052,
+          "noise": 0.8904224774,
+          "pool": 0.0977194688,
+          "positive_160": 0.1628905808,
+          "positive_18": 0.297620114,
+          "positive_5": 0.5928821096,
+          "positive_60": 0.2076794277,
+          "reverse": 0.0018258831,
+          "ridge": 0.2370782201,
+          "scramble": 0.004991208,
+          "smooth": 0.134500033,
+          "smooth_pool": 0.084490568,
+          "staggered": 0.2699456943,
+          "timed": 0.0037597988
+        }
+      },
+      "FRB20190106B": {
+        "coarse": 1,
+        "fine": 5,
+        "scores": {
+          "blind": 0.0010910139,
+          "catalog": 0.0179013482,
+          "empty": 0.2783746364,
+          "gaussian": 0.0,
+          "inverse_pool": 0.3961847785,
+          "noise": 0.9407684339,
+          "pool": 0.0678577733,
+          "positive_160": 0.070181963,
+          "positive_18": 0.1075968675,
+          "positive_5": 0.1286269093,
+          "positive_60": 0.084119656,
+          "reverse": 0.8309062575,
+          "ridge": 0.1264788959,
+          "scramble": 0.2555046191,
+          "smooth": 0.0609170423,
+          "smooth_pool": 0.0625865736,
+          "staggered": 0.10776177,
+          "timed": 9.26114e-05
+        }
+      },
+      "FRB20190110A": {
+        "coarse": 1,
+        "fine": 2,
+        "scores": {
+          "blind": 6.38405e-05,
+          "catalog": 0.1757470961,
+          "empty": 0.3907193561,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1191781827,
+          "noise": 0.8704502429,
+          "pool": 0.0959970942,
+          "positive_160": 0.1203652239,
+          "positive_18": 0.1941261277,
+          "positive_5": 0.3323536403,
+          "positive_60": 0.1361473418,
+          "reverse": 0.0084335526,
+          "ridge": 0.1601164497,
+          "scramble": 0.0001597337,
+          "smooth": 0.1323846505,
+          "smooth_pool": 0.0920215859,
+          "staggered": 0.1631926757,
+          "timed": 0.0002200882
+        }
+      },
+      "FRB20190110C": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.001907455,
+          "catalog": 0.1744797956,
+          "empty": 0.2562308055,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2911970334,
+          "noise": 0.8661246305,
+          "pool": 0.198822092,
+          "positive_160": 0.3466495487,
+          "positive_18": 0.5081343779,
+          "positive_5": 0.7182541866,
+          "positive_60": 0.4332373701,
+          "reverse": 0.0778417947,
+          "ridge": 0.4782194003,
+          "scramble": 0.1064219198,
+          "smooth": 0.2833188142,
+          "smooth_pool": 0.1944054746,
+          "staggered": 0.396588194,
+          "timed": 0.0108918344
+        }
+      },
+      "FRB20190111B": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0001810278,
+          "catalog": 0.0413280817,
+          "empty": 0.7020041439,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1428943527,
+          "noise": 0.3814195805,
+          "pool": 0.1416142191,
+          "positive_160": 0.1123569762,
+          "positive_18": 0.2146180509,
+          "positive_5": 0.2873556074,
+          "positive_60": 0.1499677777,
+          "reverse": 0.000552506,
+          "ridge": 0.1583405151,
+          "scramble": 0.0002362973,
+          "smooth": 0.131774075,
+          "smooth_pool": 0.1286539902,
+          "staggered": 0.2522186437,
+          "timed": 0.0003677992
+        }
+      },
+      "FRB20190115B": {
+        "coarse": 1,
+        "fine": 3,
+        "scores": {
+          "blind": 0.0489093318,
+          "catalog": 0.0434521645,
+          "empty": 0.3241807189,
+          "gaussian": 0.0,
+          "inverse_pool": 0.4934245917,
+          "noise": 0.7676618599,
+          "pool": 0.2162387545,
+          "positive_160": 0.3623680717,
+          "positive_18": 0.6736853354,
+          "positive_5": 0.7974653645,
+          "positive_60": 0.4153367784,
+          "reverse": 0.0168138106,
+          "ridge": 0.3959815106,
+          "scramble": 0.0149646037,
+          "smooth": 0.2246824287,
+          "smooth_pool": 0.1592626203,
+          "staggered": 0.3401180012,
+          "timed": 0.0524321826
+        }
+      },
+      "FRB20190116A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.6023147032,
+          "catalog": 0.4584849619,
+          "empty": 0.2245924943,
+          "gaussian": 0.0,
+          "inverse_pool": 0.8325925448,
+          "noise": 0.7666105791,
+          "pool": 0.6100166094,
+          "positive_160": 0.9345806362,
+          "positive_18": 0.9723453613,
+          "positive_5": 0.9573477204,
+          "positive_60": 0.9828028886,
+          "reverse": 0.5191741029,
+          "ridge": 0.9761488604,
+          "scramble": 0.6560436266,
+          "smooth": 0.7432268955,
+          "smooth_pool": 0.4966974813,
+          "staggered": 0.7373301311,
+          "timed": 0.7277604962
+        }
+      },
+      "FRB20190117A": {
+        "coarse": 2,
+        "fine": 2,
+        "scores": {
+          "blind": 0.0100295843,
+          "catalog": 0.217501428,
+          "empty": 0.2668267811,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2418707697,
+          "noise": 0.5134764179,
+          "pool": 0.0998068655,
+          "positive_160": 0.2209498411,
+          "positive_18": 0.3146556131,
+          "positive_5": 0.4026250258,
+          "positive_60": 0.2518653458,
+          "reverse": 0.428142763,
+          "ridge": 0.2484300143,
+          "scramble": 0.1680191546,
+          "smooth": 0.1363187444,
+          "smooth_pool": 0.068443622,
+          "staggered": 0.1810531808,
+          "timed": 0.0281313676
+        }
+      },
+      "FRB20190118A": {
+        "coarse": 1,
+        "fine": 2,
+        "scores": {
+          "blind": 0.0026414759,
+          "catalog": 0.0556227864,
+          "empty": 0.2339289253,
+          "gaussian": 0.0,
+          "inverse_pool": 0.3598156252,
+          "noise": 0.3478412301,
+          "pool": 0.0311348598,
+          "positive_160": 0.0428704595,
+          "positive_18": 0.0755451332,
+          "positive_5": 0.087314249,
+          "positive_60": 0.0539633274,
+          "reverse": 0.9678332984,
+          "ridge": 0.0556823529,
+          "scramble": 0.6000939086,
+          "smooth": 0.0359518074,
+          "smooth_pool": 0.0302014478,
+          "staggered": 0.0435609761,
+          "timed": 2.12703e-05
+        }
+      },
+      "FRB20190121A": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0057965258,
+          "catalog": 0.1694998069,
+          "empty": 0.2451485494,
+          "gaussian": 0.0,
+          "inverse_pool": 0.1448792808,
+          "noise": 0.4811873006,
+          "pool": 0.1024368928,
+          "positive_160": 0.2848610141,
+          "positive_18": 0.4944248697,
+          "positive_5": 0.7731169741,
+          "positive_60": 0.425847694,
+          "reverse": 0.0419222519,
+          "ridge": 0.4398381799,
+          "scramble": 0.0428749565,
+          "smooth": 0.1627969012,
+          "smooth_pool": 0.0898628507,
+          "staggered": 0.2527817398,
+          "timed": 0.0535768255
+        }
+      },
+      "FRB20190122C": {
+        "coarse": 2,
+        "fine": 7,
+        "scores": {
+          "blind": 0.1444022403,
+          "catalog": 0.127816861,
+          "empty": 0.3273713672,
+          "gaussian": 0.0,
+          "inverse_pool": 0.2643169574,
+          "noise": 0.4449830201,
+          "pool": 0.1554715376,
+          "positive_160": 0.2695164295,
+          "positive_18": 0.4959795113,
+          "positive_5": 0.7372464366,
+          "positive_60": 0.347578766,
+          "reverse": 0.1978156018,
+          "ridge": 0.349126356,
+          "scramble": 0.1377162812,
+          "smooth": 0.2002908676,
+          "smooth_pool": 0.1165467525,
+          "staggered": 0.2795812977,
+          "timed": 0.1842747627
+        }
+      },
+      "FRB20190124B": {
+        "coarse": 1,
+        "fine": 1,
+        "scores": {
+          "blind": 0.0730583002,
+          "catalog": 0.3203491676,
+          "empty": 0.2536547282,
+          "gaussian": 0.0,
+          "inverse_pool": 0.221058681,
+          "noise": 0.9136570875,
+          "pool": 0.1664566567,
+          "positive_160": 0.3940234519,
+          "positive_18": 0.7026883917,
+          "positive_5": 0.8454021694,
+          "positive_60": 0.5118529095,
+          "reverse": 0.154607062,
+          "ridge": 0.5119960525,
+          "scramble": 0.1740094202,
+          "smooth": 0.2124771769,
+          "smooth_pool": 0.1497370229,
+          "staggered": 0.357713672,
+          "timed": 0.1817027061
+        }
+      }
+    }
+  },
+  "label_hash": "499b5f13e6fd1ece31e67c21c12b54c5ef4eab7b5b3c0db2a48c7ca8cd91c9e4",
+  "locked": "f97c70e2b026b6ff1330c363a4363ac9236049524ba2ebe02ee92d1f07c532db",
+  "summaries": {
+    "coarse_0.05": {
+      "aware": {
+        "baseline": "catalog",
+        "bootstrap_fixed": [
+          0.0349799575,
+          0.2258176687,
+          0.4233078827
+        ],
+        "bootstrap_reselected": [
+          0.0349228601,
+          0.2194119533,
+          0.4125560161
+        ],
+        "gain": 0.2254666373,
+        "median_delta": 0.0348856226,
+        "omit_max": 0.2789918616,
+        "omit_min": 0.1747450132,
+        "wins": 7
+      },
+      "blind": {
+        "baseline": "blind",
+        "bootstrap_fixed": [
+          0.0906758471,
+          0.2453773553,
+          0.4726421451
+        ],
+        "bootstrap_reselected": [
+          0.0906758471,
+          0.2453773553,
+          0.4726421451
+        ],
+        "gain": 0.2514130504,
+        "median_delta": 0.0205489259,
+        "omit_max": 0.3105882265,
+        "omit_min": 0.1583085112,
+        "wins": 7
+      },
+      "mean": {
+        "blind": 0.1483829726,
+        "catalog": 0.1434122301,
+        "empty": 0.8512455288,
+        "gaussian": 0.1714243214,
+        "inverse_pool": 0.2056448927,
+        "noise": 0.3593837343,
+        "pool": 0.2443442192,
+        "positive_160": 0.1833689421,
+        "positive_18": 0.1808102349,
+        "positive_5": 0.2288820668,
+        "positive_60": 0.1739354287,
+        "reverse": 0.2438718144,
+        "ridge": 0.2018765578,
+        "scramble": 0.1607326274,
+        "smooth": 0.220333869,
+        "smooth_pool": 0.2620382032,
+        "staggered": 0.3012686815,
+        "timed": 0.1110775568
+      },
+      "n": 8,
+      "usable": [
+        "FRB20181231C",
+        "FRB20190102A",
+        "FRB20190106B",
+        "FRB20181221A",
+        "FRB20190110A",
+        "FRB20181221B",
+        "FRB20181220A",
+        "FRB20181209A"
+      ]
+    },
+    "coarse_0.10": {
+      "aware": {
+        "baseline": "catalog",
+        "bootstrap_fixed": [
+          0.0400890586,
+          0.2525756184,
+          0.4409265855
+        ],
+        "bootstrap_reselected": [
+          0.0400890586,
+          0.2493481218,
+          0.4314782139
+        ],
+        "gain": 0.2549436256,
+        "median_delta": 0.0248147721,
+        "omit_max": 0.3109902829,
+        "omit_min": 0.1788131023,
+        "wins": 6
+      },
+      "blind": {
+        "baseline": "blind",
+        "bootstrap_fixed": [
+          0.1243069765,
+          0.3062765285,
+          0.5349444336
+        ],
+        "bootstrap_reselected": [
+          0.1243069765,
+          0.3062765285,
+          0.5349444336
+        ],
+        "gain": 0.3139379517,
+        "median_delta": 0.0174153246,
+        "omit_max": 0.3744430614,
+        "omit_min": 0.2066805098,
+        "wins": 8
+      },
+      "mean": {
+        "blind": 0.095955415,
+        "catalog": 0.088357567,
+        "empty": 0.8436002715,
+        "gaussian": 0.1191515579,
+        "inverse_pool": 0.1559594737,
+        "noise": 0.3139196708,
+        "pool": 0.1927948739,
+        "positive_160": 0.1285269419,
+        "positive_18": 0.1219122733,
+        "positive_5": 0.157822925,
+        "positive_60": 0.1185704276,
+        "reverse": 0.198035783,
+        "ridge": 0.1460695834,
+        "scramble": 0.1150528527,
+        "smooth": 0.16598933,
+        "smooth_pool": 0.212315691,
+        "staggered": 0.2312187643,
+        "timed": 0.0658313686
+      },
+      "n": 8,
+      "usable": [
+        "FRB20181231C",
+        "FRB20190102A",
+        "FRB20190106B",
+        "FRB20181221A",
+        "FRB20190110A",
+        "FRB20181221B",
+        "FRB20181220A",
+        "FRB20181209A"
+      ]
+    },
+    "coarse_0.20": {
+      "aware": {
+        "baseline": "catalog",
+        "bootstrap_fixed": [
+          -0.1126763571,
+          0.2431197555,
+          0.4912990718
+        ],
+        "bootstrap_reselected": [
+          -0.1144081899,
+          0.2297282869,
+          0.4486939251
+        ],
+        "gain": 0.2507264912,
+        "median_delta": 0.0020010157,
+        "omit_max": 0.3208579604,
+        "omit_min": 0.1347466726,
+        "wins": 4
+      },
+      "blind": {
+        "baseline": "blind",
+        "bootstrap_fixed": [
+          0.1347008522,
+          0.2983517739,
+          0.5208801865
+        ],
+        "bootstrap_reselected": [
+          0.1345354399,
+          0.2983517739,
+          0.5208801865
+        ],
+        "gain": 0.3062217155,
+        "median_delta": 0.0083420075,
+        "omit_max": 0.3620950122,
+        "omit_min": 0.2092484929,
+        "wins": 8
+      },
+      "mean": {
+        "blind": 0.0496367182,
+        "catalog": 0.045960356,
+        "empty": 0.8317961969,
+        "gaussian": 0.0701280279,
+        "inverse_pool": 0.1026834672,
+        "noise": 0.2765655235,
+        "pool": 0.1313811514,
+        "positive_160": 0.0735989664,
+        "positive_18": 0.0670182849,
+        "positive_5": 0.0850718627,
+        "positive_60": 0.0660907854,
+        "reverse": 0.1371463101,
+        "ridge": 0.08951473,
+        "scramble": 0.074555148,
+        "smooth": 0.1050092522,
+        "smooth_pool": 0.1520974817,
+        "staggered": 0.166574112,
+        "timed": 0.0344368772
+      },
+      "n": 8,
+      "usable": [
+        "FRB20181231C",
+        "FRB20190102A",
+        "FRB20190106B",
+        "FRB20181221A",
+        "FRB20190110A",
+        "FRB20181221B",
+        "FRB20181220A",
+        "FRB20181209A"
+      ]
+    },
+    "coherent_0.05": {
+      "aware": {
+        "baseline": "catalog",
+        "bootstrap_fixed": [
+          0.0636368942,
+          0.2428634757,
+          0.4282266717
+        ],
+        "bootstrap_reselected": [
+          0.0631922282,
+          0.2333906415,
+          0.4164573087
+        ],
+        "gain": 0.2428634757,
+        "median_delta": 0.0359023455,
+        "omit_max": 0.2882577701,
+        "omit_min": 0.193284166,
+        "wins": 7
+      },
+      "blind": {
+        "baseline": "blind",
+        "bootstrap_fixed": [
+          0.0791652119,
+          0.2493140341,
+          0.4802804632
+        ],
+        "bootstrap_reselected": [
+          0.0791652119,
+          0.2493140341,
+          0.4802804632
+        ],
+        "gain": 0.2569070691,
+        "median_delta": 0.0185858545,
+        "omit_max": 0.3136712974,
+        "omit_min": 0.1535607548,
+        "wins": 6
+      },
+      "mean": {
+        "blind": 0.1434149462,
+        "catalog": 0.1407548432,
+        "empty": 0.8539549547,
+        "gaussian": 0.1636371984,
+        "inverse_pool": 0.2045734462,
+        "noise": 0.3519353108,
+        "pool": 0.2450126531,
+        "positive_160": 0.1822151344,
+        "positive_18": 0.1805160508,
+        "positive_5": 0.2302587413,
+        "positive_60": 0.172890335,
+        "reverse": 0.2393652208,
+        "ridge": 0.2023376871,
+        "scramble": 0.1539054909,
+        "smooth": 0.2193358096,
+        "smooth_pool": 0.2600179687,
+        "staggered": 0.3026430854,
+        "timed": 0.1065706327
+      },
+      "n": 8,
+      "usable": [
+        "FRB20181231C",
+        "FRB20190102A",
+        "FRB20190106B",
+        "FRB20181221A",
+        "FRB20190110A",
+        "FRB20181221B",
+        "FRB20181220A",
+        "FRB20181209A"
+      ]
+    },
+    "coherent_0.10": {
+      "aware": {
+        "baseline": "catalog",
+        "bootstrap_fixed": [
+          0.0699197485,
+          0.2653419374,
+          0.443671856
+        ],
+        "bootstrap_reselected": [
+          0.069598886,
+          0.2604934433,
+          0.4393117387
+        ],
+        "gain": 0.2680423762,
+        "median_delta": 0.029587058,
+        "omit_max": 0.3168260201,
+        "omit_min": 0.1943605784,
+        "wins": 6
+      },
+      "blind": {
+        "baseline": "blind",
+        "bootstrap_fixed": [
+          0.1054604112,
+          0.3052467361,
+          0.5410840698
+        ],
+        "bootstrap_reselected": [
+          0.1054604112,
+          0.3052467361,
+          0.5410840698
+        ],
+        "gain": 0.3143725418,
+        "median_delta": 0.0158032666,
+        "omit_max": 0.3711895573,
+        "omit_min": 0.1958696335,
+        "wins": 7
+      },
+      "mean": {
+        "blind": 0.0944716037,
+        "catalog": 0.0884919064,
+        "empty": 0.8468914754,
+        "gaussian": 0.114701452,
+        "inverse_pool": 0.1576286629,
+        "noise": 0.3108299641,
+        "pool": 0.1955621262,
+        "positive_160": 0.1308475571,
+        "positive_18": 0.1248858955,
+        "positive_5": 0.1612519657,
+        "positive_60": 0.1211416183,
+        "reverse": 0.194921858,
+        "ridge": 0.1501622637,
+        "scramble": 0.1117567357,
+        "smooth": 0.168592871,
+        "smooth_pool": 0.213568011,
+        "staggered": 0.2367813132,
+        "timed": 0.0647723255
+      },
+      "n": 8,
+      "usable": [
+        "FRB20181231C",
+        "FRB20190102A",
+        "FRB20190106B",
+        "FRB20181221A",
+        "FRB20190110A",
+        "FRB20181221B",
+        "FRB20181220A",
+        "FRB20181209A"
+      ]
+    },
+    "coherent_0.20": {
+      "aware": {
+        "baseline": "catalog",
+        "bootstrap_fixed": [
+          -0.0799579188,
+          0.2492917615,
+          0.4932613809
+        ],
+        "bootstrap_reselected": [
+          -0.0800037014,
+          0.2462508875,
+          0.4653881417
+        ],
+        "gain": 0.2568653094,
+        "median_delta": 0.0010207984,
+        "omit_max": 0.3199120349,
+        "omit_min": 0.1443314742,
+        "wins": 5
+      },
+      "blind": {
+        "baseline": "blind",
+        "bootstrap_fixed": [
+          0.1141060855,
+          0.2950491683,
+          0.5289174212
+        ],
+        "bootstrap_reselected": [
+          0.1141060855,
+          0.2950491683,
+          0.5289174212
+        ],
+        "gain": 0.3046668108,
+        "median_delta": 0.0080075038,
+        "omit_max": 0.3527675734,
+        "omit_min": 0.196684419,
+        "wins": 7
+      },
+      "mean": {
+        "blind": 0.0494406216,
+        "catalog": 0.046260396,
+        "empty": 0.8354090949,
+        "gaussian": 0.067282889,
+        "inverse_pool": 0.1050644364,
+        "noise": 0.2767441171,
+        "pool": 0.1344066113,
+        "positive_160": 0.0766152282,
+        "positive_18": 0.0705042272,
+        "positive_5": 0.0889206601,
+        "positive_60": 0.0692342416,
+        "reverse": 0.1354018802,
+        "ridge": 0.094263001,
+        "scramble": 0.0734071233,
+        "smooth": 0.1088676707,
+        "smooth_pool": 0.1544929611,
+        "staggered": 0.1736567305,
+        "timed": 0.0343777051
+      },
+      "n": 8,
+      "usable": [
+        "FRB20181231C",
+        "FRB20190102A",
+        "FRB20190106B",
+        "FRB20181221A",
+        "FRB20190110A",
+        "FRB20181221B",
+        "FRB20181220A",
+        "FRB20181209A"
+      ]
+    }
+  }
+}

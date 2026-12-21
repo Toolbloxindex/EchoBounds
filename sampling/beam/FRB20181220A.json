@@ -1,0 +1,27 @@
+{
+  "arrays": {
+    "dm": "a4193ba538c018a9241c3b09bbcd87bf28328d9118bd93d44b588eddc283d4ce",
+    "dt": "8bed969aecbd43b9939fec78ad01798100ed10a706243ec2fb6ffcd47759eb94",
+    "f": "1ad68469d9ccf2ef64a1ea755708fac434105894e6c1771c94e93bf36f47ded7",
+    "line": "98b747c6dc64945c856dd4a799469cbc9e758f539eca665ef106a6b733a75d11",
+    "power": "2d77fa5c63db59ccdc30aab0178236a2764329fb46ec133450023062de90f239",
+    "t": "4a0ef839cc36b4ac440e80dc9019656cd508f6c0b71bd657787e99af0528034f"
+  },
+  "begin": 1618479992,
+  "digest_clock": "e9cfc153ff648940de71d27a31c7bd124bd78c7c249a7bed783d0cbb85820aa0",
+  "digest_freq": "79cbd95621c03d75693917c48d45e6ace69fb544a62c0878f2711851be249e4b",
+  "dm": 209.53058857539736,
+  "file_bytes": 2425884552,
+  "first_byte": 2226498088,
+  "indices": [
+    674,
+    895
+  ],
+  "name": "FRB20181220A_23232723_beamformed.h5",
+  "nt": 112763,
+  "rows": 895,
+  "samples_sha256": "2677147fb2298083d54fc309a26776d8cc31d8bda6f10a57ae54c09438e559e5",
+  "stop_byte": 2425863072,
+  "tick": 2.56e-06,
+  "usable_channels": 126
+}

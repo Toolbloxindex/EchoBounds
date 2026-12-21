@@ -1,0 +1,111 @@
+{
+  "arrays": {
+    "delay": [
+      "float64",
+      [
+        11682
+      ],
+      "2b8f3f5ba8712ce05e635482c3730910ddc1a204b468648c2211209c124eb7c4"
+    ],
+    "dm": [
+      "float64",
+      [],
+      "5862f5d648efcdb3772bdee7a1333f040ba9bb8b8b4e8a63ddb58c264166b7a1"
+    ],
+    "dmc": [
+      "float64",
+      [],
+      "41a95992b9ca2c802771536319efb653792a62545859b063246af0a06be53b59"
+    ],
+    "dt": [
+      "float64",
+      [
+        48
+      ],
+      "5196bfd1599c0a5af81417f7eb324f86a0e9f823cab9cefaa8721adbd9d3d75d"
+    ],
+    "f": [
+      "float64",
+      [
+        11682
+      ],
+      "7d69eb82f16f4d086a5ed2d9d2b0e4362021a038f6c0d5f555435bdea17fdc96"
+    ],
+    "fit": [
+      "float32",
+      [
+        11682,
+        48
+      ],
+      "ea402a33f467ac1ef1078ae3313e3de7339ade4672f2b51f91584e99130a6cf4"
+    ],
+    "index": [
+      "int64",
+      [],
+      "8530c10b0847a08f377cfbc64f2a3591d80be903829ab377bd142794c3f27c89"
+    ],
+    "noise": [
+      "float64",
+      [
+        2,
+        11682
+      ],
+      "3d1e7ea496df5b5ea06fd84f30d76a4ca2ab5f77aa7fe5fe0c7288ec3a4e6529"
+    ],
+    "peak": [
+      "float64",
+      [
+        1
+      ],
+      "5bfa063d571877e3ca2bf97a34f5a6052b3c530118be7a7c5b861e0050c096c7"
+    ],
+    "ref": [
+      "float64",
+      [],
+      "3340cd72fe66080ef42e1e202139159ce92bc210fa241d9aa2cafbd980739da2"
+    ],
+    "row": [
+      "int64",
+      [
+        11682
+      ],
+      "96af6b4a671cd2ee6d44ca65f85aba33f30f6ab21c3f6fd475beb2c051ffec8d"
+    ],
+    "step": [
+      "float64",
+      [],
+      "e4e4d749c5451f5fcd2468c0f8b786a80434f36b98c6d58d684982455aea7c02"
+    ],
+    "y": [
+      "float32",
+      [
+        11682,
+        48
+      ],
+      "9f253dcb3cc5d8e498c25272e76a00dd748efa3288fa4c36c1c81b97c0abde55"
+    ]
+  },
+  "bytes": 11261231,
+  "event_id": 22310619,
+  "metadata": {
+    "absolute_center": 52983.56600832,
+    "begin": 57,
+    "channels": 11682,
+    "components": 1,
+    "dm": 678.6193782702051,
+    "dm_const": 4149.377593360996,
+    "event_id": 22310619,
+    "pulses_ms": [
+      -0.473653
+    ],
+    "samples": 162,
+    "spread_tick": 0.9999153638893294,
+    "tick": 0.0009830400013015606,
+    "widths_ms": [
+      1.23149881
+    ]
+  },
+  "sha256": "f3c41d3c31a14ff7c7c96ed1e1c4728e927d7d55e052df7fa740a4f768ffd013",
+  "source": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/files/vault/AstroDataCitationDOI/CISTI.CANFAR/25.0066/data/dynamic_spectra/data/FRB20181213A_stokesi_dynamic_spectrum.h5",
+  "status": "OK"
+}
