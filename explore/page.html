@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EchoBounds · Between two clock ticks</title>
+<meta name="description" content="Inspect two held comparisons of fast radio burst timing, browse 92 outcomes, or try a synthetic timing experiment.">
+<style>
+:root{--ink:#112532;--quiet:#50636e;--bg:#f4f3ef;--sheet:#fffefa;--line:#d5dcda;--soft:#ecf0ed;--green:#00675e;--mint:#a9efdc;--orange:#ab4322;--serif:Georgia,'Times New Roman',serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;color:var(--ink);font:16px/1.53 'Segoe UI',system-ui,sans-serif;background:var(--bg);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body,h1,h2,h3,p,figure,dl,dd{margin:0}a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #1977a8;outline-offset:3px}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;min-height:40px;padding:.52rem .85rem;border:1px solid #bbc9c6;border-radius:6px;background:var(--sheet);font-size:.875rem;font-weight:600;max-width:100%}button:hover,select:hover{background:#e2eeea}button:disabled{opacity:.55;cursor:default}input{accent-color:var(--green)}button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.shell{margin:auto;max-width:1270px;padding-inline:clamp(16px,5.3vw,75px)}
+.top{background:var(--ink);color:white;overflow:hidden}.bar,.row,.menu,.group,nav,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.bar,.row{justify-content:space-between}
+.bar{border-bottom:1px solid #3c4e58;padding-block:19px;color:#c4d2d6}.brand{display:flex;align-items:center;gap:11px;font-weight:700;color:white;font-size:17px;letter-spacing:-.4px}.brand svg{width:37px}.small,.idx,.labname{font:600 .72rem/1.4 var(--mono);letter-spacing:.11em;text-transform:uppercase}.hero{padding-block:clamp(26px,4vw,47px);display:grid;grid-template-columns:1.55fr .85fr;align-items:center;gap:4%}
+h1,h2{font:400 clamp(36px,4.7vw,66px)/1.01 var(--serif);letter-spacing:-.045em;text-wrap:balance}h1 em{color:var(--mint);font-style:normal}.hero p{color:#c3d1d6;max-width:620px;margin-top:18px;font-size:1.02rem}.heroplot svg{max-width:100%;display:block}.heroplot figcaption{font:.75rem var(--mono);color:#bacdd1}h2{font-size:clamp(30px,3vw,40px);margin:8px 0 12px}h3{font-size:1.08rem;line-height:1.4;letter-spacing:-.02em}
+nav{flex-wrap:nowrap;overflow-x:auto;gap:clamp(14px,3vw,42px);scrollbar-width:thin}nav button{background:transparent;color:#bdcdd2;border:0;border-bottom:3px solid transparent;padding:14px 0 16px;flex-shrink:0;border-radius:0;font-size:15px}
+nav button[aria-pressed=true]{background:none;border-color:var(--mint);color:var(--mint)}nav button:hover{color:white;background:transparent}nav button:focus-visible{outline-offset:-3px}
+main{padding-block:34px}.deck{display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px;margin-bottom:20px}.deck p,.story p,.copy{color:var(--quiet);max-width:790px}.idx,.labname{color:var(--green)}.group{gap:4px;padding:4px;background:#e1e7e4;border-radius:8px;width:fit-content}.group button{background:transparent;border-color:transparent}.group button[aria-pressed=true]{color:var(--ink);background:var(--sheet);box-shadow:0 2px 3px #142b3121;border-color:#ccd6d2}
+.menu{border-block:1px solid var(--line);padding-block:13px;margin:17px 0 24px}.menu label,.control label{font-size:.85rem;font-weight:600;display:grid;gap:5px}.menu label{flex-grow:1}.menu select{width:100%}.menu>button{margin-top:24px;color:var(--green)}
+.stats{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.15fr;margin:22px 0;gap:0}.stats>div{border-left:1px solid #bcc9c7;padding:4px 8px 3px 20px;min-width:0}.stats>div:first-child{padding-left:0;border:0}dt{font-weight:600;font-size:.81rem;color:var(--quiet)}dd strong{font:400 clamp(28px,3.3vw,46px)/1.08 var(--serif);letter-spacing:-.04em;display:block;margin:7px 0}.good{color:var(--green)}.bad{color:var(--orange)}.note,figcaption,.muted,.tag,small{font-size:.825rem;color:var(--quiet)}.note{line-height:1.5}.pair{display:grid;grid-template-columns:1.42fr 1fr;gap:18px;align-items:stretch}.paper,.details{border:1px solid var(--line);border-radius:11px;background:var(--sheet);min-width:0;padding:clamp(15px,2.1vw,26px)}.details{background:#e9efed}.hint{margin-top:8px}.chart{display:block;width:100%;height:auto;overflow:visible}.chart text{font:13px var(--mono);fill:var(--quiet)}
+.legend{font-size:13px;color:var(--quiet);gap:10px 20px;margin-block:12px}.legend span{display:inline-flex;align-items:center;gap:6px}.legend span:before{content:'';width:11px;height:11px;background:var(--color);border-radius:2px}.lines{display:grid;gap:9px;margin:15px 0 14px}.line{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;border-bottom:1px solid #bacac7;padding-bottom:8px}.line b,.mono,output{font-family:var(--mono)}.arrows{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:7px;margin:13px 0 16px}.arrows button{padding-inline:13px}.arrows select{font-family:var(--mono);width:100%}
+.rail{padding:18px 22px 19px;border-left:3px solid var(--green);background:#e2ebe6;margin-top:21px;border-radius:0 8px 8px 0}.rail p{font-size:.94rem;max-width:970px}.rail h3{margin-bottom:5px}.deck .idx{line-height:1.5}.strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:8px 0 16px}.strip button{padding:0 0 2px;min-height:43px;line-height:1.2;font:600 .72rem var(--mono);border:1px solid transparent}.strip button[aria-pressed=true]{outline:2px solid currentColor;outline-offset:1px}.strip button:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+details{border-block-start:1px solid var(--line);margin:27px 0 0;padding-top:16px}summary{font-weight:650;cursor:pointer}details p{max-width:900px;margin-top:12px;color:var(--quiet);font-size:.93rem}.scroll{overflow:auto;max-height:430px;margin-top:14px}table{width:100%;border-collapse:collapse;font-size:.85rem;text-align:right}td,th{border-bottom:1px solid var(--line);padding:10px 13px;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{position:sticky;top:0;background:#e5ebe8}td button{font:500 13px var(--mono);padding:4px;background:none;border:none;text-decoration:underline;min-height:30px}
+#lab .pair{grid-template-columns:1fr 320px}.control{display:grid;gap:18px;padding:18px 0 22px}.control label{grid-template-columns:auto 1fr;align-items:center}.control output{justify-self:end;color:var(--green)}.control input{width:100%;grid-column:1/-1}.story{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-block:22px}.story p{font-size:.92rem;margin-top:7px}.summary{color:var(--ink);font-size:.95rem;line-height:1.54}
+footer{padding-block:23px 34px;border-top:1px solid var(--line);font-size:.82rem;color:var(--quiet)}footer .row{align-items:flex-start}footer p{max-width:720px}.external{display:flex;gap:17px}
+@media(max-width:980px){.hero{grid-template-columns:1.5fr .8fr}.deck,.pair,#lab .pair{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr);gap:16px}.stats>div:nth-child(odd){border:none;padding-left:0}.strip{grid-template-columns:repeat(14,minmax(0,1fr))}}
+@media(max-width:670px){.hero{grid-template-columns:1fr}.heroplot{display:none}.bar .small{font-size:10px}main{padding-top:24px}.strip{grid-template-columns:repeat(8,minmax(0,1fr))}.stats{column-gap:4px}.stats>div{padding-left:12px}.story{grid-template-columns:1fr}.menu>button{margin-top:5px}.menu label{width:100%}.chart text{font-size:16px}.big-plot .chart text{font-size:12px}.group{flex-wrap:wrap;max-width:100%}.group button{padding:7px 9px;min-height:40px;flex:1 1 auto}.note{font-size:.79rem}.big-plot{overflow:auto}.big-plot svg{min-width:450px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}[hidden]{display:none!important}
+</style></head>
+<body><header class="top"><div class="shell">
+<div class="bar"><span class="brand"><svg viewBox="0 0 46 32" fill="none" stroke="#a9efdc" stroke-width="2.6" aria-hidden="true"><path d="M1 17h8l4-10 5 19 5-24 5 28 5-18 4 5h8"/></svg>EchoBounds</span><span class="small">Fast radio bursts &nbsp; / &nbsp; 92 records</span></div>
+<div class="hero"><div><h1>Between two<br><em>clock ticks</em></h1><p>Radio waves at different frequencies reach the receiver at different times. Can those offsets recover detail lost when the receiver averages a burst?</p></div>
+<figure class="heroplot"><svg viewBox="0 0 330 138" aria-label="Illustration of the same pulse averaged in staggered intervals" id="sample-mark"></svg><figcaption>Sampling diagram · 0.98304 ms per tick</figcaption></figure></div>
+<nav aria-label="Explore the experiment"><button id="tab-signals" aria-pressed="true" aria-controls="signals">01 &nbsp;Burst comparison</button><button id="tab-rank" aria-pressed="false" aria-controls="rank">02 &nbsp;Follow-up ranking</button><button id="tab-lab" aria-pressed="false" aria-controls="lab">03 &nbsp;Sampling lab</button></nav>
+</div></header>
+<noscript>Enable JavaScript to run this local exhibit. Numerical results also appear in the repository.</noscript>
+<main class="shell">
+<section id="signals" aria-labelledby="signalsTitle">
+<div class="deck"><div><div class="idx">Observed data / CHIME</div><h2 id="signalsTitle">How much did timing help?</h2><p id="context"></p></div>
+<div class="group" role="group" aria-label="Test dates"><button id="first" aria-pressed="true">First 60</button><button id="last" aria-pressed="false">Later 32</button></div></div>
+<div class="menu"><label for="band">Frequency comparison<select id="band"><option value="apart">Guarded split · different channels</option><option value="full">Whole band · shared channels</option></select></label>
+<label for="rival">Compare the timed network with<select id="rival"><option value="blind">Same network without offsets</option><option value="other">Strongest conventional method</option></select></label>
+<button id="csv">Download table ↓</button></div>
+<dl class="stats" id="signals-stats"></dl>
+<div class="pair">
+<div class="paper"><div class="row"><h3>One square per burst</h3><span class="mono tag" id="sample-count"></span></div>
+<p class="note hint">Choose a square to see one comparison. Records are in date order. The color shows the difference in normalized loss.</p>
+<div class="legend"><span style="--color:#00675e">Timing model wins</span><span style="--color:#ab4322">Comparator wins</span><span style="--color:#dfe3e3">Unavailable</span></div>
+<div id="cells" class="strip" aria-label="All bursts"></div>
+<svg id="distribution" class="chart" viewBox="0 0 540 174" role="img" aria-label="Paired differences in normalized loss, one point per eligible record"></svg>
+<p class="note" id="cloud-note"></p></div>
+<div class="details">
+<div class="row"><h3 id="focusTitle">Inspect a burst</h3><span id="event-no" class="small"></span></div>
+<div class="arrows"><button id="prev" aria-label="Previous event">←</button><select id="focus" aria-label="Selected burst"></select><button id="next" aria-label="Next event">→</button></div>
+<div id="reading" class="summary" aria-live="polite"></div><div id="eventlines" class="lines"></div>
+<div id="error-panel"><h3>Where error accumulated</h3><div class="legend"><span style="--color:#00675e">Timed</span><span style="--color:#c56935">Comparator</span></div>
+<svg id="residual" class="chart" viewBox="0 0 406 155" role="img" aria-label="Contributions to normalized error over the scoring window"></svg><p class="note">Each pair of bars covers one tick. The 32 contributions for a method sum to its loss. Taller bars mean more error.</p></div>
+</div></div>
+<aside class="rail" id="verdict"></aside>
+<details><summary>Read the event table and exclusions</summary><div id="results" class="scroll"></div></details>
+<details><summary>How to read the measurements</summary>
+<p>The fast reference and slower intensity records come from the same receiver. Detector timing registers them without fitting a time shift. A 0.10 ms Gaussian smoothing is applied to both signals, then one nonnegative amplitude is fitted. Loss is squared residual energy divided by reference energy. Zero is perfect agreement. The bars summarize this error. No original burst waveform is embedded.</p>
+<p>The guarded split predicts from one set of frequency channels and checks against another with a gap between them, then swaps directions and averages the two losses. The whole band has more signal and may share noise. A positive timing gain means the timed network has lower mean loss. Its interval uses 20,000 resamples of complete bursts. Conventional comparisons reselect the best method in each resample.</p>
+<p>Upper-frequency agreement summarizes the alignment of 19 Fourier coefficients above the slow sampling limit with the faster trace. Shuffling changes the supposed delay within each tick. The contrast is their difference. Noise, selection, the instrument and calibration can all affect these numbers.</p>
+</details></section>
+<section id="rank" hidden aria-labelledby="rankTitle"><div class="deck"><div><div class="idx">Prospective ranking / final block</div><h2 id="rankTitle">Which bursts deserved a closer look?</h2>
+<p>Before opening the fast files, we sorted the slow measurements. The test asked whether the first eight eligible bursts would show stronger timing agreement than the rest.</p></div>
+<div class="group" role="group" aria-label="Ranking score"><button id="weight" aria-pressed="true">Weighted energy</button><button id="basic" aria-pressed="false">Signal strength</button></div></div>
+<dl class="stats" id="rank-stats"></dl>
+<div class="pair"><div class="paper"><h3>Faster measurement vs priority order</h3><div class="legend"><span style="--color:#00675e">First eight</span><span style="--color:#899ba0">Remaining 17</span></div>
+<div class="big-plot"><svg id="rankPlot" class="chart" viewBox="0 0 540 310" role="img" aria-label="Observed agreement by priority rank"></svg></div>
+<p class="note">Each dot represents one burst, with the highest priority on the left. The horizontal lines give the mean in each group. Negative numbers indicate opposing directions in the Fourier comparison.</p>
+<div class="strip" id="rankboxes" style="margin-top:16px"></div></div>
+<div class="details"><div class="labname">The eight selected bursts</div><div id="shortlist" class="lines"></div>
+<button id="inspect">Inspect selected burst →</button><p class="note hint" id="compareLists"></p></div></div>
+<aside class="rail"><h3>Stop the proposed ranking</h3><p>Weighted energy cleared three of seven conditions. Its rank correlation led the best alternative by just 0.005, below the required 0.05. Its first eight had mean agreement 0.200, short of 0.35. Simple signal strength reached 0.240. The 95% resampled interval for the correlation lead spanned −0.498 to +0.231.</p></aside>
+<div class="story"><div><h3>Before eligibility was known</h3><p>Of 32 records, 31 supported ranking. All ten highest weighted scores yielded eligible measurements. Among the remaining 21, only 15 did. Counting unavailable results as zero yielded mean agreement of 0.187 and 0.023, respectively.</p></div>
+<div><h3>Why the distinction matters</h3><p>The rank and outcome share some slow measurements. The opposite side of the frequency split supplies the fast comparison and never enters the ranking. An association on this sample cannot certify new pulse structure in a particular burst.</p></div></div>
+</section>
+<section id="lab" hidden aria-labelledby="labTitle"><div class="deck"><div><div class="idx">Synthetic demonstration / no measured burst</div>
+<h2 id="labTitle">Move a pulse across the clock</h2><p>Two Gaussian pulses pass a detector that reports one average per 0.98304 ms. Move the clock, then compare one measurement schedule with several staggered schedules.</p></div><button id="reset">Reset example</button></div>
+<div class="pair"><div class="paper">
+<div class="legend"><span style="--color:#85919a">Input wave</span><span style="--color:#bc572e">One clock</span><span style="--color:#00675e">Staggered averages</span></div>
+<div class="big-plot"><svg id="labPlot" viewBox="0 0 680 342" class="chart" role="img" aria-label="Synthetic pulse and detector averages at adjustable phases"></svg></div>
+<p class="note">Horizontal orange bars span a complete sample interval. The green points each summarize an interval of exactly the same width, with staggered starts.</p></div>
+<div class="details"><h3>Sample settings</h3>
+<div class="control"><label for="sep">Peak separation <output id="sepVal"></output><input type="range" min="0.35" max="3.3" step="0.01" value="1.58" id="sep"></label>
+<label for="phase">Clock phase <output id="phaseVal"></output><input type="range" min="-0.5" max="0.5" step="0.01" value="0.46" id="phase"></label>
+<label for="width">Pulse width σ <output id="widthVal"></output><input type="range" min="0.06" max="0.48" step="0.01" value="0.16" id="width"></label>
+<label for="offsets">Schedules <output id="offsetsVal"></output><input type="range" min="1" max="10" step="1" value="6" id="offsets"></label></div>
+<div class="lines" id="maxima" aria-live="polite"></div></div></div>
+<aside class="rail"><h3>More samples still leave an ambiguity</h3><p>Each average suppresses rapid variation. More starting phases reveal more of the averaged signal, yet different fine-scale structures may still produce the same observations. A local maximum here means a strict peak in a noiseless sample sequence. Real observations include noise, propagation and unequal behavior across frequency.</p></aside></section>
+</main>
+<footer class="shell"><div class="row"><p>EchoBounds uses derived comparisons from CHIME/FRB. The two observing periods share a receiver. The study makes no claim about a new source, gravitational lens or intrinsic emission timescale. This file runs offline.</p>
+<div class="external"><a href="https://doi.org/10.11570/25.0066">Intensity</a><a href="https://doi.org/10.11570/23.0029">Baseband</a><a href="https://github.com/Toolbloxindex/EchoBounds">Methods</a></div></div></footer>
+<script id="data" type="application/json">$$DATA$$</script>
+<script>
+$$APP$$
+</script></body></html>
