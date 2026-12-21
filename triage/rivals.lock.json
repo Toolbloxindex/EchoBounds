@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:37:36+00:00",
+  "sha256": "1dfae72d39cbbb4ab7d18ae895d595da33c85bcb8481de358767fb15f0b83a00",
+  "snapshot": {
+    "run": "echo-useful",
+    "created_utc": "2026-12-21T08:37:36+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Does fitting the spectral envelope and measuring upper-alias energy from actual intensity identify verifiable events beyond estimates made from an existing fitted signal model alone?",
+    "user_and_decision": "Astronomers prioritizing unusual fast information already present in an intensity file. The tool would help choose archival intensity observations before accessing high-rate data.",
+    "closest_work_and_urls": "https://arxiv.org/abs/2311.05829 and https://doi.org/10.3847/1538-4357/ad9b11 and https://arxiv.org/abs/2601.09399",
+    "novel_difference": "Use the fixed weighted comparator from echo-intensity. Stress it against projecting the fitted waterfall through the identical operator, sensitivity-normalized prediction and strong model-plus-SNR controls. Ask whether actual detector values matter. No causal inference or resolution claim.",
+    "data_version_access_and_rights": "CHIME FRB releases https://doi.org/10.11570/23.0029 and https://doi.org/10.11570/25.0066 local crops only.",
+    "ground_truth_and_limitations": "Disjoint noise-conditioned upper alias agreement from the fixed clock calculation. Shares receiver and coarse timing, and the same slow data feed both calculations. A portability screen only.",
+    "independent_unit_and_split": "All 54 eligible clock cases plus 5 low-SNR sensitivity. Same data used to choose the weighted feature, all primary scores and some control outcomes are already known. Development only, keep 32 and linked repeaters reserved.",
+    "baselines_and_budget": "Fixed weighted squared norm as in triage/feature.py. Challenging controls include corresponding weighted fitted response energy and its correlation with measured filters, coarse whitened fit SNR squared times direct fitted high fraction or neural high fraction, and full-band neural high fraction. Include all previously reported simple baselines. Reselect best control within bootstrap, no tuning.",
+    "primary_metric_and_minimum_effect": "Mean direct agreement in top third >=.35 and >=.15 above remainder, rank correlation >=.5 and >=.05 above the best of all named comparators using ordinary signed Spearman correlation with larger values first. Positive lower 95% limit for paired top-third vs rest. Rank edge may be exploratory but report estimate and interval with reselected rival.",
+    "stop_condition": "Failure of any primary target stops a claim of superiority for spectral weighting. No alternate on these records can substitute. Keep any meaningful measurement-only scope distinct.",
+    "negative_control": "Weighted scrambled and reversed alias energy, reproject the fitted model alone, sensitivity including weak event outcomes. Disclose selection from a known comparison.",
+    "cost_ceiling_and_time_limit": "Local CPU only 0 CU, no network retrieval. Ten minutes.",
+    "command": "cd ../EchoBounds && python -B triage/rivals.py --check"
+  }
+}

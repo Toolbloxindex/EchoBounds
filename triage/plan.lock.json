@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:30:27+00:00",
+  "sha256": "3215241ff3bc00f013dfb1a5d079433958740088b61b4c62f70e45a73d3e7720",
+  "snapshot": {
+    "run": "echo-triage",
+    "created_utc": "2026-12-21T08:30:27+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a split-frequency measurement flag where fast structure can actually be verified, using only the archived slower stream for ranking?",
+    "user_and_decision": "A radio astronomer prioritizing slow records for detailed follow-up and deciding where recovered fine waveform structure has empirical support.",
+    "closest_work_and_urls": "https://doi.org/10.3847/1538-4357/ad9b11 and https://arxiv.org/abs/2311.05829 and https://arxiv.org/abs/2601.09399",
+    "novel_difference": "Treat eligibility and recoverability as separate decisions. Rank with high-alias agreement between guarded intensity-only predictions, without beamformed labels, and test against the measured agreement on paired but disjoint hardware channels. Prospective decisions require a separate cohort.",
+    "data_version_access_and_rights": "CHIME baseband 2024v1 https://doi.org/10.11570/23.0029 and 20251231 https://doi.org/10.11570/25.0066. Release only summaries and code.",
+    "ground_truth_and_limitations": "Same event timing, band selection and instrument. The direct Fourier statistic and correlations are diagnostic of observable structure and can share signal alignment, not an absolute physical time resolution.",
+    "independent_unit_and_split": "Reuse all 54 eligible members of the 60-case clock comparison as a pilot. Include five weak events in sensitivity. One event per unit. Keep later 32 and 13 linked repeaters unseen.",
+    "baselines_and_budget": "Primary score is real cosine agreement of projected upper alias vectors from opposite guarded intensity frequency groups. Compare integrated coherence proxy sum, full alias energy, SNR of the coarse profile, fitted high-to-total power ratio, and a distinct model-based estimator. No reference power or SNR may select the group. Assess at fixed top third.",
+    "primary_metric_and_minimum_effect": "Top third should reach mean disjoint upper alias agreement >=.35 on corresponding measured streams and exceed the rest by >=.20. Beat the strongest named simple comparator among full alias energy, coarse SNR and catalog-fit high fraction by .03 absolute, with positive difference top vs rest in at least 95% of paired event bootstrap replicates. Include comparison against the same group under phase permutation.",
+    "stop_condition": "Stop this selector if any fixed gate fails. Correlated ranking features and retrospective inspection limit interpretation. No rescue by competitor switching.",
+    "negative_control": "Reserve a fixed pre-ranked fraction. Control shuffled phases and cross-band reversal, weak event sensitivity, and verify ranking code does not consume any reference power.",
+    "cost_ceiling_and_time_limit": "Zero CU, local CPU. Use current cache only. 10 minutes.",
+    "command": "cd ../EchoBounds && python -B triage/screen.py --check"
+  }
+}

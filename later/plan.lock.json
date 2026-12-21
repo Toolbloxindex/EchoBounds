@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:45:10+00:00",
+  "sha256": "5d0898df61c361e1b3f260a18712822b021e352a215bfa08f3675b41de591838",
+  "snapshot": {
+    "run": "echo-priority",
+    "created_utc": "2026-12-21T08:45:10+00:00",
+    "stage": "confirmation",
+    "parent_run": "echo-useful",
+    "question": "Can slow intensity alone prioritize events with stronger independently measured upper-harmonic agreement on a new time block?",
+    "user_and_decision": "An archive user making a short list before seeing any beamformed data. This does not identify a physical cause or count peaks.",
+    "closest_work_and_urls": "https://doi.org/10.3847/1538-4357/ad9b11 and https://arxiv.org/abs/2311.05829 and https://arxiv.org/abs/2601.09399",
+    "novel_difference": "Rank by energy in 19 measured upper-alias coefficients with an intensity-fitted spectral envelope. Freeze all priorities before any high-rate file request. Freeze waveform comparisons before reading the power extent. All decisions in later/PROTOCOL.md.",
+    "data_version_access_and_rights": "CHIME FRB releases https://doi.org/10.11570/23.0029 and https://doi.org/10.11570/25.0066. Local signals. Code, evidence and analytical summaries only.",
+    "ground_truth_and_limitations": "The disjoint-frequency high-rate agreement statistic from the earlier clock trial. Shares some coarse data with the priority. Common receiver, fitted dispersion and selection. No claim for an individual waveform.",
+    "independent_unit_and_split": "All last 32 unused catalog one-offs FRB20190614C through FRB20190701D, no substitution or linked repeaters. First 35 and next 60 used in development. Average two disjoint comparisons per event. Whole-interval support, SNR and other rules fixed in advance.",
+    "baselines_and_budget": "Twelve rivals include neural high fraction, fit strength, combined scores and projecting the fit alone. Shuffle, reversal, all rankable yield counting failures as zero, and including low-SNR sensitivity. No reference metadata in ranks.",
+    "primary_metric_and_minimum_effect": "Eligible n>=20. Spearman >=.50 with margin >=.05. Top floor(n/3) direct agreement >=.35 and >=.15 above remainder with lower limit positive. Within this third at least .15 over phase shuffle and strictly positive disjoint timing gain in both waveform and spectral skill. Bootstrap 20000 draws. Statistical superiority also needs a positive lower bound for reselected rank margin.",
+    "stop_condition": "Missing sample size inconclusive. Any primary miss stops primary recommendation. No substitutions from other models or controls. Earlier clock gates secondary only.",
+    "negative_control": "All control rankings frozen. Shuffle, sign, reselect strongest competitor within each rank bootstrap. A second unfiltered ranking counts each unavailable high-rate result as zero. Rehearsal on prior 60 and exact transport tests.",
+    "cost_ceiling_and_time_limit": "CPU only, 0 CU. 6.8 GB including retries, 5 GB disk guard, four hours. Pause at technical interruptions and retry with original receipts.",
+    "command": "cd ../EchoBounds && python -B later/execute.py verify && python -B later/execute.py priority && python -B later/execute.py predicted && python -B later/execute.py outcome && python -B later/execute.py check  # SHA256 b0532d5899799e2120cd88df4c01f2edaa172ff16d687e1ff420c3d778e51885"
+  }
+}

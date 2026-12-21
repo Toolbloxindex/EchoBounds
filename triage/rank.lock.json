@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:34:00+00:00",
+  "sha256": "cfe964cff500f30ef8ff9ac03c35a711e7572019ff284234725e3938fcb3545b",
+  "snapshot": {
+    "run": "echo-intensity",
+    "created_utc": "2026-12-21T08:34:00+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can we predict where a direct upper alias will be verifiable from the full archival intensity product alone, before any fast-archive access?",
+    "user_and_decision": "An astronomer selecting slow records worthy of a high-cadence cross-check or purpose-built follow-up. The score is a prioritization, not a physical detection.",
+    "closest_work_and_urls": "https://doi.org/10.3847/1538-4357/ad9b11 and https://arxiv.org/abs/2311.05829 and https://arxiv.org/abs/2601.09399",
+    "novel_difference": "Rank by energy in 19 nuisance-projected upper alias coefficients from every available slow channel, completely independent of fast recording extent, clocks and sample masks. Test correlation with held-channel measurements and incremental value over coarse signal strength, fitted profile and simulated neural prediction.",
+    "data_version_access_and_rights": "Only public CHIME intensity and previously evaluated scores of the same 60 records. Data DOI 10.11570/23.0029 and 10.11570/25.0066, no waveforms for redistribution.",
+    "ground_truth_and_limitations": "Direct agreement at 25–43 cycles per 48 ticks, using the same guarded folds as echo-clock. An evaluation of observability. Catalog timing, intensity and instrument can create correlations.",
+    "independent_unit_and_split": "Known 54 eligible clock cases for pilot, 59 as sensitivity. No later records or repeaters inspected. All 60 predictions computed before joining scores. Do not fetch any new data.",
+    "baselines_and_budget": "Use full slow stream only. Primary sum of squared absolute projected coefficients unweighted over frequency. Compare best of maximum boxcar SNR, high-power fraction in direct catalog reconstruction, high fraction in timed network output. Report also shuffled control, spectral weighting by coarse model fluence and SNR combined with catalog high fraction as hard challenges. Freeze first, run on 32 only for sensible prospective hypothesis.",
+    "primary_metric_and_minimum_effect": "Spearman rank correlation >=.50 and >=.08 above the strongest of the first three controls, mean direct agreement in top third >=.34 with >=.20 gap over others, positive gap in 95% of 20000 paired bootstrap draws. Positive mean disjoint relative and spectral gains vs neural blind in top third. Report all results.",
+    "stop_condition": "Any primary miss stops the full-band unweighted score. Never generalize from pilot alone or substitute another score. Challenges can motivate a separate lock.",
+    "negative_control": "Fixed permutation and wrong phase, SNR, model power, simple product, matched and unweighted, include weak events sensitivity. Ensure ranking depends only on coarse product.",
+    "cost_ceiling_and_time_limit": "No CU. 15 minutes. Local CPU.",
+    "command": "cd ../EchoBounds && python -B triage/rank.py --check"
+  }
+}
