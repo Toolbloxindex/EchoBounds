@@ -4,7 +4,7 @@
 
 A CHIME intensity sample integrates nearly a millisecond of radio light. Dispersion makes the residual sub-sample alignment differ across frequencies. If those offsets carry useful time information, a prediction built from one set of frequency channels should match a separate, faster recording on different channels. Both recordings are made by the same instrument. They can share systematic errors and source structure.
 
-[We fixed the tests and thresholds](PROTOCOL.md) before measurement. The test material is the next 60 apparent one-off sources after development with both public releases available. The [assignment](identity.json) retains links for provenance. Each event gets one vote. Each of 29 forecasts per split was committed by hash before asking for a single high-rate signal. We then read 30.72 µs power samples from the [public beamformed release](https://doi.org/10.11570/23.0029). We used the hardware frame clock for alignment. The only amplitude fit was a single nonnegative multiplier per comparison.
+[We fixed the tests and thresholds](PROTOCOL.md) before measurement. The test material is the next 60 apparent one-off sources after development with both public releases available. The [assignment](identity.json) retains links for provenance. Each event gets one vote. We committed 29 forecasts per split by hash before decoding any high-rate signals. Some initial metadata requests transferred adjacent power bytes. All forecasts reproduced when those bytes were excluded. See the [acquisition correction and raw-detector audit](../erasure/README.md). We then read 30.72 µs power samples from the [public beamformed release](https://doi.org/10.11570/23.0029). We used the hardware frame clock for alignment. The only amplitude fit was a single nonnegative multiplier per comparison.
 
 Fifty-four of the 60 events qualified in all primary comparisons. FRB20190214C failed the beam support requirement. FRB20190320A, FRB20190322A, FRB20190423D, FRB20190519G and FRB20190612A were below the signal threshold of eight. No replacement was made. The later 32 one-offs and 13 linked repeaters are outside this comparison.
 
@@ -33,6 +33,12 @@ On the full common interval, the frozen network had the smallest average loss at
 | Best conventional method using times | 0.212616 | 5.23% [−6.16%, 15.42%] | 35/54 |
 
 The lower limit failed against an equal blend of a fine-grid reconstruction of the catalog fit and a fitted single-pulse estimator. On separate channels this conventional method had **lower** loss than the fixed network, 0.300496 versus 0.306455. A hybrid also scored well there. We kept the original decision and included all predictions in the comparison.
+
+## Independent check
+
+A [second implementation](../review60/SUMMARY.md) matched 31,008 numerical comparisons. In a date-cluster bootstrap, the disjoint relative gain interval was 4.78% to 18.00%. Removing any of four individual events brought the point estimate below 10%. Including the five otherwise usable low-SNR events gave 8.22%. Pairing the wrong bursts with similar peak times still produced mean agreement 0.10365. Shared timing can create apparent agreement. The selected-sample effect and its limits both matter.
+
+The locked code floors squared model norm at 10⁻¹⁴ to scale nearly empty predictions. This changes two out-of-window comparisons on FRB20190519E relative to a literal scale-invariant formula. Neither affected a winning comparator or the decision.
 
 ## Limits
 

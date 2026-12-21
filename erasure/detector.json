@@ -1,0 +1,182 @@
+{
+  "FRB20190130B": {
+    "bytes": 143435808,
+    "power_sha": "b8bd6706b8a8578b0f3da6d66395006bbfc16eec41b991c199b4e15332bdc080",
+    "subsets": {
+      "A": {
+        "channels": 62,
+        "error": 0.0,
+        "id_hash": "834bb16a9402add90871ab855dad7121a53b6f621e3e3207e7fde0f4ce384356",
+        "valid": 1536
+      },
+      "B": {
+        "channels": 57,
+        "error": 0.0,
+        "id_hash": "3b8bf9378beaba8248688bc0bafcc7c20cbf50bdf34f2c82cf0cb3a672245f4f",
+        "valid": 1536
+      },
+      "all": {
+        "channels": 159,
+        "error": 0.0,
+        "id_hash": "0eff2b14f74438043c7a9d2c3b3d14a4b809ccc6cda428714004f9094e90807a",
+        "valid": 1536
+      }
+    },
+    "usable": 159
+  },
+  "FRB20190213D": {
+    "bytes": 96218496,
+    "power_sha": "604ca535849651ac8133e4dac9f372afae3363e7d028e823f9fc4c1149870fcf",
+    "subsets": {
+      "A": {
+        "channels": 66,
+        "error": 0.0,
+        "id_hash": "a778e744751c92be217fbe2ab54e6d52ffbf512709da1acb13bfe2b1a54afeff",
+        "valid": 1536
+      },
+      "B": {
+        "channels": 61,
+        "error": 0.0,
+        "id_hash": "8b1c3b1ebaf99d872ef4d7b3f4ff6c177d6df8c2d18c06b1462b44fefb85f089",
+        "valid": 1536
+      },
+      "all": {
+        "channels": 170,
+        "error": 0.0,
+        "id_hash": "e17dc242b51dcd2d48027cf4fe6038c961bc7a94032a17a7918918eca665ebc4",
+        "valid": 1536
+      }
+    },
+    "usable": 170
+  },
+  "FRB20190214C": {
+    "bytes": 143205888,
+    "power_sha": "2f8d16ec411c8a014994d7b3fe683d345eb3fce1cabd9c65e1603effe9001ff0",
+    "usable": 0
+  },
+  "FRB20190425A": {
+    "bytes": 143435808,
+    "power_sha": "7738ccfd95b34480abc35d05361b7554407480dbdcf12414bc5cc0b907c6e155",
+    "subsets": {
+      "A": {
+        "channels": 59,
+        "error": 0.0,
+        "id_hash": "0edfeae9e3a7d4d2a6210ce9908e37c6c747d0bc79d81e698cd8bdba5efa0645",
+        "valid": 1536
+      },
+      "B": {
+        "channels": 61,
+        "error": 0.0,
+        "id_hash": "7f62b6b3cf8fe3cee4f9a7a64c8e0be05c06cb61e0397d374efe65aee8873df5",
+        "valid": 1536
+      },
+      "all": {
+        "channels": 159,
+        "error": 0.0,
+        "id_hash": "0b1b91213deb6eed77b50530210f05a4c51993721cdca948c617152b7328b1a6",
+        "valid": 1536
+      }
+    },
+    "usable": 159
+  },
+  "FRB20190502B": {
+    "bytes": 72091696,
+    "power_sha": "54b8113c6cab5cb6112b9dd7a10f269310009e1515540e49745f80fabb3e0d3b",
+    "subsets": {
+      "A": {
+        "channels": 53,
+        "error": 0.0,
+        "id_hash": "093ac678067dfdbb2ed3773142985d2f4ed9b1e94e159f3005b1f570825d5263",
+        "valid": 1536
+      },
+      "B": {
+        "channels": 51,
+        "error": 0.0,
+        "id_hash": "83f2864124b4b215ca168a96ebd9562f57f0ed206f5c518f00adad34a96d2c23",
+        "valid": 1536
+      },
+      "all": {
+        "channels": 137,
+        "error": 0.0,
+        "id_hash": "b5a1a15265bf1f00ae6a268dcd0c8db67c249bf89748ee9c2cc9eff3c9bb6829",
+        "valid": 1536
+      }
+    },
+    "usable": 138
+  },
+  "FRB20190519E": {
+    "bytes": 143865856,
+    "power_sha": "78b7fedff1b34e8e14ced5a6d84ce6cbc1a4798ece0c4412e2dfcf3b43c47c4c",
+    "subsets": {
+      "A": {
+        "channels": 71,
+        "error": 0.0,
+        "id_hash": "367580c267423dce2814f43802ce28ae21ed341d1f4a32654303dc4767159f39",
+        "valid": 1536
+      },
+      "B": {
+        "channels": 69,
+        "error": 0.0,
+        "id_hash": "cf45d6069b2326959147dd4d6e5bacbd7bc4976e8ab3ce89ef4d481acc087ef1",
+        "valid": 1536
+      },
+      "all": {
+        "channels": 185,
+        "error": 0.0,
+        "id_hash": "d4349e390f6bed6a16364c39c389694c6766e4f94e111086e4b3dd22e338cdf4",
+        "valid": 1536
+      }
+    },
+    "usable": 185
+  },
+  "FRB20190612A": {
+    "bytes": 144000000,
+    "power_sha": "88d4283fcad867651a0f369f898f21f8633c03f6b394bbfe2cf55f10ffb03aa8",
+    "subsets": {
+      "A": {
+        "channels": 15,
+        "error": 0.0,
+        "id_hash": "faae38f3e63cba0dbdb4e803f7bed5b95062c8038425c100fd981809c6403598",
+        "valid": 1536
+      },
+      "B": {
+        "channels": 19,
+        "error": 0.0,
+        "id_hash": "ccb5f3002650c98cc2dba5160636e85cd73e3dbdc2b74330f28a414c4eabdb9e",
+        "valid": 1536
+      },
+      "all": {
+        "channels": 45,
+        "error": 0.0,
+        "id_hash": "c5b7bc2d373342deef47ac685228dffbb21a5970385ae0fc5b1be78da3f65f24",
+        "valid": 1536
+      }
+    },
+    "usable": 45
+  },
+  "FRB20190614A": {
+    "bytes": 143434536,
+    "power_sha": "a061576b75de2318c2cd2cdd90c397be0b7fbce6977b1d5c6fc35a11ce0d188e",
+    "subsets": {
+      "A": {
+        "channels": 31,
+        "error": 0.0,
+        "id_hash": "c32d254c2a7a9042836184e9b0cbf57b7208d69b9cc2cc8abd70877732b997af",
+        "valid": 1536
+      },
+      "B": {
+        "channels": 25,
+        "error": 0.0,
+        "id_hash": "8b05ca4a6f8604a56f10246adeb54cec5f812ae78afe121d6c8d18f44f7e4402",
+        "valid": 1536
+      },
+      "all": {
+        "channels": 77,
+        "error": 0.0,
+        "id_hash": "d2855d89a9f572962a7913e4f4cb0c696709b8327acc1cfe71caa7399fd67a3d",
+        "valid": 1536
+      }
+    },
+    "usable": 77
+  }
+}
