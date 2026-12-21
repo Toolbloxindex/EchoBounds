@@ -1,0 +1,630 @@
+{
+  "alternatives_per_scenario": 3000,
+  "calibration_per_scenario": 6000,
+  "comparison": {
+    "baseline": "rect",
+    "candidate": "nnls",
+    "decision": "stop",
+    "eligible": {
+      "flux": true,
+      "freescale": true,
+      "held": true,
+      "nnls": true,
+      "pair": true,
+      "peak": true,
+      "rect": true
+    },
+    "empirical": false,
+    "excess": -1711,
+    "hit": {
+      "flux": 95,
+      "freescale": 182,
+      "held": 2275,
+      "nnls": 2477,
+      "pair": 147,
+      "peak": 61,
+      "rect": 4188
+    },
+    "n": 12000
+  },
+  "program_sha256": "38fcbf05af1050c6c3d863ba5ac40d305443c57affc7cd00ac1ff77c28641691",
+  "scenarios": {
+    "FRB20190131D_normal": {
+      "flux": {
+        "false": 4,
+        "false_by_family": [
+          0,
+          0,
+          4
+        ],
+        "hit": 14,
+        "hit_by_change": [
+          2,
+          1,
+          11
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          14
+        ],
+        "threshold": 48.8814837,
+        "valid": true
+      },
+      "freescale": {
+        "false": 3,
+        "false_by_family": [
+          0,
+          0,
+          3
+        ],
+        "hit": 17,
+        "hit_by_change": [
+          2,
+          13,
+          2
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          17
+        ],
+        "threshold": 33.87220799,
+        "valid": true
+      },
+      "held": {
+        "false": 3,
+        "false_by_family": [
+          1,
+          2,
+          0
+        ],
+        "hit": 423,
+        "hit_by_change": [
+          58,
+          255,
+          110
+        ],
+        "hit_by_family": [
+          171,
+          163,
+          89
+        ],
+        "threshold": 3.0900457,
+        "valid": true
+      },
+      "nnls": {
+        "false": 7,
+        "false_by_family": [
+          3,
+          1,
+          3
+        ],
+        "hit": 521,
+        "hit_by_change": [
+          81,
+          287,
+          153
+        ],
+        "hit_by_family": [
+          215,
+          203,
+          103
+        ],
+        "threshold": 6.92824407,
+        "valid": true
+      },
+      "pair": {
+        "false": 7,
+        "false_by_family": [
+          0,
+          0,
+          7
+        ],
+        "hit": 17,
+        "hit_by_change": [
+          2,
+          11,
+          4
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          17
+        ],
+        "threshold": 40.65351032,
+        "valid": true
+      },
+      "peak": {
+        "false": 6,
+        "false_by_family": [
+          0,
+          0,
+          6
+        ],
+        "hit": 7,
+        "hit_by_change": [
+          2,
+          4,
+          1
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          7
+        ],
+        "threshold": 39.23250777,
+        "valid": true
+      },
+      "rect": {
+        "false": 8,
+        "false_by_family": [
+          2,
+          4,
+          2
+        ],
+        "hit": 912,
+        "hit_by_change": [
+          171,
+          425,
+          316
+        ],
+        "hit_by_family": [
+          350,
+          380,
+          182
+        ],
+        "threshold": 3.85360577,
+        "valid": true
+      }
+    },
+    "FRB20190131D_observed": {
+      "flux": {
+        "false": 4,
+        "false_by_family": [
+          0,
+          0,
+          4
+        ],
+        "hit": 19,
+        "hit_by_change": [
+          5,
+          2,
+          12
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          19
+        ],
+        "threshold": 44.88366302,
+        "valid": true
+      },
+      "freescale": {
+        "false": 3,
+        "false_by_family": [
+          0,
+          0,
+          3
+        ],
+        "hit": 15,
+        "hit_by_change": [
+          1,
+          12,
+          2
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          15
+        ],
+        "threshold": 34.58336766,
+        "valid": true
+      },
+      "held": {
+        "false": 0,
+        "false_by_family": [
+          0,
+          0,
+          0
+        ],
+        "hit": 386,
+        "hit_by_change": [
+          49,
+          240,
+          97
+        ],
+        "hit_by_family": [
+          158,
+          157,
+          71
+        ],
+        "threshold": 3.2375423,
+        "valid": true
+      },
+      "nnls": {
+        "false": 4,
+        "false_by_family": [
+          3,
+          1,
+          0
+        ],
+        "hit": 441,
+        "hit_by_change": [
+          54,
+          263,
+          124
+        ],
+        "hit_by_family": [
+          187,
+          170,
+          84
+        ],
+        "threshold": 7.18607119,
+        "valid": true
+      },
+      "pair": {
+        "false": 2,
+        "false_by_family": [
+          0,
+          0,
+          2
+        ],
+        "hit": 18,
+        "hit_by_change": [
+          5,
+          10,
+          3
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          18
+        ],
+        "threshold": 41.29125071,
+        "valid": true
+      },
+      "peak": {
+        "false": 2,
+        "false_by_family": [
+          0,
+          0,
+          2
+        ],
+        "hit": 12,
+        "hit_by_change": [
+          3,
+          7,
+          2
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          12
+        ],
+        "threshold": 40.54621657,
+        "valid": true
+      },
+      "rect": {
+        "false": 8,
+        "false_by_family": [
+          4,
+          1,
+          3
+        ],
+        "hit": 853,
+        "hit_by_change": [
+          156,
+          384,
+          313
+        ],
+        "hit_by_family": [
+          335,
+          363,
+          155
+        ],
+        "threshold": 3.84967571,
+        "valid": true
+      }
+    },
+    "FRB20211115A_normal": {
+      "flux": {
+        "false": 8,
+        "false_by_family": [
+          0,
+          0,
+          8
+        ],
+        "hit": 30,
+        "hit_by_change": [
+          0,
+          2,
+          28
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          30
+        ],
+        "threshold": 42.91905044,
+        "valid": true
+      },
+      "freescale": {
+        "false": 3,
+        "false_by_family": [
+          0,
+          0,
+          3
+        ],
+        "hit": 87,
+        "hit_by_change": [
+          12,
+          74,
+          1
+        ],
+        "hit_by_family": [
+          23,
+          13,
+          51
+        ],
+        "threshold": 26.12593734,
+        "valid": true
+      },
+      "held": {
+        "false": 5,
+        "false_by_family": [
+          1,
+          1,
+          3
+        ],
+        "hit": 775,
+        "hit_by_change": [
+          137,
+          374,
+          264
+        ],
+        "hit_by_family": [
+          308,
+          319,
+          148
+        ],
+        "threshold": 2.76069909,
+        "valid": true
+      },
+      "nnls": {
+        "false": 7,
+        "false_by_family": [
+          3,
+          3,
+          1
+        ],
+        "hit": 826,
+        "hit_by_change": [
+          147,
+          395,
+          284
+        ],
+        "hit_by_family": [
+          338,
+          341,
+          147
+        ],
+        "threshold": 6.92139621,
+        "valid": true
+      },
+      "pair": {
+        "false": 3,
+        "false_by_family": [
+          0,
+          0,
+          3
+        ],
+        "hit": 49,
+        "hit_by_change": [
+          4,
+          34,
+          11
+        ],
+        "hit_by_family": [
+          14,
+          2,
+          33
+        ],
+        "threshold": 37.14164535,
+        "valid": true
+      },
+      "peak": {
+        "false": 1,
+        "false_by_family": [
+          0,
+          0,
+          1
+        ],
+        "hit": 16,
+        "hit_by_change": [
+          2,
+          9,
+          5
+        ],
+        "hit_by_family": [
+          2,
+          0,
+          14
+        ],
+        "threshold": 36.50269658,
+        "valid": true
+      },
+      "rect": {
+        "false": 4,
+        "false_by_family": [
+          2,
+          0,
+          2
+        ],
+        "hit": 1204,
+        "hit_by_change": [
+          214,
+          505,
+          485
+        ],
+        "hit_by_family": [
+          484,
+          509,
+          211
+        ],
+        "threshold": 3.87946945,
+        "valid": true
+      }
+    },
+    "FRB20211115A_observed": {
+      "flux": {
+        "false": 8,
+        "false_by_family": [
+          0,
+          0,
+          8
+        ],
+        "hit": 32,
+        "hit_by_change": [
+          5,
+          0,
+          27
+        ],
+        "hit_by_family": [
+          0,
+          0,
+          32
+        ],
+        "threshold": 42.07479095,
+        "valid": true
+      },
+      "freescale": {
+        "false": 3,
+        "false_by_family": [
+          0,
+          0,
+          3
+        ],
+        "hit": 63,
+        "hit_by_change": [
+          5,
+          58,
+          0
+        ],
+        "hit_by_family": [
+          19,
+          11,
+          33
+        ],
+        "threshold": 27.54526363,
+        "valid": true
+      },
+      "held": {
+        "false": 5,
+        "false_by_family": [
+          0,
+          3,
+          2
+        ],
+        "hit": 691,
+        "hit_by_change": [
+          99,
+          353,
+          239
+        ],
+        "hit_by_family": [
+          271,
+          313,
+          107
+        ],
+        "threshold": 3.14812582,
+        "valid": true
+      },
+      "nnls": {
+        "false": 7,
+        "false_by_family": [
+          4,
+          2,
+          1
+        ],
+        "hit": 689,
+        "hit_by_change": [
+          92,
+          354,
+          243
+        ],
+        "hit_by_family": [
+          280,
+          300,
+          109
+        ],
+        "threshold": 7.45844594,
+        "valid": true
+      },
+      "pair": {
+        "false": 5,
+        "false_by_family": [
+          0,
+          0,
+          5
+        ],
+        "hit": 63,
+        "hit_by_change": [
+          7,
+          44,
+          12
+        ],
+        "hit_by_family": [
+          18,
+          8,
+          37
+        ],
+        "threshold": 35.90905624,
+        "valid": true
+      },
+      "peak": {
+        "false": 5,
+        "false_by_family": [
+          0,
+          0,
+          5
+        ],
+        "hit": 26,
+        "hit_by_change": [
+          4,
+          16,
+          6
+        ],
+        "hit_by_family": [
+          3,
+          2,
+          21
+        ],
+        "threshold": 35.14851452,
+        "valid": true
+      },
+      "rect": {
+        "false": 10,
+        "false_by_family": [
+          5,
+          4,
+          1
+        ],
+        "hit": 1219,
+        "hit_by_change": [
+          214,
+          505,
+          500
+        ],
+        "hit_by_family": [
+          454,
+          536,
+          229
+        ],
+        "threshold": 3.85750838,
+        "valid": true
+      }
+    }
+  },
+  "valid_per_scenario": 3000
+}

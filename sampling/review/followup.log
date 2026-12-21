@@ -1,0 +1,32 @@
+Both pulse bank correlations and energies matched direct sums.
+high-band mean, median, positive, timed wins against it
+timed 0.08075 0.05544 6 0
+pool -0.00536 -0.01832 3 8
+smooth_pool 0.0044 0.00017 4 6
+inverse_pool -0.01724 -0.00799 1 8
+blind 0.04424 0.02839 7 6
+staggered -0.06556 -0.02543 3 8
+smooth 0.00562 -0.00282 3 7
+ridge 0.00979 -0.00815 3 8
+positive_5 -0.12083 -0.06538 4 8
+positive_18 -0.00031 -0.01647 4 8
+positive_60 0.02536 -0.00446 4 8
+positive_160 0.02535 0.00105 4 8
+gaussian 0.03488 0.02016 7 6
+catalog 0.04833 0.01164 5 7
+reverse -0.36791 -0.19418 1 7
+scramble -0.03783 0.00368 4 7
+noise -0.03762 -0.0291 3 8
+empty -0.98366 -1.05402 0 8
+fixed_025 -0.08239 -0.1196 2 8
+fixed_050 0.02186 0.02815 6 7
+timed_width 0.04141 0.02572 6 6
+blind_width 0.02942 0.02532 6 6
+catalog_width 0.03818 0.01707 5 6
+coadd16 0.00276 -0.00073 4 7
+nnls_phase 0.01516 -0.00719 4 8
+nnls_fold 0.00187 0.00098 4 7
+gauss_phase 0.02752 0.01685 7 6
+tail_phase 0.06525 0.03753 7 5
+gauss_fold 0.02634 0.01685 7 6
+tail_fold 0.06218 0.02618 7 6

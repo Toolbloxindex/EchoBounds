@@ -28,6 +28,8 @@ Averaging away the phase costs 31.4% of the error measured against the blind mod
 
 [Complete results](comparison.json) include common-dispersion sensitivity, finer and broader smoothing, every method, and per-event diagnostics. An independent set of analysis choices or a more direct use of the fitted parameters may change the result. The high- and low-rate data can share noise. Catalog dispersion measures come from the full-band fit. Both issues limit scientific interpretation.
 
+Read [the stronger comparisons](FOLLOWUP.md) before interpreting a method advantage. They use the actual hardware time counters and an independent physical fit.
+
 ## Reproduce
 
 From the repository root, install the packages in requirements.txt and PyTorch 2.10.0. The stored forecasts were made with CPU inference using the CUDA 12.8 build on Windows x64. Keep at least 6 GB free. The first run transfers about 1.8 GB. All later checks can run offline. Existing inputs must agree with the recorded digests. A network interruption can use part of the transfer allowance even if it leaves no complete file.

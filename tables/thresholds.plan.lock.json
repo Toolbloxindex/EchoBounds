@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T05:47:21+00:00",
+  "sha256": "cacbc42d581bd3dc7d82ca43f4053ad2b3da07d82a13a26f2f31b7d76eb210bb",
+  "snapshot": {
+    "run": "echo-thresholds",
+    "created_utc": "2026-12-21T05:43:30+00:00",
+    "stage": "confirmation",
+    "parent_run": "echo-physics",
+    "question": "Does the full cone retain the original sensitivity gain after stricter independent calibration of the fastest, most powerful rectangular control?",
+    "user_and_decision": "Only a simulator decision about signal-processing effort. Make no astrophysical inference.",
+    "closest_work_and_urls": "Same public priors as echo-physics, https://arxiv.org/abs/2605.19653v2. Pilot rectangular control won on total detections, missed 1% in one cell and so lost eligibility.",
+    "novel_difference": "Hold the full proposal to the strongest rectangular contrast in every valid comparison. Halve neither sample nor threshold after inspection.",
+    "data_version_access_and_rights": "Same two public off-pulse windows with no additional downloads. Full development results known. Distinct random seeds locked before running new simulations.",
+    "ground_truth_and_limitations": "Synthetic independent delayed and altered signals. Measured background samples repeat, holding two background ensembles fixed. Any favorable outcome only warrants a synthetic result and remains insufficient for an observational conclusion.",
+    "independent_unit_and_split": "Independent random streams 776611 + 11j + group offset for four j scenarios. Fresh 6000 calibration, 3000 positive, 3000 alternative per condition. Off-pulse sign resampling is conditional. First attempt to save the previous plan failed due to an extra schema field, so the results beginning at 776391 are exploratory only. This new set is specified without reading those outputs.",
+    "baselines_and_budget": "Same generated distributions and seven methods as SENSITIVITY.md. Use higher quantile at 99.8%, eligibility <=1% false rejection in every scenario. Require rectangular method eligible.",
+    "primary_metric_and_minimum_effect": "Require at least 15 percentage points mean additional counterexample rejection for best eligible projection over strongest eligible comparator, and improvements on both empirical backgrounds.",
+    "stop_condition": "Stop if no eligible projection or effect shortfall. Inconclusive if rectangular control fails eligibility.",
+    "negative_control": "True delayed echoes in all three families for both additive Gaussian and empirical backgrounds, and paired nuisance parameters. Check exact cone distances on positive noiseless draws.",
+    "cost_ceiling_and_time_limit": "CPU only, one thread up to ten minutes, no new data or cloud.",
+    "command": "cd ../EchoBounds && python -B fresh.py --check  # SHA-256 {\"thresholds.py\":\"38fcbf05af1050c6c3d863ba5ac40d305443c57affc7cd00ac1ff77c28641691\",\"sensitivity.py\":\"5cc97816e6767fe4c9bfeaef9f8d7b69d4961254927c3482a583622dc72b3085\",\"cone.py\":\"c2d2a0e6391e64e0bf258dc0ae2a656faee65229aa1f7d91bf27dbc57a5b3a3f\",\"audit.py\":\"5008fd14dc826f7cce0c1bfaa7287fc3f01f585c0b1e4fecebf4696536a0354e\",\"prepare.py\":\"2ae214f50e465401e6f4bc9597cbf20cff12e4d2a05d6499ec4f7801662d1867\",\"fetch.py\":\"744349e32a3128f6fd5275be3bb135a96d607558d18ff8917b4b082a4581c856\",\"fresh.py\":\"f6d3cf5c9d6b4acf3c5830854829fd655458b8f91b638bdddd89469ba69cd680\"}"
+  }
+}

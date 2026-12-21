@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T06:17:45+00:00",
+  "sha256": "e6408fc24759c0ddf923f3401a33e8ef8e5f693871d65e15af26d25558123875",
+  "snapshot": {
+    "run": "echo-clock",
+    "created_utc": "2026-12-21T06:17:45+00:00",
+    "stage": "confirmation",
+    "parent_run": "echo-stagger",
+    "question": "Do sub-sample channel times improve reconstruction against a separate fast power stream, and does one frozen estimator beat timing-aware conventional methods?",
+    "user_and_decision": "Radio astronomers deciding whether to reuse archived intensity for sub-tick morphology and whether simulation-trained inference adds value.",
+    "closest_work_and_urls": "https://doi.org/10.11570/23.0029 and https://doi.org/10.11570/25.0066 and https://arxiv.org/abs/2311.05829 and https://arxiv.org/abs/2311.00111",
+    "novel_difference": "Validate predictions locked before power acquisition on fixed hardware time, compare disjoint guarded frequency intervals and a direct nuisance-projected upper alias statistic. Full criteria and immutable code digests in trial/manifest.json and trial/PROTOCOL.md.",
+    "data_version_access_and_rights": "Public CHIME/FRB beamformed release 2024v1 and Catalog 2 release 20251231 via CANFAR. Keep measurement arrays local. Release only code, models and summary metrics.",
+    "ground_truth_and_limitations": "Stokes power derived at 30.72 microseconds, fixed FPGA alignment and coarse DM. Same instrument, shared fitted parameters and source. No claim to resolve original component counts.",
+    "independent_unit_and_split": "The first 35 were available for model development. Exclude all 13 later repeater associations. Take the next 60 among the remaining 92 in time order (FRB20190130B through FRB20190614A), one event per unit, later 32 withheld. No substitutions.",
+    "baselines_and_budget": "Original weights seed 372159. Twenty-nine forecasts include blind network, phase permutation, parametric fit, direct inversions and two-method conventional blend, 16 phase groups, same coverage. Pick lowest mean within each rival family per resample.",
+    "primary_metric_and_minimum_effect": "All conditions in frozen protocol, 20,000 paired event bootstraps. Neural claim needs 15% and 5% relative .10 ms loss gains against best blind and conventional aware, lower limits positive and 60% and 50% wins. Timing claim needs disjoint 10% loss gain, 55% wins, positive spectral skill beating blind by .005, and direct agreement >=.07 with median positive, higher than reverse and shifted, .05 over shuffled, paired lower limits as specified.",
+    "stop_condition": "Each independent claim stops on any failed gate. Inconclusive below 30 full cases or, for timing, 24 disjoint or 24 alias cases. Timing alone only supports a measurement tool.",
+    "negative_control": "Residual time permutation, reversal, displacement and neural blind, unequal slopes, conventional rivals, two bands with guard channels, no reference-derived shift. Preserve failed cases.",
+    "cost_ceiling_and_time_limit": "0 CU, local CPU. 13,000,000,000 bytes for this confirmation including retries with 144 MB per measured interval. Five GB disk reserve. Four hours, pause on transient overrun.",
+    "command": "cd ../EchoBounds && python -B trial/run.py integrity && python -B trial/run.py forecast && python -B trial/run.py measure && python -B trial/run.py check  # SHA-256 de6e39d2b6da3686c1f26a4139a5623ff6d10e3935ba36658b6855f7b241adcc"
+  }
+}

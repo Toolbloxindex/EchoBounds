@@ -1,0 +1,630 @@
+{
+  "alternatives_per_scenario": 1200,
+  "calibration_per_scenario": 2400,
+  "comparison": {
+    "baseline": "freescale",
+    "candidate": "nnls",
+    "decision": "promising",
+    "eligible": {
+      "flux": true,
+      "freescale": true,
+      "held": true,
+      "nnls": true,
+      "pair": true,
+      "peak": true,
+      "rect": false
+    },
+    "empirical": true,
+    "excess": 1050,
+    "hit": {
+      "flux": 74,
+      "freescale": 131,
+      "held": 1037,
+      "nnls": 1181,
+      "pair": 113,
+      "peak": 62,
+      "rect": 1807
+    },
+    "n": 4800
+  },
+  "plan_sha256": "bb06c6dec8303bfebed8366bec07c4d8b7212a04cdc4eff679ca30de20b4c1aa",
+  "scenarios": {
+    "FRB20190131D_normal": {
+      "flux": {
+        "false": 8,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 8,
+          "single": 0
+        },
+        "hit": 15,
+        "hit_by_change": {
+          "lag": 2,
+          "morphology": 6,
+          "ratio": 7
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 15,
+          "single": 0
+        },
+        "threshold": 38.84341445,
+        "valid": true
+      },
+      "freescale": {
+        "false": 7,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 7,
+          "single": 0
+        },
+        "hit": 16,
+        "hit_by_change": {
+          "lag": 11,
+          "morphology": 4,
+          "ratio": 1
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 16,
+          "single": 0
+        },
+        "threshold": 30.22478796,
+        "valid": true
+      },
+      "held": {
+        "false": 6,
+        "false_by_family": {
+          "near": 2,
+          "overlap": 1,
+          "single": 3
+        },
+        "hit": 238,
+        "hit_by_change": {
+          "lag": 123,
+          "morphology": 49,
+          "ratio": 66
+        },
+        "hit_by_family": {
+          "near": 97,
+          "overlap": 48,
+          "single": 93
+        },
+        "threshold": 2.59195423,
+        "valid": true
+      },
+      "nnls": {
+        "false": 0,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 0,
+          "single": 0
+        },
+        "hit": 260,
+        "hit_by_change": {
+          "lag": 132,
+          "morphology": 51,
+          "ratio": 77
+        },
+        "hit_by_family": {
+          "near": 100,
+          "overlap": 50,
+          "single": 110
+        },
+        "threshold": 6.58488225,
+        "valid": true
+      },
+      "pair": {
+        "false": 2,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 2,
+          "single": 0
+        },
+        "hit": 12,
+        "hit_by_change": {
+          "lag": 5,
+          "morphology": 7,
+          "ratio": 0
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 12,
+          "single": 0
+        },
+        "threshold": 38.64950066,
+        "valid": true
+      },
+      "peak": {
+        "false": 6,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 6,
+          "single": 0
+        },
+        "hit": 12,
+        "hit_by_change": {
+          "lag": 4,
+          "morphology": 8,
+          "ratio": 0
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 12,
+          "single": 0
+        },
+        "threshold": 35.16641787,
+        "valid": true
+      },
+      "rect": {
+        "false": 6,
+        "false_by_family": {
+          "near": 3,
+          "overlap": 1,
+          "single": 2
+        },
+        "hit": 402,
+        "hit_by_change": {
+          "lag": 172,
+          "morphology": 88,
+          "ratio": 142
+        },
+        "hit_by_family": {
+          "near": 158,
+          "overlap": 82,
+          "single": 162
+        },
+        "threshold": 3.64507256,
+        "valid": true
+      }
+    },
+    "FRB20190131D_observed": {
+      "flux": {
+        "false": 12,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 12,
+          "single": 0
+        },
+        "hit": 8,
+        "hit_by_change": {
+          "lag": 0,
+          "morphology": 2,
+          "ratio": 6
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 8,
+          "single": 0
+        },
+        "threshold": 40.8461059,
+        "valid": true
+      },
+      "freescale": {
+        "false": 4,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 4,
+          "single": 0
+        },
+        "hit": 11,
+        "hit_by_change": {
+          "lag": 9,
+          "morphology": 0,
+          "ratio": 2
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 11,
+          "single": 0
+        },
+        "threshold": 31.55495896,
+        "valid": true
+      },
+      "held": {
+        "false": 7,
+        "false_by_family": {
+          "near": 2,
+          "overlap": 4,
+          "single": 1
+        },
+        "hit": 174,
+        "hit_by_change": {
+          "lag": 105,
+          "morphology": 30,
+          "ratio": 39
+        },
+        "hit_by_family": {
+          "near": 77,
+          "overlap": 31,
+          "single": 66
+        },
+        "threshold": 2.97309859,
+        "valid": true
+      },
+      "nnls": {
+        "false": 6,
+        "false_by_family": {
+          "near": 1,
+          "overlap": 2,
+          "single": 3
+        },
+        "hit": 212,
+        "hit_by_change": {
+          "lag": 124,
+          "morphology": 29,
+          "ratio": 59
+        },
+        "hit_by_family": {
+          "near": 89,
+          "overlap": 36,
+          "single": 87
+        },
+        "threshold": 6.87812671,
+        "valid": true
+      },
+      "pair": {
+        "false": 6,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 6,
+          "single": 0
+        },
+        "hit": 12,
+        "hit_by_change": {
+          "lag": 5,
+          "morphology": 1,
+          "ratio": 6
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 12,
+          "single": 0
+        },
+        "threshold": 37.71713444,
+        "valid": true
+      },
+      "peak": {
+        "false": 4,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 4,
+          "single": 0
+        },
+        "hit": 5,
+        "hit_by_change": {
+          "lag": 1,
+          "morphology": 1,
+          "ratio": 3
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 5,
+          "single": 0
+        },
+        "threshold": 36.04191277,
+        "valid": true
+      },
+      "rect": {
+        "false": 17,
+        "false_by_family": {
+          "near": 5,
+          "overlap": 3,
+          "single": 9
+        },
+        "hit": 383,
+        "hit_by_change": {
+          "lag": 177,
+          "morphology": 67,
+          "ratio": 139
+        },
+        "hit_by_family": {
+          "near": 156,
+          "overlap": 70,
+          "single": 157
+        },
+        "threshold": 3.65563977,
+        "valid": false
+      }
+    },
+    "FRB20211115A_normal": {
+      "flux": {
+        "false": 7,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 7,
+          "single": 0
+        },
+        "hit": 32,
+        "hit_by_change": {
+          "lag": 4,
+          "morphology": 8,
+          "ratio": 20
+        },
+        "hit_by_family": {
+          "near": 1,
+          "overlap": 26,
+          "single": 5
+        },
+        "threshold": 38.70409628,
+        "valid": true
+      },
+      "freescale": {
+        "false": 10,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 10,
+          "single": 0
+        },
+        "hit": 69,
+        "hit_by_change": {
+          "lag": 60,
+          "morphology": 6,
+          "ratio": 3
+        },
+        "hit_by_family": {
+          "near": 10,
+          "overlap": 37,
+          "single": 22
+        },
+        "threshold": 22.41851287,
+        "valid": true
+      },
+      "held": {
+        "false": 7,
+        "false_by_family": {
+          "near": 1,
+          "overlap": 1,
+          "single": 5
+        },
+        "hit": 342,
+        "hit_by_change": {
+          "lag": 157,
+          "morphology": 56,
+          "ratio": 129
+        },
+        "hit_by_family": {
+          "near": 140,
+          "overlap": 69,
+          "single": 133
+        },
+        "threshold": 2.6245548,
+        "valid": true
+      },
+      "nnls": {
+        "false": 5,
+        "false_by_family": {
+          "near": 2,
+          "overlap": 0,
+          "single": 3
+        },
+        "hit": 386,
+        "hit_by_change": {
+          "lag": 174,
+          "morphology": 67,
+          "ratio": 145
+        },
+        "hit_by_family": {
+          "near": 152,
+          "overlap": 75,
+          "single": 159
+        },
+        "threshold": 6.58957118,
+        "valid": true
+      },
+      "pair": {
+        "false": 9,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 9,
+          "single": 0
+        },
+        "hit": 58,
+        "hit_by_change": {
+          "lag": 33,
+          "morphology": 13,
+          "ratio": 12
+        },
+        "hit_by_family": {
+          "near": 4,
+          "overlap": 35,
+          "single": 19
+        },
+        "threshold": 32.83532682,
+        "valid": true
+      },
+      "peak": {
+        "false": 10,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 10,
+          "single": 0
+        },
+        "hit": 30,
+        "hit_by_change": {
+          "lag": 17,
+          "morphology": 9,
+          "ratio": 4
+        },
+        "hit_by_family": {
+          "near": 2,
+          "overlap": 19,
+          "single": 9
+        },
+        "threshold": 30.35783627,
+        "valid": true
+      },
+      "rect": {
+        "false": 6,
+        "false_by_family": {
+          "near": 1,
+          "overlap": 1,
+          "single": 4
+        },
+        "hit": 556,
+        "hit_by_change": {
+          "lag": 216,
+          "morphology": 111,
+          "ratio": 229
+        },
+        "hit_by_family": {
+          "near": 222,
+          "overlap": 116,
+          "single": 218
+        },
+        "threshold": 3.49067599,
+        "valid": true
+      }
+    },
+    "FRB20211115A_observed": {
+      "flux": {
+        "false": 2,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 2,
+          "single": 0
+        },
+        "hit": 19,
+        "hit_by_change": {
+          "lag": 3,
+          "morphology": 2,
+          "ratio": 14
+        },
+        "hit_by_family": {
+          "near": 2,
+          "overlap": 16,
+          "single": 1
+        },
+        "threshold": 40.26471562,
+        "valid": true
+      },
+      "freescale": {
+        "false": 0,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 0,
+          "single": 0
+        },
+        "hit": 35,
+        "hit_by_change": {
+          "lag": 31,
+          "morphology": 3,
+          "ratio": 1
+        },
+        "hit_by_family": {
+          "near": 8,
+          "overlap": 18,
+          "single": 9
+        },
+        "threshold": 25.70907324,
+        "valid": true
+      },
+      "held": {
+        "false": 6,
+        "false_by_family": {
+          "near": 3,
+          "overlap": 0,
+          "single": 3
+        },
+        "hit": 283,
+        "hit_by_change": {
+          "lag": 134,
+          "morphology": 42,
+          "ratio": 107
+        },
+        "hit_by_family": {
+          "near": 123,
+          "overlap": 44,
+          "single": 116
+        },
+        "threshold": 2.86474967,
+        "valid": true
+      },
+      "nnls": {
+        "false": 7,
+        "false_by_family": {
+          "near": 2,
+          "overlap": 1,
+          "single": 4
+        },
+        "hit": 323,
+        "hit_by_change": {
+          "lag": 145,
+          "morphology": 54,
+          "ratio": 124
+        },
+        "hit_by_family": {
+          "near": 137,
+          "overlap": 50,
+          "single": 136
+        },
+        "threshold": 6.85021404,
+        "valid": true
+      },
+      "pair": {
+        "false": 0,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 0,
+          "single": 0
+        },
+        "hit": 31,
+        "hit_by_change": {
+          "lag": 16,
+          "morphology": 6,
+          "ratio": 9
+        },
+        "hit_by_family": {
+          "near": 3,
+          "overlap": 22,
+          "single": 6
+        },
+        "threshold": 35.04113213,
+        "valid": true
+      },
+      "peak": {
+        "false": 0,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 0,
+          "single": 0
+        },
+        "hit": 15,
+        "hit_by_change": {
+          "lag": 4,
+          "morphology": 6,
+          "ratio": 5
+        },
+        "hit_by_family": {
+          "near": 0,
+          "overlap": 14,
+          "single": 1
+        },
+        "threshold": 32.98131587,
+        "valid": true
+      },
+      "rect": {
+        "false": 4,
+        "false_by_family": {
+          "near": 0,
+          "overlap": 1,
+          "single": 3
+        },
+        "hit": 466,
+        "hit_by_change": {
+          "lag": 185,
+          "morphology": 86,
+          "ratio": 195
+        },
+        "hit_by_family": {
+          "near": 200,
+          "overlap": 71,
+          "single": 195
+        },
+        "threshold": 3.77056126,
+        "valid": true
+      }
+    }
+  },
+  "valid_per_scenario": 1200
+}

@@ -1,0 +1,31 @@
+checked FRB20181231C
+checked FRB20190102A
+checked FRB20190106B
+checked FRB20181221A
+checked FRB20190110A
+checked FRB20181221B
+checked FRB20181220A
+checked FRB20181209A
+NumPy 2.3.5 cases 8 rows 672 summary 420
+primary high-band method, mean, median, positive, timed wins against it
+timed 0.08872 0.06952 6 0
+pool 0.01996 0.02433 4 8
+smooth_pool 0.00849 0.00064 4 6
+inverse_pool 0.02434 -0.00659 3 8
+blind 0.05373 0.0391 7 5
+staggered -0.0274 -0.02626 3 8
+smooth 0.008 -0.00299 3 7
+ridge 0.0157 -0.00575 4 8
+positive_5 0.00596 0.00362 4 8
+positive_18 0.02479 0.00754 4 8
+positive_60 0.03129 0.00531 5 8
+positive_160 0.02757 0.00418 4 8
+gaussian 0.04571 0.02522 7 6
+catalog 0.06017 0.02837 6 6
+reverse 0.05248 0.00504 5 6
+scramble 0.076 0.04304 6 6
+noise 0.05204 -0.0011 4 7
+empty 0.04886 0.02654 4 7
+coadd16 0.01263 0.00011 4 6
+nnls_phase 0.03482 0.01535 5 8
+nnls_fold 0.01487 0.00777 6 7

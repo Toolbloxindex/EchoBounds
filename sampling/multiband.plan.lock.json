@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T05:44:39+00:00",
+  "sha256": "90842306d3fc03055925ac5cadd22c049c746c78e71045110b82e0c0c9a0c6ef",
+  "snapshot": {
+    "run": "echo-multiband",
+    "created_utc": "2026-12-21T05:44:39+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a four-band, simulation-trained temporal reconstructor improve on a single averaged light curve, fitted models and explicit delay inversions when individual frequency groups have different pulse shapes?",
+    "user_and_decision": "Identify the most defensible method for a subsequent independent, clock-anchored experiment on separate CHIME events. Improve the low-count regime and behavior under sharp asymmetric responses. No new empirical event in this model-design step.",
+    "closest_work_and_urls": "https://arxiv.org/abs/2311.05829 the coarse fitted model already uses dispersion and finite sampling, https://doi.org/10.3847/1538-4357/ad9b11 fine morphology. Earlier development on eight selected cases passed a shift-profiled screen. Direct parameter and alternative simple empirical competitors are much stronger than the initial screen. The nested case is not blinded.",
+    "novel_difference": "Condition on separate four-band response widths, uncertain spectra, asymmetric scattering and pulse drift. Compare with the first saved single-band network, folded version, Gaussian with exponential tail, direct fine catalog and an equal mixture of the last two. Differentiate amplitude and timing recovery from structure, especially the disjoint frequency test.",
+    "data_version_access_and_rights": "Original public observations from the early 35 only at https://doi.org/10.11570/23.0029 and https://doi.org/10.11570/25.0066. No raw material redistributed. Train only on simulation. Do not fetch later intensity or power at this stage.",
+    "ground_truth_and_limitations": "Known synthetic curves, plus the same eight early reference observations as echo-stagger. Align using recorded FPGA clocks in the coarse dispersion frame. No shift optimization on measured outputs. Score a fixed +/-16 tick region. High and low rate products share signal and can share noise. Disjoint channels reduce noise overlap but fitted parameters and DM can use all raw channels.",
+    "independent_unit_and_split": "Entirely developmental. Same early eight, with all usable channels and averaged disjoint folds using line index mod 8 in {0,1,2} and {4,5,6} with one guard on either side. Require fresh synthetic random examples that are not trained upon. No training on these eight measured references.",
+    "baselines_and_budget": "At most two additional local simulation-trained seeds and an optional independent cloud replication explicitly limited below. Include all previously used analytical and learned comparators including clock-anchored refitted tail, classical_pair averaging it with direct fit, and prior learned+catalog average. Record phase-blind, randomized and synthetic results.",
+    "primary_metric_and_minimum_effect": "Allow new model to replace the first as prospective neural forecast only with mean 0.1-ms smoothed normalized loss reduction >=5% over first net matched and >=5% disjoint and no worse than best fixed analytic mean matched and disjoint, or keep it as diagnostic. Keep any neural claims subject to a new blind evaluation. Quantify Fourier skill above 0.5 cycles per tick separately. Require no gross simulator failure on absent-signal controls.",
+    "stop_condition": "No promotion on a draw. If performance falls below the stated test, use the first as primary and treat physics information as a separate question. No tuning on later results.",
+    "negative_control": "Time reversal, suppress timing residuals, blank input, high-noise, double-pulse ambiguity and waveform frequency sweep. Several registered frame anchors. Independent reviewer compares an external scoring method on same instruments.",
+    "cost_ceiling_and_time_limit": "No new observations or large downloads. At most 1500 additional local GPU seconds shared with the 1800 second allowance after initial run, below 4 GB assigned and 74 C on the RTX 3070. If the simulator succeeds, up to 10 total existing CU, one runtime at a time, using synthetic data only on Colab, automatic stop after bounded work. No purchases, reserve 5%.",
+    "command": "cd ../EchoBounds && python -B sampling/separation.py --check && python -B sampling/channel_test.py --check"
+  }
+}

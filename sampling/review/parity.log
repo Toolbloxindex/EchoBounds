@@ -1,0 +1,16 @@
+broad timed mean 0.08872 median 0.06952 timed wins 0 delta median 0.0
+broad blind mean 0.05373 median 0.0391 timed wins 5 delta median 0.0178
+broad catalog mean 0.06017 median 0.02837 timed wins 6 delta median 0.02151
+broad scramble mean 0.076 median 0.04304 timed wins 6 delta median 0.00946
+broad gauss_phase mean 0.04335 median 0.02415 timed wins 6 delta median 0.04192
+broad tail_phase mean 0.08785 median 0.04957 timed wins 3 delta median -0.00257
+broad gauss_fold mean 0.03376 median 0.02415 timed wins 6 delta median 0.04192
+broad tail_fold mean 0.06158 median 0.03899 timed wins 6 delta median 0.02627
+low timed mean 0.08075 median 0.05544 timed wins 0 delta median 0.0
+low blind mean 0.04424 median 0.02839 timed wins 6 delta median 0.01472
+low catalog mean 0.04833 median 0.01164 timed wins 7 delta median 0.03069
+low scramble mean -0.03783 median 0.00368 timed wins 7 delta median 0.02693
+low gauss_phase mean 0.03307 median 0.01932 timed wins 6 delta median 0.02769
+low tail_phase mean 0.0763 median 0.03307 timed wins 4 delta median -0.00109
+low gauss_fold mean 0.0254 median 0.01932 timed wins 6 delta median 0.02769
+low tail_fold mean 0.0542 median 0.02535 timed wins 6 delta median 0.01362

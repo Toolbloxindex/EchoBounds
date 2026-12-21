@@ -4,6 +4,10 @@
 
 A model trained on 69,120 artificial signals recovered the smoothed shape of eight selected real bursts with mean normalized error 0.0648. Giving the same network only the average of each tick raised the error to 0.0945. An inverse of the conventional fitted model scored 0.0885. The model failed a separate test of counting components. These are **development results**.
 
+A more demanding test removed the fitted time shift, used hardware counters and left gaps between training and evaluation frequencies. The original network scored 0.1339, against 0.1202 for the strongest conventional combination. The difference matters because it changes what we can claim about machine learning. [Methods, independent review and training replication](sampling/FOLLOWUP.md)
+
+The [60-event confirmation](trial/PROTOCOL.md) separates the measurement question from the learned advantage. We fixed the cohort, preprocessing, weights, rival families, decision thresholds and code before retrieving the new signals. [Manifest](trial/manifest.json) · [Decision record](trial/plan.lock.json)
+
 ## Start with the evidence
 
 | Question | Data and finding | Read |
@@ -11,7 +15,7 @@ A model trained on 69,120 artificial signals recovered the smoothed shape of eig
 | Do offsets predict new observations? | 29 of 34 bursts improved on withheld frequency blocks. A shuffled control improved 2. | [Channel experiment](sampling/cross.json) |
 | Do they recover the shape? | Eight selected observations with 30.72 µs reference power. Test assumptions and selection matter. | [Development study](sampling/README.md) |
 | Can a single intensity curve resolve two echoes? | A sampling-phase ceiling at 100 solar masses removes 13.87% of the nominal exposure, short of the 25% threshold. | [Proof and independent calculation](cadence/README.md) |
-| Can these two proposed examples disprove a delayed copy? | Neither passes a preselected held-frequency discrepancy screen. | [Assumptions](MODEL.md) and [observations](SCREEN.md) |
+| Can these two proposed examples disprove a delayed copy? | Neither passes a preselected held-frequency discrepancy screen. | [Candidate audit and simulation](ECHOES.md) |
 
 ## Scope
 

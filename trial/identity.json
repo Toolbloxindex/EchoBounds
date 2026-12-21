@@ -1,0 +1,712 @@
+{
+  "bytes": [
+    160847,
+    4057396
+  ],
+  "names": [
+    {
+      "event_id": 22154974,
+      "group": "",
+      "name": "FRB20181209A"
+    },
+    {
+      "event_id": 22310619,
+      "group": "",
+      "name": "FRB20181213A"
+    },
+    {
+      "event_id": 22457855,
+      "group": "",
+      "name": "FRB20181214C"
+    },
+    {
+      "event_id": 22574084,
+      "group": "",
+      "name": "FRB20181215B"
+    },
+    {
+      "event_id": 23070533,
+      "group": "",
+      "name": "FRB20181219C"
+    },
+    {
+      "event_id": 23232723,
+      "group": "",
+      "name": "FRB20181220A"
+    },
+    {
+      "event_id": 23438043,
+      "group": "",
+      "name": "FRB20181221A"
+    },
+    {
+      "event_id": 23463808,
+      "group": "",
+      "name": "FRB20181221B"
+    },
+    {
+      "event_id": 23526901,
+      "group": "",
+      "name": "FRB20181222E"
+    },
+    {
+      "event_id": 23613379,
+      "group": "",
+      "name": "FRB20181223C"
+    },
+    {
+      "event_id": 23723094,
+      "group": "",
+      "name": "FRB20181224E"
+    },
+    {
+      "event_id": 23789294,
+      "group": "FRB20180916B",
+      "name": "FRB20181225A"
+    },
+    {
+      "event_id": 23891929,
+      "group": "FRB20180916B",
+      "name": "FRB20181226A"
+    },
+    {
+      "event_id": 23907110,
+      "group": "",
+      "name": "FRB20181226D"
+    },
+    {
+      "event_id": 23948798,
+      "group": "",
+      "name": "FRB20181226E"
+    },
+    {
+      "event_id": 24114218,
+      "group": "",
+      "name": "FRB20181228B"
+    },
+    {
+      "event_id": 24194876,
+      "group": "",
+      "name": "FRB20181229A"
+    },
+    {
+      "event_id": 24342210,
+      "group": "",
+      "name": "FRB20181231A"
+    },
+    {
+      "event_id": 24365582,
+      "group": "",
+      "name": "FRB20181231B"
+    },
+    {
+      "event_id": 24366209,
+      "group": "",
+      "name": "FRB20181231C"
+    },
+    {
+      "event_id": 24510924,
+      "group": "",
+      "name": "FRB20190102A"
+    },
+    {
+      "event_id": 24512726,
+      "group": "",
+      "name": "FRB20190102B"
+    },
+    {
+      "event_id": 24644651,
+      "group": "",
+      "name": "FRB20190103C"
+    },
+    {
+      "event_id": 25281508,
+      "group": "",
+      "name": "FRB20190106B"
+    },
+    {
+      "event_id": 25660576,
+      "group": "",
+      "name": "FRB20190110A"
+    },
+    {
+      "event_id": 25677682,
+      "group": "FRB20190110C",
+      "name": "FRB20190110C"
+    },
+    {
+      "event_id": 25884250,
+      "group": "",
+      "name": "FRB20190111B"
+    },
+    {
+      "event_id": 26690059,
+      "group": "",
+      "name": "FRB20190115B"
+    },
+    {
+      "event_id": 26804245,
+      "group": "FRB20190116A",
+      "name": "FRB20190116A"
+    },
+    {
+      "event_id": 27052203,
+      "group": "FRB20190117A",
+      "name": "FRB20190117A"
+    },
+    {
+      "event_id": 27112562,
+      "group": "",
+      "name": "FRB20190118A"
+    },
+    {
+      "event_id": 27618689,
+      "group": "",
+      "name": "FRB20190121A"
+    },
+    {
+      "event_id": 27687783,
+      "group": "",
+      "name": "FRB20190122C"
+    },
+    {
+      "event_id": 28012492,
+      "group": "",
+      "name": "FRB20190124B"
+    },
+    {
+      "event_id": 28129879,
+      "group": "",
+      "name": "FRB20190124F"
+    },
+    {
+      "event_id": 28783556,
+      "group": "",
+      "name": "FRB20190130B"
+    },
+    {
+      "event_id": 28845693,
+      "group": "",
+      "name": "FRB20190131E"
+    },
+    {
+      "event_id": 29100738,
+      "group": "",
+      "name": "FRB20190201B"
+    },
+    {
+      "event_id": 29204654,
+      "group": "",
+      "name": "FRB20190202B"
+    },
+    {
+      "event_id": 29332367,
+      "group": "",
+      "name": "FRB20190203A"
+    },
+    {
+      "event_id": 29433373,
+      "group": "",
+      "name": "FRB20190204B"
+    },
+    {
+      "event_id": 29641002,
+      "group": "",
+      "name": "FRB20190206A"
+    },
+    {
+      "event_id": 29866131,
+      "group": "FRB20190208C",
+      "name": "FRB20190208C"
+    },
+    {
+      "event_id": 30105124,
+      "group": "",
+      "name": "FRB20190210B"
+    },
+    {
+      "event_id": 30282040,
+      "group": "",
+      "name": "FRB20190212B"
+    },
+    {
+      "event_id": 30286763,
+      "group": "",
+      "name": "FRB20190212C"
+    },
+    {
+      "event_id": 30502098,
+      "group": "",
+      "name": "FRB20190213D"
+    },
+    {
+      "event_id": 30557515,
+      "group": "",
+      "name": "FRB20190214C"
+    },
+    {
+      "event_id": 30904409,
+      "group": "",
+      "name": "FRB20190217A"
+    },
+    {
+      "event_id": 31641122,
+      "group": "",
+      "name": "FRB20190224C"
+    },
+    {
+      "event_id": 31644043,
+      "group": "FRB20190224D",
+      "name": "FRB20190224D"
+    },
+    {
+      "event_id": 31818035,
+      "group": "",
+      "name": "FRB20190226A"
+    },
+    {
+      "event_id": 31938812,
+      "group": "",
+      "name": "FRB20190227A"
+    },
+    {
+      "event_id": 32158184,
+      "group": "FRB20190222A",
+      "name": "FRB20190301A"
+    },
+    {
+      "event_id": 32328347,
+      "group": "",
+      "name": "FRB20190303B"
+    },
+    {
+      "event_id": 32407381,
+      "group": "",
+      "name": "FRB20190304A"
+    },
+    {
+      "event_id": 32415255,
+      "group": "",
+      "name": "FRB20190304B"
+    },
+    {
+      "event_id": 33749364,
+      "group": "",
+      "name": "FRB20190320A"
+    },
+    {
+      "event_id": 33769804,
+      "group": "",
+      "name": "FRB20190320B"
+    },
+    {
+      "event_id": 33928716,
+      "group": "FRB20190320E",
+      "name": "FRB20190320E"
+    },
+    {
+      "event_id": 34024464,
+      "group": "",
+      "name": "FRB20190322A"
+    },
+    {
+      "event_id": 34114954,
+      "group": "",
+      "name": "FRB20190323B"
+    },
+    {
+      "event_id": 34532625,
+      "group": "",
+      "name": "FRB20190327A"
+    },
+    {
+      "event_id": 35579228,
+      "group": "",
+      "name": "FRB20190405B"
+    },
+    {
+      "event_id": 36154661,
+      "group": "",
+      "name": "FRB20190410B"
+    },
+    {
+      "event_id": 36234050,
+      "group": "",
+      "name": "FRB20190411B"
+    },
+    {
+      "event_id": 36370989,
+      "group": "",
+      "name": "FRB20190411C"
+    },
+    {
+      "event_id": 36427698,
+      "group": "",
+      "name": "FRB20190412A"
+    },
+    {
+      "event_id": 37129627,
+      "group": "",
+      "name": "FRB20190417C"
+    },
+    {
+      "event_id": 37253504,
+      "group": "",
+      "name": "FRB20190418A"
+    },
+    {
+      "event_id": 37338232,
+      "group": "",
+      "name": "FRB20190419B"
+    },
+    {
+      "event_id": 37342401,
+      "group": "",
+      "name": "FRB20190420B"
+    },
+    {
+      "event_id": 37637444,
+      "group": "",
+      "name": "FRB20190423A"
+    },
+    {
+      "event_id": 37696333,
+      "group": "",
+      "name": "FRB20190423D"
+    },
+    {
+      "event_id": 37888771,
+      "group": "",
+      "name": "FRB20190425A"
+    },
+    {
+      "event_id": 37948191,
+      "group": "",
+      "name": "FRB20190425B"
+    },
+    {
+      "event_id": 38176957,
+      "group": "",
+      "name": "FRB20190427A"
+    },
+    {
+      "event_id": 38440671,
+      "group": "FRB20190430C",
+      "name": "FRB20190430C"
+    },
+    {
+      "event_id": 38536189,
+      "group": "",
+      "name": "FRB20190501B"
+    },
+    {
+      "event_id": 38547575,
+      "group": "",
+      "name": "FRB20190502A"
+    },
+    {
+      "event_id": 38552211,
+      "group": "",
+      "name": "FRB20190502B"
+    },
+    {
+      "event_id": 38588698,
+      "group": "",
+      "name": "FRB20190502C"
+    },
+    {
+      "event_id": 39069820,
+      "group": "",
+      "name": "FRB20190517C"
+    },
+    {
+      "event_id": 39095517,
+      "group": "",
+      "name": "FRB20190518C"
+    },
+    {
+      "event_id": 39189271,
+      "group": "",
+      "name": "FRB20190519E"
+    },
+    {
+      "event_id": 39218186,
+      "group": "",
+      "name": "FRB20190519G"
+    },
+    {
+      "event_id": 39240093,
+      "group": "",
+      "name": "FRB20190519H"
+    },
+    {
+      "event_id": 40594289,
+      "group": "",
+      "name": "FRB20190604G"
+    },
+    {
+      "event_id": 40750224,
+      "group": "FRB20180916B",
+      "name": "FRB20190605A"
+    },
+    {
+      "event_id": 40750656,
+      "group": "FRB20180916B",
+      "name": "FRB20190605B"
+    },
+    {
+      "event_id": 40608623,
+      "group": "",
+      "name": "FRB20190605C"
+    },
+    {
+      "event_id": 40949542,
+      "group": "FRB20190604A",
+      "name": "FRB20190606A"
+    },
+    {
+      "event_id": 41006263,
+      "group": "",
+      "name": "FRB20190606B"
+    },
+    {
+      "event_id": 41119469,
+      "group": "",
+      "name": "FRB20190607B"
+    },
+    {
+      "event_id": 41189480,
+      "group": "",
+      "name": "FRB20190608A"
+    },
+    {
+      "event_id": 41208961,
+      "group": "",
+      "name": "FRB20190609A"
+    },
+    {
+      "event_id": 41242296,
+      "group": "",
+      "name": "FRB20190609B"
+    },
+    {
+      "event_id": 41252817,
+      "group": "FRB20190609C",
+      "name": "FRB20190609C"
+    },
+    {
+      "event_id": 41257959,
+      "group": "",
+      "name": "FRB20190609D"
+    },
+    {
+      "event_id": 41358073,
+      "group": "FRB20180814A",
+      "name": "FRB20190611A"
+    },
+    {
+      "event_id": 41365524,
+      "group": "",
+      "name": "FRB20190612A"
+    },
+    {
+      "event_id": 41366878,
+      "group": "",
+      "name": "FRB20190612B"
+    },
+    {
+      "event_id": 41422618,
+      "group": "",
+      "name": "FRB20190613A"
+    },
+    {
+      "event_id": 41464641,
+      "group": "",
+      "name": "FRB20190613B"
+    },
+    {
+      "event_id": 41473417,
+      "group": "",
+      "name": "FRB20190614A"
+    },
+    {
+      "event_id": 41507681,
+      "group": "",
+      "name": "FRB20190614C"
+    },
+    {
+      "event_id": 41597828,
+      "group": "",
+      "name": "FRB20190616A"
+    },
+    {
+      "event_id": 41643446,
+      "group": "",
+      "name": "FRB20190617A"
+    },
+    {
+      "event_id": 41683788,
+      "group": "",
+      "name": "FRB20190617B"
+    },
+    {
+      "event_id": 41692959,
+      "group": "",
+      "name": "FRB20190617C"
+    },
+    {
+      "event_id": 41710598,
+      "group": "",
+      "name": "FRB20190618A"
+    },
+    {
+      "event_id": 41742525,
+      "group": "",
+      "name": "FRB20190619A"
+    },
+    {
+      "event_id": 41750859,
+      "group": "",
+      "name": "FRB20190619B"
+    },
+    {
+      "event_id": 41788644,
+      "group": "",
+      "name": "FRB20190619C"
+    },
+    {
+      "event_id": 41802046,
+      "group": "",
+      "name": "FRB20190619D"
+    },
+    {
+      "event_id": 41866365,
+      "group": "FRB20180908B",
+      "name": "FRB20190621A"
+    },
+    {
+      "event_id": 41866423,
+      "group": "",
+      "name": "FRB20190621B"
+    },
+    {
+      "event_id": 41866523,
+      "group": "",
+      "name": "FRB20190621C"
+    },
+    {
+      "event_id": 41872738,
+      "group": "",
+      "name": "FRB20190621D"
+    },
+    {
+      "event_id": 41965143,
+      "group": "",
+      "name": "FRB20190622A"
+    },
+    {
+      "event_id": 42059187,
+      "group": "",
+      "name": "FRB20190623A"
+    },
+    {
+      "event_id": 42095127,
+      "group": "",
+      "name": "FRB20190623C"
+    },
+    {
+      "event_id": 42186702,
+      "group": "",
+      "name": "FRB20190624A"
+    },
+    {
+      "event_id": 42295086,
+      "group": "",
+      "name": "FRB20190624B"
+    },
+    {
+      "event_id": 42435604,
+      "group": "FRB20180814A",
+      "name": "FRB20190625E"
+    },
+    {
+      "event_id": 42545361,
+      "group": "FRB20180814A",
+      "name": "FRB20190626A"
+    },
+    {
+      "event_id": 42608900,
+      "group": "",
+      "name": "FRB20190627A"
+    },
+    {
+      "event_id": 42630260,
+      "group": "",
+      "name": "FRB20190627C"
+    },
+    {
+      "event_id": 42637411,
+      "group": "",
+      "name": "FRB20190627D"
+    },
+    {
+      "event_id": 42800571,
+      "group": "",
+      "name": "FRB20190628A"
+    },
+    {
+      "event_id": 42809769,
+      "group": "",
+      "name": "FRB20190628B"
+    },
+    {
+      "event_id": 42842438,
+      "group": "",
+      "name": "FRB20190628C"
+    },
+    {
+      "event_id": 42964441,
+      "group": "",
+      "name": "FRB20190629A"
+    },
+    {
+      "event_id": 43054366,
+      "group": "",
+      "name": "FRB20190630B"
+    },
+    {
+      "event_id": 43098433,
+      "group": "",
+      "name": "FRB20190630C"
+    },
+    {
+      "event_id": 43123299,
+      "group": "",
+      "name": "FRB20190630D"
+    },
+    {
+      "event_id": 43153989,
+      "group": "",
+      "name": "FRB20190701A"
+    },
+    {
+      "event_id": 43168950,
+      "group": "",
+      "name": "FRB20190701B"
+    },
+    {
+      "event_id": 43244763,
+      "group": "",
+      "name": "FRB20190701C"
+    },
+    {
+      "event_id": 43246206,
+      "group": "",
+      "name": "FRB20190701D"
+    }
+  ],
+  "sha256": [
+    "499b5f13e6fd1ece31e67c21c12b54c5ef4eab7b5b3c0db2a48c7ca8cd91c9e4",
+    "5108ada779d279a2547d9f9e73ae25bfdd40d8496d6ba7255ec29c6629057a48"
+  ]
+}

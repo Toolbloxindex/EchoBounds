@@ -1,0 +1,3 @@
+Subsample lag, scale, DC passed.
+Synthetic phase check {'coadd16': 0.7914557771796742, 'nnls_phase': 0.9510741028603477, 'nnls_fold': 0.8905789568163018}
+Synthetic known dispersed profile passed.

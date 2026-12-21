@@ -9,3 +9,11 @@ __pycache__/
 !cadence/review/*.log
 *.npz
 !sampling/primary/weights.npz
+!sampling/review/*.log
+!sampling/multiband/final.npz
+sampling/cloud/receipt/
+sampling/cloud/runs/
+sampling/replication/
+!sampling/t4/weights.npz
+sampling/cloud/replicate.py
+sampling/cloud/transfer.py
